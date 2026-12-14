@@ -1,0 +1,286 @@
+{
+ "sector_id": "sport",
+ "window_days": 365,
+ "data_status": "ok",
+ "items_scanned": 68,
+ "items": [
+  {
+   "topic": "wearable",
+   "evidence_count": 149,
+   "sources": [
+    {
+     "title": "leemingynng-create/yuyin (5 stelle GitHub)",
+     "link": "https://github.com/leemingynng-create/yuyin",
+     "source": "github",
+     "published": 1796800703
+    },
+    {
+     "title": "MuseAiBot/MuseAi-Glasses (19 stelle GitHub)",
+     "link": "https://github.com/MuseAiBot/MuseAi-Glasses",
+     "source": "github",
+     "published": 1796100397
+    },
+    {
+     "title": "DarioDML/OpenHoop (8 stelle GitHub)",
+     "link": "https://github.com/DarioDML/OpenHoop",
+     "source": "github",
+     "published": 1795569621
+    },
+    {
+     "title": "Tiny magnets deep inside the brain could transform Parkinson’s treatment",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
+     "source": "sciencedaily-sports",
+     "published": 1794973764
+    },
+    {
+     "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
+     "source": "sciencedaily-sports",
+     "published": 1794824535
+    },
+    {
+     "title": "dragonknightk/WearTray (6 stelle GitHub)",
+     "link": "https://github.com/dragonknightk/WearTray",
+     "source": "github",
+     "published": 1794057087
+    }
+   ],
+   "independent_source_labels": 3,
+   "recent_count": 85,
+   "previous_count": 64,
+   "momentum": 14,
+   "score_status": "ok"
+  },
+  {
+   "topic": "smartwatch",
+   "evidence_count": 54,
+   "sources": [
+    {
+     "title": "geclon/Loxis (5 stelle GitHub)",
+     "link": "https://github.com/geclon/Loxis",
+     "source": "github",
+     "published": 1797086550
+    },
+    {
+     "title": "sidevesh/pebble-wear (5 stelle GitHub)",
+     "link": "https://github.com/sidevesh/pebble-wear",
+     "source": "github",
+     "published": 1796047828
+    },
+    {
+     "title": "harshtripathi272/tapdrop (20 stelle GitHub)",
+     "link": "https://github.com/harshtripathi272/tapdrop",
+     "source": "github",
+     "published": 1795209898
+    },
+    {
+     "title": "lubaretsi/georgian-for-garmin (68 stelle GitHub)",
+     "link": "https://github.com/lubaretsi/georgian-for-garmin",
+     "source": "github",
+     "published": 1795151052
+    },
+    {
+     "title": "jiabenguiyin/hongguo-watch (183 stelle GitHub)",
+     "link": "https://github.com/jiabenguiyin/hongguo-watch",
+     "source": "github",
+     "published": 1794918909
+    },
+    {
+     "title": "KeyArgo/hail-hermes (8 stelle GitHub)",
+     "link": "https://github.com/KeyArgo/hail-hermes",
+     "source": "github",
+     "published": 1794432370
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 31,
+   "previous_count": 23,
+   "momentum": 15,
+   "score_status": "ok"
+  },
+  {
+   "topic": "heart rate",
+   "evidence_count": 45,
+   "sources": [
+    {
+     "title": "Ayushxxy/Corvo (25 stelle GitHub)",
+     "link": "https://github.com/Ayushxxy/Corvo",
+     "source": "github",
+     "published": 1795177424
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 11,
+   "previous_count": 34,
+   "momentum": -51,
+   "score_status": "ok"
+  },
+  {
+   "topic": "running shoe",
+   "evidence_count": 22,
+   "sources": [
+    {
+     "title": "Ayushxxy/Corvo (25 stelle GitHub)",
+     "link": "https://github.com/Ayushxxy/Corvo",
+     "source": "github",
+     "published": 1795177424
+    },
+    {
+     "title": "NightcordSekai/FuckTSN (11 stelle GitHub)",
+     "link": "https://github.com/NightcordSekai/FuckTSN",
+     "source": "github",
+     "published": 1795156190
+    },
+    {
+     "title": "alisenn/stridefree (7 stelle GitHub)",
+     "link": "https://github.com/alisenn/stridefree",
+     "source": "github",
+     "published": 1795028420
+    },
+    {
+     "title": "peol-13/unicum (9 stelle GitHub)",
+     "link": "https://github.com/peol-13/unicum",
+     "source": "github",
+     "published": 1794835140
+    },
+    {
+     "title": "midudev/strands-sdk-video (9 stelle GitHub)",
+     "link": "https://github.com/midudev/strands-sdk-video",
+     "source": "github",
+     "published": 1794568845
+    },
+    {
+     "title": "QaQ-ciallo/MokrRun (15 stelle GitHub)",
+     "link": "https://github.com/QaQ-ciallo/MokrRun",
+     "source": "github",
+     "published": 1794157152
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 20,
+   "previous_count": 2,
+   "momentum": 82,
+   "score_status": "ok"
+  },
+  {
+   "topic": "recovery",
+   "evidence_count": 9,
+   "sources": [
+    {
+     "title": "Learning interpretable Schur forms of recurrent weight matrices",
+     "link": "https://arxiv.org/abs/2612.02840v1",
+     "source": "arxiv-api",
+     "published": 1796163260
+    },
+    {
+     "title": "Why damaged nerves struggle to heal may come down to a single protein",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+     "source": "sciencedaily-sports",
+     "published": 1795913899
+    },
+    {
+     "title": "World’s largest trial of robotic knee replacement reveals surprising results",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+     "source": "sciencedaily-sports",
+     "published": 1795655062
+    },
+    {
+     "title": "Too much exercise could leave your brain stuck in overdrive",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
+     "source": "sciencedaily-sports",
+     "published": 1795037309
+    },
+    {
+     "title": "peol-13/unicum (9 stelle GitHub)",
+     "link": "https://github.com/peol-13/unicum",
+     "source": "github",
+     "published": 1794835140
+    },
+    {
+     "title": "Scientists discover how deep sleep builds muscle, burns fat, and boosts the brain",
+     "link": "https://www.sciencedaily.com/releases/2026/10/261016081140.htm",
+     "source": "sciencedaily-sports",
+     "published": 1792214090
+    }
+   ],
+   "independent_source_labels": 3,
+   "recent_count": 9,
+   "previous_count": 0,
+   "momentum": 100,
+   "score_status": "ok"
+  },
+  {
+   "topic": "biomechanics",
+   "evidence_count": 6,
+   "sources": [],
+   "independent_source_labels": 1,
+   "recent_count": 2,
+   "previous_count": 4,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  },
+  {
+   "topic": "training load",
+   "evidence_count": 6,
+   "sources": [
+    {
+     "title": "endurancetools/garmin-mcp (8 stelle GitHub)",
+     "link": "https://github.com/endurancetools/garmin-mcp",
+     "source": "github",
+     "published": 1791538897
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 1,
+   "previous_count": 5,
+   "momentum": -67,
+   "score_status": "ok"
+  },
+  {
+   "topic": "GPS",
+   "evidence_count": 3,
+   "sources": [
+    {
+     "title": "The Best GPS Sport Watches (2026 Recommendations Guide)",
+     "link": "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html",
+     "source": "dcrainmaker",
+     "published": 1795714746
+    },
+    {
+     "title": "Ayushxxy/Corvo (25 stelle GitHub)",
+     "link": "https://github.com/Ayushxxy/Corvo",
+     "source": "github",
+     "published": 1795177424
+    },
+    {
+     "title": "NxT-Solutions/Traceway (14 stelle GitHub)",
+     "link": "https://github.com/NxT-Solutions/Traceway",
+     "source": "github",
+     "published": 1791198874
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 3,
+   "previous_count": 0,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  },
+  {
+   "topic": "sensor",
+   "evidence_count": 1,
+   "sources": [
+    {
+     "title": "COROS Vertix 4 In-Depth Review: Flashlight & Satellite Maps!",
+     "link": "https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html",
+     "source": "dcrainmaker",
+     "published": 1795525200
+    }
+   ],
+   "independent_source_labels": 1,
+   "recent_count": 1,
+   "previous_count": 0,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  }
+ ]
+}
