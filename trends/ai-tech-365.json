@@ -1,0 +1,478 @@
+{
+ "sector_id": "ai-tech",
+ "window_days": 365,
+ "data_status": "ok",
+ "items_scanned": 3488,
+ "items": [
+  {
+   "topic": "agentic",
+   "evidence_count": 4448,
+   "sources": [
+    {
+     "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+     "link": "https://arxiv.org/abs/2612.17776",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+     "link": "https://arxiv.org/abs/2612.18668",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Agentic AI uncovers conserved cross-tissue protein co-abundance programs inaccessible to single-dataset analysis",
+     "link": "https://arxiv.org/abs/2608.28990",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation",
+     "link": "https://arxiv.org/abs/2612.18284",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+     "link": "https://arxiv.org/abs/2612.17848",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+     "link": "https://arxiv.org/abs/2612.18668",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    }
+   ],
+   "independent_source_labels": 6,
+   "recent_count": 2398,
+   "previous_count": 2050,
+   "momentum": 8,
+   "score_status": "ok"
+  },
+  {
+   "topic": "AI agent",
+   "evidence_count": 3624,
+   "sources": [
+    {
+     "title": "Management-Driven AI Agent Teams for Accelerating Computational Engineering Research",
+     "link": "https://arxiv.org/abs/2612.18238",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "May an AI Agent Be Epistemically Akratic? Higher-Order Evidence & the Limits of Self-Correction",
+     "link": "https://arxiv.org/abs/2611.14889",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    },
+    {
+     "title": "Can Weight-Space Programming Misalign LLMs?",
+     "link": "https://arxiv.org/abs/2612.15908",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    },
+    {
+     "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+     "link": "https://arxiv.org/abs/2612.16477",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    },
+    {
+     "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+     "link": "https://arxiv.org/abs/2612.15892",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    },
+    {
+     "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in ",
+     "link": "https://arxiv.org/abs/2612.16993",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    }
+   ],
+   "independent_source_labels": 5,
+   "recent_count": 1623,
+   "previous_count": 2001,
+   "momentum": -10,
+   "score_status": "ok"
+  },
+  {
+   "topic": "reasoning",
+   "evidence_count": 1395,
+   "sources": [
+    {
+     "title": "DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction",
+     "link": "https://arxiv.org/abs/2608.03591",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again",
+     "link": "https://arxiv.org/abs/2612.18240",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+     "link": "https://arxiv.org/abs/2612.18117",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+     "link": "https://arxiv.org/abs/2612.18668",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+     "link": "https://arxiv.org/abs/2612.18709",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "ReefNet: A Large-Scale Dataset and Benchmark for Fine-Grained Coral Reef Recognition",
+     "link": "https://arxiv.org/abs/2510.16822",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    }
+   ],
+   "independent_source_labels": 4,
+   "recent_count": 1393,
+   "previous_count": 2,
+   "momentum": 100,
+   "score_status": "ok"
+  },
+  {
+   "topic": "multimodal",
+   "evidence_count": 1061,
+   "sources": [
+    {
+     "title": "MedRealMM: A Real-World Multimodal Benchmark for Chinese Online Medical Consultation",
+     "link": "https://arxiv.org/abs/2607.09142",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings",
+     "link": "https://arxiv.org/abs/2612.17833",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+     "link": "https://arxiv.org/abs/2612.18117",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "GelSlim 5.0: Unifying Vision and Touch with a Single Fingertip Camera",
+     "link": "https://arxiv.org/abs/2610.31334",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+     "link": "https://arxiv.org/abs/2612.18550",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "LAST: Leveraging Tools as Hints to Enhance Spatial Reasoning for Multimodal Large Language Models",
+     "link": "https://arxiv.org/abs/2604.09712",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    }
+   ],
+   "independent_source_labels": 5,
+   "recent_count": 874,
+   "previous_count": 187,
+   "momentum": 65,
+   "score_status": "ok"
+  },
+  {
+   "topic": "fine-tuning",
+   "evidence_count": 787,
+   "sources": [
+    {
+     "title": "GRACE: A Dynamic Coreset Selection Framework for Large Language Model Training Optimization",
+     "link": "https://arxiv.org/abs/2604.11810",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction",
+     "link": "https://arxiv.org/abs/2612.17881",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "ReefNet: A Large-Scale Dataset and Benchmark for Fine-Grained Coral Reef Recognition",
+     "link": "https://arxiv.org/abs/2510.16822",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+     "link": "https://arxiv.org/abs/2612.17955",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation",
+     "link": "https://arxiv.org/abs/2605.09492",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+     "link": "https://arxiv.org/abs/2612.17722",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    }
+   ],
+   "independent_source_labels": 5,
+   "recent_count": 615,
+   "previous_count": 172,
+   "momentum": 56,
+   "score_status": "ok"
+  },
+  {
+   "topic": "robotics",
+   "evidence_count": 783,
+   "sources": [
+    {
+     "title": "Sim-to-Real Policy Repair using Weight-Space Programming",
+     "link": "https://arxiv.org/abs/2612.17806",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Beyond Task Success in Language-Conditioned Robotics",
+     "link": "https://arxiv.org/abs/2612.18169",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "DASH: Drifting Across SE(3) in a Single sHot",
+     "link": "https://arxiv.org/abs/2612.18276",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+     "link": "https://arxiv.org/abs/2606.18698",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems",
+     "link": "https://arxiv.org/abs/2612.18760",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+     "link": "https://arxiv.org/abs/2606.18698",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    }
+   ],
+   "independent_source_labels": 6,
+   "recent_count": 534,
+   "previous_count": 249,
+   "momentum": 36,
+   "score_status": "ok"
+  },
+  {
+   "topic": "humanoid",
+   "evidence_count": 551,
+   "sources": [
+    {
+     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+     "link": "https://arxiv.org/abs/2612.18668",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+     "link": "https://arxiv.org/abs/2612.18668",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Kin-$\\Pi$: Physics-Normalized Policies for Zero-Shot Humanoid Control",
+     "link": "https://arxiv.org/abs/2612.18220",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting",
+     "link": "https://arxiv.org/abs/2612.18778",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
+     "link": "https://arxiv.org/abs/2612.18819",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+     "link": "https://arxiv.org/abs/2612.18505",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    }
+   ],
+   "independent_source_labels": 4,
+   "recent_count": 397,
+   "previous_count": 154,
+   "momentum": 44,
+   "score_status": "ok"
+  },
+  {
+   "topic": "RAG",
+   "evidence_count": 118,
+   "sources": [
+    {
+     "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+     "link": "https://arxiv.org/abs/2612.17422",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+     "link": "https://arxiv.org/abs/2612.17804",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+     "link": "https://arxiv.org/abs/2612.18750",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing",
+     "link": "https://arxiv.org/abs/2612.17376",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine S",
+     "link": "https://arxiv.org/abs/2612.16054",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    },
+    {
+     "title": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+     "link": "https://arxiv.org/abs/2608.25735",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 118,
+   "previous_count": 0,
+   "momentum": 100,
+   "score_status": "ok"
+  },
+  {
+   "topic": "automation",
+   "evidence_count": 94,
+   "sources": [
+    {
+     "title": "DiffusionPack: Offline Bin Packing with Custom Human Preferences",
+     "link": "https://arxiv.org/abs/2612.18077",
+     "source": "arxiv-cs-ro",
+     "published": 1797224400
+    },
+    {
+     "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+     "link": "https://arxiv.org/abs/2612.17804",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper",
+     "link": "https://arxiv.org/abs/2612.17369",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "SheetCompass: Hierarchical Relation Graphs for Agentic Spreadsheet Reasoning",
+     "link": "https://arxiv.org/abs/2608.14452",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
+     "link": "https://arxiv.org/abs/2612.17438",
+     "source": "arxiv-cs-ai",
+     "published": 1797224400
+    },
+    {
+     "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+     "link": "https://arxiv.org/abs/2612.17231",
+     "source": "arxiv-cs-ai",
+     "published": 1796965200
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 94,
+   "previous_count": 0,
+   "momentum": 100,
+   "score_status": "ok"
+  },
+  {
+   "topic": "open-source model",
+   "evidence_count": 70,
+   "sources": [
+    {
+     "title": "51bodila/all-uncensored-ai (6581 stelle GitHub)",
+     "link": "https://github.com/51bodila/all-uncensored-ai",
+     "source": "github",
+     "published": 1796919928
+    },
+    {
+     "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+     "link": "https://arxiv.org/abs/2612.06021",
+     "source": "arxiv-cs-ro",
+     "published": 1796706000
+    },
+    {
+     "title": "HKUDS/Game-Anything (7300 stelle GitHub)",
+     "link": "https://github.com/HKUDS/Game-Anything",
+     "source": "github",
+     "published": 1796533955
+    },
+    {
+     "title": "alesha-pro/llm.asm (7997 stelle GitHub)",
+     "link": "https://github.com/alesha-pro/llm.asm",
+     "source": "github",
+     "published": 1795591731
+    },
+    {
+     "title": "pierridotite/mobile-agent-testers (4523 stelle GitHub)",
+     "link": "https://github.com/pierridotite/mobile-agent-testers",
+     "source": "github",
+     "published": 1794856304
+    },
+    {
+     "title": "mdiri-ai/SoduWork (10566 stelle GitHub)",
+     "link": "https://github.com/mdiri-ai/SoduWork",
+     "source": "github",
+     "published": 1793241794
+    }
+   ],
+   "independent_source_labels": 3,
+   "recent_count": 42,
+   "previous_count": 28,
+   "momentum": 20,
+   "score_status": "ok"
+  }
+ ]
+}
