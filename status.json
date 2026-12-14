@@ -1,0 +1,100 @@
+{
+ "updated": 1797289383,
+ "sources": {
+  "arxiv-cs-ai": {
+   "nuovi": 0,
+   "letti": 381,
+   "con_keyword": 100
+  },
+  "arxiv-cs-ro": {
+   "nuovi": 0,
+   "letti": 147,
+   "con_keyword": 48
+  },
+  "huggingface-blog": {
+   "nuovi": 36,
+   "letti": 937,
+   "con_keyword": 63
+  },
+  "supplychaindive": {
+   "nuovi": 0,
+   "letti": 10,
+   "con_keyword": 3
+  },
+  "manufacturingdive": {
+   "nuovi": 0,
+   "letti": 10,
+   "con_keyword": 0
+  },
+  "dcrainmaker": {
+   "nuovi": 0,
+   "letti": 8,
+   "con_keyword": 2
+  },
+  "sciencedaily-sports": {
+   "nuovi": 0,
+   "letti": 60,
+   "con_keyword": 6
+  },
+  "github:ai-agent": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:llm": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:robotics": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:supply-chain": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:logistics": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:warehouse": {
+   "nuovi": 2,
+   "letti": 20
+  },
+  "github:wearable": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:smartwatch": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:running": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "arxiv-api:cs.AI": {
+   "nuovi": 0,
+   "letti": 50
+  },
+  "arxiv-api:cs.RO": {
+   "nuovi": 0,
+   "letti": 50
+  },
+  "arxiv-api:cs.SY": {
+   "nuovi": 0,
+   "letti": 0
+  },
+  "arxiv-api:q-bio.NC": {
+   "nuovi": 0,
+   "letti": 50
+  },
+  "hackernews": {
+   "ok": 60,
+   "errori": 0
+  },
+  "visioni": {
+   "gemini": 0,
+   "regole": 6
+  }
+ }
+}

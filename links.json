@@ -1,0 +1,188 @@
+{
+ "ai-tech": [
+  {
+   "a": "multimodal",
+   "b": "reasoning",
+   "count": 178
+  },
+  {
+   "a": "agentic",
+   "b": "reasoning",
+   "count": 152
+  },
+  {
+   "a": "fine-tuning",
+   "b": "reasoning",
+   "count": 91
+  },
+  {
+   "a": "agentic",
+   "b": "multimodal",
+   "count": 61
+  },
+  {
+   "a": "fine-tuning",
+   "b": "multimodal",
+   "count": 28
+  },
+  {
+   "a": "agentic",
+   "b": "robotics",
+   "count": 24
+  },
+  {
+   "a": "RAG",
+   "b": "reasoning",
+   "count": 22
+  },
+  {
+   "a": "agentic",
+   "b": "fine-tuning",
+   "count": 21
+  },
+  {
+   "a": "RAG",
+   "b": "agentic",
+   "count": 20
+  },
+  {
+   "a": "multimodal",
+   "b": "robotics",
+   "count": 20
+  },
+  {
+   "a": "agentic",
+   "b": "automation",
+   "count": 19
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
+   "count": 19
+  },
+  {
+   "a": "humanoid",
+   "b": "reasoning",
+   "count": 16
+  },
+  {
+   "a": "humanoid",
+   "b": "robotics",
+   "count": 16
+  },
+  {
+   "a": "agentic",
+   "b": "humanoid",
+   "count": 15
+  },
+  {
+   "a": "humanoid",
+   "b": "multimodal",
+   "count": 15
+  },
+  {
+   "a": "AI agent",
+   "b": "reasoning",
+   "count": 11
+  },
+  {
+   "a": "RAG",
+   "b": "multimodal",
+   "count": 11
+  },
+  {
+   "a": "automation",
+   "b": "reasoning",
+   "count": 9
+  },
+  {
+   "a": "automation",
+   "b": "robotics",
+   "count": 9
+  },
+  {
+   "a": "fine-tuning",
+   "b": "humanoid",
+   "count": 7
+  },
+  {
+   "a": "AI agent",
+   "b": "agentic",
+   "count": 6
+  },
+  {
+   "a": "RAG",
+   "b": "fine-tuning",
+   "count": 5
+  },
+  {
+   "a": "AI agent",
+   "b": "RAG",
+   "count": 2
+  },
+  {
+   "a": "RAG",
+   "b": "automation",
+   "count": 2
+  }
+ ],
+ "operations": [
+  {
+   "a": "logistics",
+   "b": "warehouse",
+   "count": 4
+  },
+  {
+   "a": "digital twin",
+   "b": "warehouse",
+   "count": 3
+  },
+  {
+   "a": "logistics",
+   "b": "supply chain",
+   "count": 3
+  },
+  {
+   "a": "digital twin",
+   "b": "logistics",
+   "count": 2
+  },
+  {
+   "a": "automation",
+   "b": "supply chain",
+   "count": 1
+  }
+ ],
+ "sport": [
+  {
+   "a": "GPS",
+   "b": "running shoe",
+   "count": 2
+  },
+  {
+   "a": "recovery",
+   "b": "running shoe",
+   "count": 2
+  },
+  {
+   "a": "smartwatch",
+   "b": "wearable",
+   "count": 2
+  },
+  {
+   "a": "GPS",
+   "b": "heart rate",
+   "count": 1
+  },
+  {
+   "a": "heart rate",
+   "b": "running shoe",
+   "count": 1
+  },
+  {
+   "a": "running shoe",
+   "b": "training load",
+   "count": 1
+  }
+ ]
+}
