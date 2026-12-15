@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-15",
+ "generated_by": "regole",
+ "visions": [
+  {
+   "headline": "reasoning: accelerazione netta (1539 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'reasoning' ha 1539 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1539 recenti, 0 precedenti, 1539 in 90 giorni, 3 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning' (arxiv-cs-ai)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 1539 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1077 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~1077 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'reasoning': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 1539 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
+    "kind": "programma",
+    "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
+    "why_now": "Momentum +100 su 1539 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning; Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "reasoning",
+   "sources": [
+    {
+     "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+     "link": "https://arxiv.org/abs/2612.19048",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+     "link": "https://arxiv.org/abs/2612.19228",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+     "link": "https://arxiv.org/abs/2612.19234",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Understanding Complementarity Among Process Reward Models",
+     "link": "https://arxiv.org/abs/2612.19505",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+     "link": "https://arxiv.org/abs/2612.19545",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+     "link": "https://arxiv.org/abs/2612.19555",
+     "source": "arxiv-cs-ai"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 1539,
+    "previous": 0,
+    "evidence_30": 1539
+   }
+  },
+  {
+   "headline": "RAG: accelerazione netta (124 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'RAG' ha 124 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 124 recenti, 0 precedenti, 124 in 90 giorni, 2 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning' (arxiv-cs-ai)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 124 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~87 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~87 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'RAG': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 124 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
+    "kind": "programma",
+    "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
+    "why_now": "Momentum +100 su 124 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning; Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "RAG",
+   "sources": [
+    {
+     "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+     "link": "https://arxiv.org/abs/2612.19048",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding",
+     "link": "https://arxiv.org/abs/2612.21852",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish",
+     "link": "https://arxiv.org/abs/2612.19069",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction",
+     "link": "https://arxiv.org/abs/2612.19434",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture",
+     "link": "https://arxiv.org/abs/2609.16730",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy",
+     "link": "https://arxiv.org/abs/2504.00241",
+     "source": "arxiv-cs-ai"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 124,
+    "previous": 0,
+    "evidence_30": 124
+   }
+  },
+  {
+   "headline": "automation: accelerazione netta (9 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'automation' ha 9 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 9 recenti, 0 precedenti, 9 in 90 giorni, 2 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Survey shows 70% gap between manufacturers’ physical AI goals and readiness' (manufacturingdive)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 9 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~6 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~6 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'automation': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 9 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per gestire 'automation' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
+    "kind": "programma",
+    "target": "PMI manifatturiere/logistiche con processi ancora manuali",
+    "why_now": "Momentum +100 su 9 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Survey shows 70% gap between manufacturers’ physical AI goals and readiness; Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "automation",
+   "sources": [
+    {
+     "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
+     "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+     "link": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How goods-to-person automation helps distributors increase throughput without adding space",
+     "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Data center development in flux after midterm election results",
+     "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How Lego is leveraging automation with its latest Portugal factory",
+     "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
+     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
+     "source": "supplychaindive"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 9,
+    "previous": 0,
+    "evidence_30": 9
+   }
+  },
+  {
+   "headline": "tariff: accelerazione netta (5 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'tariff' ha 5 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 5 recenti, 0 precedenti, 5 in 90 giorni, 2 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'US concludes tariff agreement talks with Vietnam, India' (supplychaindive)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'tariff' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 5 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~4 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~4 nuove evidenze su 'tariff' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'tariff': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 5 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per gestire 'tariff' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
+    "kind": "programma",
+    "target": "PMI manifatturiere/logistiche con processi ancora manuali",
+    "why_now": "Momentum +100 su 5 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: US concludes tariff agreement talks with Vietnam, India; BMW to pay almost $24M for tariff evasion allegations.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'tariff' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "tariff",
+   "sources": [
+    {
+     "title": "US concludes tariff agreement talks with Vietnam, India",
+     "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "BMW to pay almost $24M for tariff evasion allegations",
+     "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Paper, plastic groups respond to new tariff proposal",
+     "link": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Bipartisan push possible to curb Trump tariffs",
+     "link": "https://www.supplychaindive.com/news/bipartisan-push-possible-to-curb-trump-tariffs/874347/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Bipartisan push possible to curb Trump tariffs",
+     "link": "https://www.manufacturingdive.com/news/bipartisan-push-possible-to-curb-trump-tariffs/874502/",
+     "source": "manufacturingdive"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 5,
+    "previous": 0,
+    "evidence_30": 3
+   }
+  },
+  {
+   "headline": "recovery: crescita moderata (7 ora, 4 prima)",
+   "facts": [
+    "In parole semplici: 'recovery' ha 7 evidenze negli ultimi 45 giorni contro 4 nei 45 precedenti, da 3 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 7 recenti, 4 precedenti, 11 in 90 giorni, 3 fonti distinte.",
+    "Momentum +27 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Aphasia-informed lesions and relearning in large language models' (arxiv-api)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'recovery' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 4 a 7 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~5 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~5 nuove evidenze su 'recovery' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'recovery': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 11 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "App per chi segue 'recovery' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "kind": "app",
+    "target": "runner e sportivi amatoriali attenti ai dati",
+    "why_now": "Momentum +27 su 11 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Aphasia-informed lesions and relearning in large language models; tugberkbardak/whoobit (5 stelle GitHub).",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'recovery'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "generated_by": "regole"
+   },
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "recovery",
+   "sources": [
+    {
+     "title": "Aphasia-informed lesions and relearning in large language models",
+     "link": "https://arxiv.org/abs/2612.21873v1",
+     "source": "arxiv-api"
+    },
+    {
+     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
+     "link": "https://github.com/tugberkbardak/whoobit",
+     "source": "github"
+    },
+    {
+     "title": "Learning interpretable Schur forms of recurrent weight matrices",
+     "link": "https://arxiv.org/abs/2612.02840v1",
+     "source": "arxiv-api"
+    },
+    {
+     "title": "Why damaged nerves struggle to heal may come down to a single protein",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "World’s largest trial of robotic knee replacement reveals surprising results",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "Too much exercise could leave your brain stuck in overdrive",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
+     "source": "sciencedaily-sports"
+    }
+   ],
+   "baseline": {
+    "momentum": 27,
+    "recent": 7,
+    "previous": 4,
+    "evidence_30": 7
+   }
+  },
+  {
+   "headline": "wearable: crescita moderata (24 ora, 22 prima)",
+   "facts": [
+    "In parole semplici: 'wearable' ha 24 evidenze negli ultimi 45 giorni contro 22 nei 45 precedenti, da 4 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 24 recenti, 22 precedenti, 46 in 90 giorni, 4 fonti distinte.",
+    "Momentum +4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Decoding of visual image categories with time-domain fNIRS' (arxiv-api)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'wearable' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 22 a 24 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~17 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~17 nuove evidenze su 'wearable' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'wearable': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 46 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "App per chi segue 'wearable' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "kind": "app",
+    "target": "runner e sportivi amatoriali attenti ai dati",
+    "why_now": "Momentum +4 su 46 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Decoding of visual image categories with time-domain fNIRS; leemingynng-create/yuyin (5 stelle GitHub).",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'wearable'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "generated_by": "regole"
+   },
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "wearable",
+   "sources": [
+    {
+     "title": "Decoding of visual image categories with time-domain fNIRS",
+     "link": "https://arxiv.org/abs/2612.20661v1",
+     "source": "arxiv-api"
+    },
+    {
+     "title": "leemingynng-create/yuyin (5 stelle GitHub)",
+     "link": "https://github.com/leemingynng-create/yuyin",
+     "source": "github"
+    },
+    {
+     "title": "MuseAiBot/MuseAi-Glasses (19 stelle GitHub)",
+     "link": "https://github.com/MuseAiBot/MuseAi-Glasses",
+     "source": "github"
+    },
+    {
+     "title": "DarioDML/OpenHoop (8 stelle GitHub)",
+     "link": "https://github.com/DarioDML/OpenHoop",
+     "source": "github"
+    },
+    {
+     "title": "Tiny magnets deep inside the brain could transform Parkinson’s treatment",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "FDA authorizes first wearable device that monitors ketone and blood sugar levels",
+     "link": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-first-wearable-device-continuously-monitors-both-ketone-levels-and-blood-sugar",
+     "source": "hackernews"
+    },
+    {
+     "title": "Wearable device makers are using brain data to train AI without telling users",
+     "link": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users",
+     "source": "hackernews"
+    },
+    {
+     "title": "Norway considers ban on camera-enabled wearable 'pervert glasses'",
+     "link": "https://techcrunch.com/2026/09/02/norway-considers-ban-on-camera-enabled-wearable-pervert-glasses/",
+     "source": "hackernews"
+    },
+    {
+     "title": "Show HN: I spent 3 years building a wearable to understand my back pain",
+     "link": "https://gem-manatee-cd0.notion.site/Back-Pain-Care-A-New-Hope-3cec8d172a2480aab9c5d75cb889b538",
+     "source": "hackernews"
+    }
+   ],
+   "baseline": {
+    "momentum": 4,
+    "recent": 24,
+    "previous": 22,
+    "evidence_30": 13
+   }
+  }
+ ]
+}

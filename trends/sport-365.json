@@ -2,12 +2,18 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 68,
+ "items_scanned": 72,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 149,
+   "evidence_count": 151,
    "sources": [
+    {
+     "title": "Decoding of visual image categories with time-domain fNIRS",
+     "link": "https://arxiv.org/abs/2612.20661v1",
+     "source": "arxiv-api",
+     "published": 1797160510
+    },
     {
      "title": "leemingynng-create/yuyin (5 stelle GitHub)",
      "link": "https://github.com/leemingynng-create/yuyin",
@@ -37,17 +43,11 @@
      "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
      "source": "sciencedaily-sports",
      "published": 1794824535
-    },
-    {
-     "title": "dragonknightk/WearTray (6 stelle GitHub)",
-     "link": "https://github.com/dragonknightk/WearTray",
-     "source": "github",
-     "published": 1794057087
     }
    ],
-   "independent_source_labels": 3,
-   "recent_count": 85,
-   "previous_count": 64,
+   "independent_source_labels": 4,
+   "recent_count": 86,
+   "previous_count": 65,
    "momentum": 14,
    "score_status": "ok"
   },
@@ -110,15 +110,21 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 11,
-   "previous_count": 34,
-   "momentum": -51,
+   "recent_count": 10,
+   "previous_count": 35,
+   "momentum": -56,
    "score_status": "ok"
   },
   {
    "topic": "running shoe",
-   "evidence_count": 22,
+   "evidence_count": 23,
    "sources": [
+    {
+     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
+     "link": "https://github.com/tugberkbardak/whoobit",
+     "source": "github",
+     "published": 1796920133
+    },
     {
      "title": "Ayushxxy/Corvo (25 stelle GitHub)",
      "link": "https://github.com/Ayushxxy/Corvo",
@@ -148,24 +154,30 @@
      "link": "https://github.com/midudev/strands-sdk-video",
      "source": "github",
      "published": 1794568845
-    },
-    {
-     "title": "QaQ-ciallo/MokrRun (15 stelle GitHub)",
-     "link": "https://github.com/QaQ-ciallo/MokrRun",
-     "source": "github",
-     "published": 1794157152
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 20,
+   "recent_count": 21,
    "previous_count": 2,
-   "momentum": 82,
+   "momentum": 83,
    "score_status": "ok"
   },
   {
    "topic": "recovery",
-   "evidence_count": 9,
+   "evidence_count": 11,
    "sources": [
+    {
+     "title": "Aphasia-informed lesions and relearning in large language models",
+     "link": "https://arxiv.org/abs/2612.21873v1",
+     "source": "arxiv-api",
+     "published": 1797242442
+    },
+    {
+     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
+     "link": "https://github.com/tugberkbardak/whoobit",
+     "source": "github",
+     "published": 1796920133
+    },
     {
      "title": "Learning interpretable Schur forms of recurrent weight matrices",
      "link": "https://arxiv.org/abs/2612.02840v1",
@@ -189,22 +201,10 @@
      "link": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
      "source": "sciencedaily-sports",
      "published": 1795037309
-    },
-    {
-     "title": "peol-13/unicum (9 stelle GitHub)",
-     "link": "https://github.com/peol-13/unicum",
-     "source": "github",
-     "published": 1794835140
-    },
-    {
-     "title": "Scientists discover how deep sleep builds muscle, burns fat, and boosts the brain",
-     "link": "https://www.sciencedaily.com/releases/2026/10/261016081140.htm",
-     "source": "sciencedaily-sports",
-     "published": 1792214090
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 9,
+   "recent_count": 11,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"

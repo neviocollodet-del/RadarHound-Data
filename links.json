@@ -3,41 +3,51 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 178
+   "count": 202
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 152
+   "count": 169
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 91
+   "count": 104
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 61
+   "count": 64
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 28
-  },
-  {
-   "a": "agentic",
-   "b": "robotics",
-   "count": 24
-  },
-  {
-   "a": "RAG",
-   "b": "reasoning",
-   "count": 22
+   "count": 30
   },
   {
    "a": "agentic",
    "b": "fine-tuning",
+   "count": 26
+  },
+  {
+   "a": "agentic",
+   "b": "robotics",
+   "count": 25
+  },
+  {
+   "a": "RAG",
+   "b": "reasoning",
+   "count": 23
+  },
+  {
+   "a": "agentic",
+   "b": "automation",
+   "count": 21
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
    "count": 21
   },
   {
@@ -51,19 +61,9 @@
    "count": 20
   },
   {
-   "a": "agentic",
-   "b": "automation",
-   "count": 19
-  },
-  {
-   "a": "reasoning",
-   "b": "robotics",
-   "count": 19
-  },
-  {
    "a": "humanoid",
    "b": "reasoning",
-   "count": 16
+   "count": 17
   },
   {
    "a": "humanoid",
@@ -79,6 +79,11 @@
    "a": "humanoid",
    "b": "multimodal",
    "count": 15
+  },
+  {
+   "a": "RAG",
+   "b": "multimodal",
+   "count": 12
   },
   {
    "a": "AI agent",
@@ -86,43 +91,38 @@
    "count": 11
   },
   {
-   "a": "RAG",
-   "b": "multimodal",
-   "count": 11
-  },
-  {
    "a": "automation",
    "b": "reasoning",
-   "count": 9
+   "count": 11
   },
   {
    "a": "automation",
    "b": "robotics",
    "count": 9
-  },
-  {
-   "a": "fine-tuning",
-   "b": "humanoid",
-   "count": 7
   },
   {
    "a": "AI agent",
    "b": "agentic",
-   "count": 6
+   "count": 8
+  },
+  {
+   "a": "fine-tuning",
+   "b": "humanoid",
+   "count": 8
   },
   {
    "a": "RAG",
    "b": "fine-tuning",
-   "count": 5
+   "count": 6
+  },
+  {
+   "a": "automation",
+   "b": "fine-tuning",
+   "count": 3
   },
   {
    "a": "AI agent",
    "b": "RAG",
-   "count": 2
-  },
-  {
-   "a": "RAG",
-   "b": "automation",
    "count": 2
   }
  ],
@@ -155,12 +155,12 @@
  ],
  "sport": [
   {
-   "a": "GPS",
+   "a": "recovery",
    "b": "running shoe",
-   "count": 2
+   "count": 3
   },
   {
-   "a": "recovery",
+   "a": "GPS",
    "b": "running shoe",
    "count": 2
   },

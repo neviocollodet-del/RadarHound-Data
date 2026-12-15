@@ -2,12 +2,24 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 99,
+ "items_scanned": 105,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 156,
+   "evidence_count": 159,
    "sources": [
+    {
+     "title": "Toyota taps chief supply chain officer for North America",
+     "link": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
+     "source": "supplychaindive",
+     "published": 1797354540
+    },
+    {
+     "title": "House passes bill to map critical supply chain risks",
+     "link": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
+     "source": "supplychaindive",
+     "published": 1797250680
+    },
     {
      "title": "TileAreaNurture/action-audit (8 stelle GitHub)",
      "link": "https://github.com/TileAreaNurture/action-audit",
@@ -31,24 +43,12 @@
      "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
      "source": "supplychaindive",
      "published": 1796938200
-    },
-    {
-     "title": "Boeing supplier raises $960M, plans engineering platform buildout",
-     "link": "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/",
-     "source": "manufacturingdive",
-     "published": 1796835839
-    },
-    {
-     "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-     "link": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-     "source": "supplychaindive",
-     "published": 1796827131
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 76,
-   "previous_count": 80,
-   "momentum": -3,
+   "recent_count": 80,
+   "previous_count": 79,
+   "momentum": 1,
    "score_status": "ok"
   },
   {
@@ -147,8 +147,14 @@
   },
   {
    "topic": "automation",
-   "evidence_count": 8,
+   "evidence_count": 9,
    "sources": [
+    {
+     "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
+     "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
+     "source": "manufacturingdive",
+     "published": 1797354960
+    },
     {
      "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
      "link": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
@@ -178,16 +184,10 @@
      "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
      "source": "supplychaindive",
      "published": 1795540260
-    },
-    {
-     "title": "From PLCs to AI: How Rockwell Automation is evolving in the digital age",
-     "link": "https://www.manufacturingdive.com/news/how-rockwell-automation-evolving-digital-age-plcs-ai-orchestration/875468/",
-     "source": "manufacturingdive",
-     "published": 1795453320
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 8,
+   "recent_count": 9,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"
@@ -223,8 +223,14 @@
   },
   {
    "topic": "tariff",
-   "evidence_count": 4,
+   "evidence_count": 5,
    "sources": [
+    {
+     "title": "US concludes tariff agreement talks with Vietnam, India",
+     "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+     "source": "supplychaindive",
+     "published": 1797337860
+    },
     {
      "title": "BMW to pay almost $24M for tariff evasion allegations",
      "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
@@ -251,10 +257,10 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 4,
+   "recent_count": 5,
    "previous_count": 0,
-   "momentum": null,
-   "score_status": "dati insufficienti"
+   "momentum": 100,
+   "score_status": "ok"
   },
   {
    "topic": "ERP",
