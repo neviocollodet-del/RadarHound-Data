@@ -190,5 +190,311 @@
    "d": "2026-12-15",
    "s": 1062
   }
+ ],
+ "elementalsouls/Claude-BugHunter": [
+  {
+   "d": "2026-12-15",
+   "s": 38683
+  }
+ ],
+ "garrytan/gstack": [
+  {
+   "d": "2026-12-15",
+   "s": 144200
+  }
+ ],
+ "cathrynlavery/diagram-design": [
+  {
+   "d": "2026-12-15",
+   "s": 82314
+  }
+ ],
+ "NVIDIA/SkillSpector": [
+  {
+   "d": "2026-12-15",
+   "s": 29798
+  }
+ ],
+ "openartifactsai/open-artifacts": [
+  {
+   "d": "2026-12-15",
+   "s": 1632
+  }
+ ],
+ "morluto/rea": [
+  {
+   "d": "2026-12-15",
+   "s": 500521
+  }
+ ],
+ "heygen-com/hyperframes": [
+  {
+   "d": "2026-12-15",
+   "s": 106610
+  }
+ ],
+ "wangzan101/Mika": [
+  {
+   "d": "2026-12-15",
+   "s": 11449
+  }
+ ],
+ "1-harshi/universal-patch-manager": [
+  {
+   "d": "2026-12-15",
+   "s": 112
+  }
+ ],
+ "iranl/harmony-ng": [
+  {
+   "d": "2026-12-15",
+   "s": 412
+  }
+ ],
+ "fk0u/once-home": [
+  {
+   "d": "2026-12-15",
+   "s": 213
+  }
+ ],
+ "Teststar217/Tachyon": [
+  {
+   "d": "2026-12-15",
+   "s": 5
+  }
+ ],
+ "Apps2Samsung/Apps2Samsung": [
+  {
+   "d": "2026-12-15",
+   "s": 2957
+  }
+ ],
+ "l6t9/Lampcord": [
+  {
+   "d": "2026-12-15",
+   "s": 183
+  }
+ ],
+ "marcomorosi06/FFmpegGUI": [
+  {
+   "d": "2026-12-15",
+   "s": 229
+  }
+ ],
+ "coacoa2023/z3x-box-desktop-software": [
+  {
+   "d": "2026-12-15",
+   "s": 223
+  }
+ ],
+ "nicolekorber70-collab/xyplorer-desktop-utility": [
+  {
+   "d": "2026-12-15",
+   "s": 231
+  }
+ ],
+ "marimaybe871-oss/wondershare-dvd-creator": [
+  {
+   "d": "2026-12-15",
+   "s": 223
+  }
+ ],
+ "flutter/flutter": [
+  {
+   "d": "2026-12-15",
+   "s": 181628
+  }
+ ],
+ "grapedjuice/ytm-rs": [
+  {
+   "d": "2026-12-15",
+   "s": 4639
+  }
+ ],
+ "OrchestratorInc/agent-orchestrator": [
+  {
+   "d": "2026-12-15",
+   "s": 15882
+  }
+ ],
+ "DeciTerrapinHex/minibin-recycle-bin-cleaner": [
+  {
+   "d": "2026-12-15",
+   "s": 17
+  }
+ ],
+ "AFangTeam/TriBody-Agents": [
+  {
+   "d": "2026-12-15",
+   "s": 274
+  }
+ ],
+ "NVIDIA/NemoClaw": [
+  {
+   "d": "2026-12-15",
+   "s": 23212
+  }
+ ],
+ "beenuar/AiSOC": [
+  {
+   "d": "2026-12-15",
+   "s": 9003
+  }
+ ],
+ "simstudioai/sim": [
+  {
+   "d": "2026-12-15",
+   "s": 30318
+  }
+ ],
+ "firecrawl/firecrawl": [
+  {
+   "d": "2026-12-15",
+   "s": 220732
+  }
+ ],
+ "readest/readest": [
+  {
+   "d": "2026-12-15",
+   "s": 27373
+  }
+ ],
+ "run-llama/liteparse": [
+  {
+   "d": "2026-12-15",
+   "s": 13734
+  }
+ ],
+ "opendatalab/MinerU": [
+  {
+   "d": "2026-12-15",
+   "s": 85242
+  }
+ ],
+ "inkeep/openknowledge": [
+  {
+   "d": "2026-12-15",
+   "s": 5008
+  }
+ ],
+ "eugeniughelbur/obsidian-second-brain": [
+  {
+   "d": "2026-12-15",
+   "s": 5702
+  }
+ ],
+ "hydra-db/selfgraph": [
+  {
+   "d": "2026-12-15",
+   "s": 382
+  }
+ ],
+ "lode-notes/lode": [
+  {
+   "d": "2026-12-15",
+   "s": 27
+  }
+ ],
+ "AlienTechSoftware/notecraft": [
+  {
+   "d": "2026-12-15",
+   "s": 475
+  }
+ ],
+ "LearningCircuit/local-deep-research": [
+  {
+   "d": "2026-12-15",
+   "s": 9799
+  }
+ ],
+ "PapilotAI/papilot": [
+  {
+   "d": "2026-12-15",
+   "s": 535
+  }
+ ],
+ "dw-dengwei/daily-arXiv-ai-enhanced": [
+  {
+   "d": "2026-12-15",
+   "s": 3057
+  }
+ ],
+ "code-yeongyu/oh-my-openagent": [
+  {
+   "d": "2026-12-15",
+   "s": 71532
+  }
+ ],
+ "thedotmack/claude-mem": [
+  {
+   "d": "2026-12-15",
+   "s": 123026
+  }
+ ],
+ "pbakaus/impeccable": [
+  {
+   "d": "2026-12-15",
+   "s": 126932
+  }
+ ],
+ "shahriarnat/Open-Car-Diag": [
+  {
+   "d": "2026-12-15",
+   "s": 17
+  }
+ ],
+ "CopilotKit/OpenBot": [
+  {
+   "d": "2026-12-15",
+   "s": 15819
+  }
+ ],
+ "mastra-ai/mastra": [
+  {
+   "d": "2026-12-15",
+   "s": 30209
+  }
+ ],
+ "omnigent-ai/omnigent": [
+  {
+   "d": "2026-12-15",
+   "s": 11810
+  }
+ ],
+ "openai/openai-agents-python": [
+  {
+   "d": "2026-12-15",
+   "s": 31276
+  }
+ ],
+ "obra/superpowers": [
+  {
+   "d": "2026-12-15",
+   "s": 338480
+  }
+ ],
+ "Skyvern-AI/skyvern": [
+  {
+   "d": "2026-12-15",
+   "s": 23694
+  }
+ ],
+ "dragonked2/alphacode": [
+  {
+   "d": "2026-12-15",
+   "s": 764
+  }
+ ],
+ "ArteVisualenVivo/fabric-pipeline-express-7": [
+  {
+   "d": "2026-12-15",
+   "s": 111
+  }
+ ],
+ "TriliumNext/Trilium": [
+  {
+   "d": "2026-12-15",
+   "s": 39497
+  }
  ]
 }

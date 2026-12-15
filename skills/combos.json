@@ -2,11 +2,37 @@
   "generatedAt": "2026-12-15",
   "combos": [
     {
-      "title": "Flutter + Xtream Codes Deployment Tool",
-      "hypothesis": "Usa 'Flutter' (windows) per la fase di raccolta/preparazione e 'Xtream Codes Deployment Tool' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Oh My Openagent + Xtream Codes Deployment Tool",
+      "hypothesis": "Usa 'Oh My Openagent' (skills) per la fase di raccolta/preparazione e 'Xtream Codes Deployment Tool' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 35.0,
       "skills": [
-        "flutter__flutter",
+        "code-yeongyu__oh-my-openagent",
+        "felipemarifelipemari-sudo__xtream-codes-deployment-tool"
+      ],
+      "categories": [
+        "skills",
+        "automation"
+      ]
+    },
+    {
+      "title": "Mika + Pdf Studio Config",
+      "hypothesis": "Usa 'Mika' (android) per la fase di raccolta/preparazione e 'Pdf Studio Config' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 35.0,
+      "skills": [
+        "wangzan101__mika",
+        "alandavidlopezaa-commits__pdf-studio-config"
+      ],
+      "categories": [
+        "android",
+        "pdf"
+      ]
+    },
+    {
+      "title": "Z3X Box Desktop Software + Xtream Codes Deployment Tool",
+      "hypothesis": "Usa 'Z3X Box Desktop Software' (windows) per la fase di raccolta/preparazione e 'Xtream Codes Deployment Tool' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 35.0,
+      "skills": [
+        "coacoa2023__z3x-box-desktop-software",
         "felipemarifelipemari-sudo__xtream-codes-deployment-tool"
       ],
       "categories": [
@@ -15,11 +41,24 @@
       ]
     },
     {
-      "title": "Pdfcraft + Orca",
-      "hypothesis": "Usa 'Pdfcraft' (pdf) per la fase di raccolta/preparazione e 'Orca' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Oh My Openagent + Z3X Box Desktop Software",
+      "hypothesis": "Usa 'Oh My Openagent' (skills) per la fase di raccolta/preparazione e 'Z3X Box Desktop Software' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 35.0,
       "skills": [
-        "storytold__pdfcraft",
+        "code-yeongyu__oh-my-openagent",
+        "coacoa2023__z3x-box-desktop-software"
+      ],
+      "categories": [
+        "skills",
+        "windows"
+      ]
+    },
+    {
+      "title": "Pdf Studio Config + Orca",
+      "hypothesis": "Usa 'Pdf Studio Config' (pdf) per la fase di raccolta/preparazione e 'Orca' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 35.0,
+      "skills": [
+        "alandavidlopezaa-commits__pdf-studio-config",
         "stablyai__orca"
       ],
       "categories": [
@@ -28,12 +67,12 @@
       ]
     },
     {
-      "title": "Orca + Ai Content Detectors List",
-      "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Ai Content Detectors List' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 26.2,
+      "title": "Orca + Openknowledge",
+      "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Openknowledge' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 32.7,
       "skills": [
         "stablyai__orca",
-        "fahadshaiksmd-sketch__ai-content-detectors-list"
+        "inkeep__openknowledge"
       ],
       "categories": [
         "agents",
