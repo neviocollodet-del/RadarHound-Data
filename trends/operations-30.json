@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 57,
+   "evidence_count": 58,
    "sources": [
     {
      "title": "Toyota taps chief supply chain officer for North America",
@@ -46,9 +46,9 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 27,
+   "recent_count": 28,
    "previous_count": 30,
-   "momentum": -5,
+   "momentum": -3,
    "score_status": "ok"
   },
   {

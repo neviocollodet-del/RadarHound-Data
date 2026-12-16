@@ -1,13 +1,13 @@
 {
- "updated": 1797371368,
+ "updated": 1797380708,
  "sources": {
   "arxiv-cs-ai": {
-   "nuovi": 217,
+   "nuovi": 0,
    "letti": 751,
    "con_keyword": 238
   },
   "arxiv-cs-ro": {
-   "nuovi": 79,
+   "nuovi": 0,
    "letti": 273,
    "con_keyword": 95
   },
@@ -17,12 +17,12 @@
    "con_keyword": 63
   },
   "supplychaindive": {
-   "nuovi": 3,
+   "nuovi": 0,
    "letti": 10,
    "con_keyword": 4
   },
   "manufacturingdive": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 10,
    "con_keyword": 1
   },
@@ -37,7 +37,7 @@
    "con_keyword": 6
   },
   "github:ai-agent": {
-   "nuovi": 2,
+   "nuovi": 1,
    "letti": 20
   },
   "github:llm": {
@@ -45,7 +45,7 @@
    "letti": 20
   },
   "github:robotics": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:supply-chain": {
@@ -53,7 +53,7 @@
    "letti": 20
   },
   "github:logistics": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:warehouse": {
@@ -61,7 +61,7 @@
    "letti": 20
   },
   "github:wearable": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:smartwatch": {
@@ -69,15 +69,15 @@
    "letti": 20
   },
   "github:running": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "arxiv-api:cs.AI": {
-   "nuovi": 17,
+   "nuovi": 0,
    "letti": 50
   },
   "arxiv-api:cs.RO": {
-   "nuovi": 13,
+   "nuovi": 0,
    "letti": 50
   },
   "arxiv-api:cs.SY": {
@@ -85,7 +85,7 @@
    "letti": 0
   },
   "arxiv-api:q-bio.NC": {
-   "nuovi": 2,
+   "nuovi": 0,
    "letti": 50
   },
   "hackernews": {

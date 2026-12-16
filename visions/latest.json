@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "generated_by": "regole",
  "visions": [
   {
@@ -8,7 +8,7 @@
     "In parole semplici: 'reasoning' ha 1539 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
     "Conteggi esatti: 1539 recenti, 0 precedenti, 1539 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models' (arxiv-cs-ro)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
@@ -36,7 +36,7 @@
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1539 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning; Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale.",
+    "why_now": "Momentum +100 su 1539 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models; Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,33 +47,33 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-     "link": "https://arxiv.org/abs/2612.19048",
+     "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+     "link": "https://arxiv.org/abs/2612.21380",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym",
+     "link": "https://arxiv.org/abs/2604.09338",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-     "link": "https://arxiv.org/abs/2612.19228",
+     "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+     "link": "https://arxiv.org/abs/2612.20208",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-     "link": "https://arxiv.org/abs/2612.19234",
+     "title": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
+     "link": "https://arxiv.org/abs/2605.30159",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Understanding Complementarity Among Process Reward Models",
-     "link": "https://arxiv.org/abs/2612.19505",
-     "source": "arxiv-cs-ai"
+     "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+     "link": "https://arxiv.org/abs/2612.22936",
+     "source": "arxiv-cs-ro"
     },
     {
-     "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
-     "link": "https://arxiv.org/abs/2612.19545",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
-     "link": "https://arxiv.org/abs/2612.19555",
+     "title": "Multi-Modal Generative Fuzzy System: Fuzzy Inference Guided Large Model Interactive Question Answering Framework",
+     "link": "https://arxiv.org/abs/2608.14584",
      "source": "arxiv-cs-ai"
     }
    ],
@@ -90,7 +90,7 @@
     "In parole semplici: 'RAG' ha 124 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
     "Conteggi esatti: 124 recenti, 0 precedenti, 124 in 90 giorni, 2 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
@@ -118,7 +118,7 @@
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 124 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning; Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding.",
+    "why_now": "Momentum +100 su 124 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture; Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,26 +129,6 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-     "link": "https://arxiv.org/abs/2612.19048",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding",
-     "link": "https://arxiv.org/abs/2612.21852",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish",
-     "link": "https://arxiv.org/abs/2612.19069",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction",
-     "link": "https://arxiv.org/abs/2612.19434",
-     "source": "arxiv-cs-ai"
-    },
-    {
      "title": "LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture",
      "link": "https://arxiv.org/abs/2609.16730",
      "source": "arxiv-cs-ai"
@@ -156,6 +136,26 @@
     {
      "title": "Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy",
      "link": "https://arxiv.org/abs/2504.00241",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning",
+     "link": "https://arxiv.org/abs/2610.11727",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "How Ground Truth Shapes Retrieval Scores: Evidence-Aware Evaluation of a Retrieval-Augmented Generation System for Breast Lesions",
+     "link": "https://arxiv.org/abs/2610.31606",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+     "link": "https://arxiv.org/abs/2612.19048",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction",
+     "link": "https://arxiv.org/abs/2612.19434",
      "source": "arxiv-cs-ai"
     }
    ],
@@ -408,41 +408,41 @@
    }
   },
   {
-   "headline": "wearable: crescita moderata (24 ora, 22 prima)",
+   "headline": "wearable: rallentamento (23 ora, 23 prima)",
    "facts": [
-    "In parole semplici: 'wearable' ha 24 evidenze negli ultimi 45 giorni contro 22 nei 45 precedenti, da 4 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 24 recenti, 22 precedenti, 46 in 90 giorni, 4 fonti distinte.",
-    "Momentum +4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "In parole semplici: 'wearable' ha 23 evidenze negli ultimi 45 giorni contro 23 nei 45 precedenti, da 4 fonti distinte — rallentamento.",
+    "Conteggi esatti: 23 recenti, 23 precedenti, 46 in 90 giorni, 4 fonti distinte.",
+    "Momentum +0 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'Decoding of visual image categories with time-domain fNIRS' (arxiv-api)."
    ],
    "hypotheses": [
-    "PRO: se il ritmo attuale regge, 'wearable' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 22 a 24 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~17 nuove evidenze da fonti diverse dalle attuali."
+    "PRO: bastano poche evidenze nuove e diverse per trasformare 'wearable' in un segnale vero (ipotesi, non previsione).",
+    "CONTRO: oggi ci sono solo 46 evidenze da 4 fonti: statisticamente e' quasi rumore.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: almeno 16 nuove evidenze in 14 giorni da almeno 2 fonti diverse che parlano di 'wearable'."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~17 nuove evidenze su 'wearable' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni compaiono almeno ~16 evidenze nuove da fonti diverse."
     },
     {
-     "label": "Cresce piano",
-     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+     "label": "Resta piccolo",
+     "text": "Qualche evidenza in piu', ma sempre da poche fonti: non costruire nulla."
     },
     {
-     "label": "Si sgonfia",
-     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'wearable': era un picco, non una direzione."
+     "label": "Svanisce",
+     "text": "Nessuna evidenza nuova: era rumore, il radar lo dimentica da solo."
     }
    ],
-   "confidence": "media",
+   "confidence": "bassa",
    "limits": "Limiti: conteggi su 46 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "App per chi segue 'wearable' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +4 su 46 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Decoding of visual image categories with time-domain fNIRS; leemingynng-create/yuyin (5 stelle GitHub).",
-    "difficulty": 3,
+    "why_now": "Segnale debole ma presente (46 evidenze): chi si muove presto valida a basso costo. Prime fonti collegate: Decoding of visual image categories with time-domain fNIRS; leemingynng-create/yuyin (5 stelle GitHub).",
+    "difficulty": 2,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
     "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'wearable'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
     "generated_by": "regole"
@@ -503,9 +503,9 @@
     }
    ],
    "baseline": {
-    "momentum": 4,
-    "recent": 24,
-    "previous": 22,
+    "momentum": 0,
+    "recent": 23,
+    "previous": 23,
     "evidence_30": 13
    }
   }

@@ -2,11 +2,11 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 105,
+ "items_scanned": 106,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 159,
+   "evidence_count": 161,
    "sources": [
     {
      "title": "Toyota taps chief supply chain officer for North America",
@@ -46,8 +46,8 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 80,
-   "previous_count": 79,
+   "recent_count": 81,
+   "previous_count": 80,
    "momentum": 1,
    "score_status": "ok"
   },
