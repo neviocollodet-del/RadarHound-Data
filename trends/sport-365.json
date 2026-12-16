@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 151,
+   "evidence_count": 150,
    "sources": [
     {
      "title": "Decoding of visual image categories with time-domain fNIRS",
@@ -47,8 +47,8 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 86,
-   "previous_count": 65,
-   "momentum": 14,
+   "previous_count": 64,
+   "momentum": 15,
    "score_status": "ok"
   },
   {

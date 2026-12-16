@@ -3,22 +3,22 @@
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1539 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1611 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1539 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1539 recenti, 0 precedenti, 1539 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1611 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1611 recenti, 0 precedenti, 1611 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models' (arxiv-cs-ro)."
+    "Un segnale concreto tra le fonti: 'SkillRefiner: Offline Skill Refinement from Historical Agent Traces' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1539 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1077 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1611 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1128 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1077 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1128 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1539 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1611 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1539 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models; Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym.",
+    "why_now": "Momentum +100 su 1611 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: SkillRefiner: Offline Skill Refinement from Historical Agent Traces; Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
-     "link": "https://arxiv.org/abs/2612.21380",
-     "source": "arxiv-cs-ro"
-    },
-    {
-     "title": "Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym",
-     "link": "https://arxiv.org/abs/2604.09338",
+     "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+     "link": "https://arxiv.org/abs/2612.22969",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
-     "link": "https://arxiv.org/abs/2612.20208",
+     "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+     "link": "https://arxiv.org/abs/2612.22994",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
-     "link": "https://arxiv.org/abs/2605.30159",
+     "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+     "link": "https://arxiv.org/abs/2612.23041",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
-     "link": "https://arxiv.org/abs/2612.22936",
-     "source": "arxiv-cs-ro"
+     "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+     "link": "https://arxiv.org/abs/2612.23085",
+     "source": "arxiv-cs-ai"
     },
     {
-     "title": "Multi-Modal Generative Fuzzy System: Fuzzy Inference Guided Large Model Interactive Question Answering Framework",
-     "link": "https://arxiv.org/abs/2608.14584",
+     "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+     "link": "https://arxiv.org/abs/2612.23378",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
+     "link": "https://arxiv.org/abs/2612.23505",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1539,
+    "recent": 1611,
     "previous": 0,
-    "evidence_30": 1539
+    "evidence_30": 1570
    }
   },
   {
-   "headline": "RAG: accelerazione netta (124 ora, 0 prima)",
+   "headline": "RAG: accelerazione netta (130 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 124 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 124 recenti, 0 precedenti, 124 in 90 giorni, 2 fonti distinte.",
+    "In parole semplici: 'RAG' ha 130 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 130 recenti, 0 precedenti, 130 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 124 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~87 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 130 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~91 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~87 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~91 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 124 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 130 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 124 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture; Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy.",
+    "why_now": "Momentum +100 su 130 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification; R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,60 +129,60 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture",
-     "link": "https://arxiv.org/abs/2609.16730",
+     "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+     "link": "https://arxiv.org/abs/2612.22966",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy",
-     "link": "https://arxiv.org/abs/2504.00241",
+     "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
+     "link": "https://arxiv.org/abs/2612.23698",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning",
-     "link": "https://arxiv.org/abs/2610.11727",
+     "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+     "link": "https://arxiv.org/abs/2612.23986",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "How Ground Truth Shapes Retrieval Scores: Evidence-Aware Evaluation of a Retrieval-Augmented Generation System for Breast Lesions",
-     "link": "https://arxiv.org/abs/2610.31606",
+     "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+     "link": "https://arxiv.org/abs/2612.25038",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-     "link": "https://arxiv.org/abs/2612.19048",
+     "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+     "link": "https://arxiv.org/abs/2612.05414",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction",
-     "link": "https://arxiv.org/abs/2612.19434",
-     "source": "arxiv-cs-ai"
+     "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+     "link": "https://arxiv.org/abs/2612.25038v1",
+     "source": "arxiv-api"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 124,
+    "recent": 130,
     "previous": 0,
-    "evidence_30": 124
+    "evidence_30": 129
    }
   },
   {
-   "headline": "automation: accelerazione netta (9 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (10 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'automation' ha 9 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 9 recenti, 0 precedenti, 9 in 90 giorni, 2 fonti distinte.",
+    "In parole semplici: 'automation' ha 10 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 10 recenti, 0 precedenti, 10 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'Survey shows 70% gap between manufacturers’ physical AI goals and readiness' (manufacturingdive)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 9 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~6 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 10 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~7 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~6 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~7 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -194,13 +194,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 9 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 10 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per gestire 'automation' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
     "kind": "programma",
     "target": "PMI manifatturiere/logistiche con processi ancora manuali",
-    "why_now": "Momentum +100 su 9 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Survey shows 70% gap between manufacturers’ physical AI goals and readiness; Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup.",
+    "why_now": "Momentum +100 su 10 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Survey shows 70% gap between manufacturers’ physical AI goals and readiness; FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub).",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -214,6 +214,11 @@
      "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
      "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
      "source": "manufacturingdive"
+    },
+    {
+     "title": "FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub)",
+     "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
+     "source": "github"
     },
     {
      "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
@@ -234,18 +239,13 @@
      "title": "How Lego is leveraging automation with its latest Portugal factory",
      "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
      "source": "supplychaindive"
-    },
-    {
-     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
-     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
-     "source": "supplychaindive"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 9,
+    "recent": 10,
     "previous": 0,
-    "evidence_30": 9
+    "evidence_30": 10
    }
   },
   {
@@ -404,7 +404,7 @@
     "momentum": 27,
     "recent": 7,
     "previous": 4,
-    "evidence_30": 7
+    "evidence_30": 6
    }
   },
   {
@@ -506,7 +506,7 @@
     "momentum": 0,
     "recent": 23,
     "previous": 23,
-    "evidence_30": 13
+    "evidence_30": 12
    }
   }
  ]

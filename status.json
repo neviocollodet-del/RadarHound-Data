@@ -1,15 +1,15 @@
 {
- "updated": 1797380708,
+ "updated": 1797434737,
  "sources": {
   "arxiv-cs-ai": {
-   "nuovi": 0,
-   "letti": 751,
-   "con_keyword": 238
+   "nuovi": 116,
+   "letti": 453,
+   "con_keyword": 144
   },
   "arxiv-cs-ro": {
-   "nuovi": 0,
-   "letti": 273,
-   "con_keyword": 95
+   "nuovi": 34,
+   "letti": 149,
+   "con_keyword": 43
   },
   "huggingface-blog": {
    "nuovi": 36,
@@ -17,7 +17,7 @@
    "con_keyword": 63
   },
   "supplychaindive": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 10,
    "con_keyword": 4
   },
@@ -45,39 +45,27 @@
    "letti": 20
   },
   "github:robotics": {
-   "nuovi": 0,
-   "letti": 20
-  },
-  "github:supply-chain": {
    "nuovi": 1,
    "letti": 20
   },
+  "github:supply-chain": {
+   "nuovi": 0,
+   "letti": 20
+  },
   "github:logistics": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
-  "github:warehouse": {
-   "nuovi": 0,
-   "letti": 20
-  },
-  "github:wearable": {
-   "nuovi": 0,
-   "letti": 20
-  },
-  "github:smartwatch": {
-   "nuovi": 0,
-   "letti": 20
-  },
-  "github:running": {
-   "nuovi": 0,
-   "letti": 20
-  },
+  "github:warehouse": "errore: HTTP Error 403: rate limit exceeded",
+  "github:wearable": "errore: HTTP Error 403: rate limit exceeded",
+  "github:smartwatch": "errore: HTTP Error 403: rate limit exceeded",
+  "github:running": "errore: HTTP Error 403: rate limit exceeded",
   "arxiv-api:cs.AI": {
-   "nuovi": 0,
+   "nuovi": 15,
    "letti": 50
   },
   "arxiv-api:cs.RO": {
-   "nuovi": 0,
+   "nuovi": 13,
    "letti": 50
   },
   "arxiv-api:cs.SY": {

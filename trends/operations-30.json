@@ -46,14 +46,14 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 28,
-   "previous_count": 30,
-   "momentum": -3,
+   "recent_count": 29,
+   "previous_count": 29,
+   "momentum": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 19,
+   "evidence_count": 18,
    "sources": [
     {
      "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
@@ -94,14 +94,26 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 10,
-   "previous_count": 9,
-   "momentum": 5,
+   "previous_count": 8,
+   "momentum": 11,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 11,
+   "evidence_count": 13,
    "sources": [
+    {
+     "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
+     "link": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
+     "source": "supplychaindive",
+     "published": 1797423000
+    },
+    {
+     "title": "FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub)",
+     "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
+     "source": "github",
+     "published": 1797278257
+    },
     {
      "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
      "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
@@ -125,35 +137,29 @@
      "link": "https://github.com/muneeb-io/skycargo-oss",
      "source": "github",
      "published": 1796040993
-    },
-    {
-     "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
-     "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
-     "source": "supplychaindive",
-     "published": 1795632060
-    },
-    {
-     "title": "beltromatti/start-hack-munich-2026 (4 stelle GitHub)",
-     "link": "https://github.com/beltromatti/start-hack-munich-2026",
-     "source": "github",
-     "published": 1795346650
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 4,
+   "recent_count": 6,
    "previous_count": 7,
-   "momentum": -27,
+   "momentum": -8,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 9,
+   "evidence_count": 10,
    "sources": [
     {
      "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
      "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
      "source": "manufacturingdive",
      "published": 1797354960
+    },
+    {
+     "title": "FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub)",
+     "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
+     "source": "github",
+     "published": 1797278257
     },
     {
      "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
@@ -178,18 +184,12 @@
      "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
      "source": "supplychaindive",
      "published": 1796051040
-    },
-    {
-     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
-     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
-     "source": "supplychaindive",
-     "published": 1795540260
     }
    ],
-   "independent_source_labels": 2,
-   "recent_count": 4,
+   "independent_source_labels": 3,
+   "recent_count": 5,
    "previous_count": 5,
-   "momentum": -11,
+   "momentum": 0,
    "score_status": "ok"
   },
   {
