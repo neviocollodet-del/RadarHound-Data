@@ -2,12 +2,30 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 106,
+ "items_scanned": 110,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 160,
+   "evidence_count": 162,
    "sources": [
+    {
+     "title": "FedEx’s peak season operations receive a helping hand from robots",
+     "link": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
+     "source": "supplychaindive",
+     "published": 1797434820
+    },
+    {
+     "title": "Meridiosourcing/aql-z14-sourcing-checklists (61 stelle GitHub)",
+     "link": "https://github.com/Meridiosourcing/aql-z14-sourcing-checklists",
+     "source": "github",
+     "published": 1797425627
+    },
+    {
+     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
+     "link": "https://github.com/crateosai/warehouse-twin",
+     "source": "github",
+     "published": 1797380325
+    },
     {
      "title": "Toyota taps chief supply chain officer for North America",
      "link": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
@@ -25,36 +43,24 @@
      "link": "https://github.com/TileAreaNurture/action-audit",
      "source": "github",
      "published": 1797228758
-    },
-    {
-     "title": "PikemanCupola/workflow-lens (8 stelle GitHub)",
-     "link": "https://github.com/PikemanCupola/workflow-lens",
-     "source": "github",
-     "published": 1797228745
-    },
-    {
-     "title": "civilchauffeurheal/action-scope (8 stelle GitHub)",
-     "link": "https://github.com/civilchauffeurheal/action-scope",
-     "source": "github",
-     "published": 1797228732
-    },
-    {
-     "title": "PepsiCo puts food, beverage supply chain combination on ice",
-     "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
-     "source": "supplychaindive",
-     "published": 1796938200
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 83,
-   "previous_count": 77,
-   "momentum": 4,
+   "recent_count": 87,
+   "previous_count": 75,
+   "momentum": 7,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 65,
+   "evidence_count": 66,
    "sources": [
+    {
+     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
+     "link": "https://github.com/crateosai/warehouse-twin",
+     "source": "github",
+     "published": 1797380325
+    },
     {
      "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
      "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
@@ -84,18 +90,12 @@
      "link": "https://github.com/suatalikoch/transportdigital",
      "source": "github",
      "published": 1795797650
-    },
-    {
-     "title": "MChuvilevM/1C-chestny-znak-warehouse (13 stelle GitHub)",
-     "link": "https://github.com/MChuvilevM/1C-chestny-znak-warehouse",
-     "source": "github",
-     "published": 1795604520
     }
    ],
    "independent_source_labels": 3,
    "recent_count": 35,
-   "previous_count": 30,
-   "momentum": 8,
+   "previous_count": 31,
+   "momentum": 6,
    "score_status": "ok"
   },
   {
@@ -194,7 +194,7 @@
   },
   {
    "topic": "digital twin",
-   "evidence_count": 7,
+   "evidence_count": 8,
    "sources": [
     {
      "title": "suatalikoch/transportdigital (1 stelle GitHub)",
@@ -216,9 +216,9 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 4,
+   "recent_count": 5,
    "previous_count": 3,
-   "momentum": 14,
+   "momentum": 25,
    "score_status": "ok"
   },
   {

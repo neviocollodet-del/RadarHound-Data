@@ -3,12 +3,12 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 213
+   "count": 216
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 179
+   "count": 188
   },
   {
    "a": "fine-tuning",
@@ -18,7 +18,7 @@
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 67
+   "count": 70
   },
   {
    "a": "fine-tuning",
@@ -28,6 +28,11 @@
   {
    "a": "agentic",
    "b": "fine-tuning",
+   "count": 29
+  },
+  {
+   "a": "RAG",
+   "b": "reasoning",
    "count": 26
   },
   {
@@ -37,22 +42,17 @@
   },
   {
    "a": "RAG",
-   "b": "reasoning",
-   "count": 24
-  },
-  {
-   "a": "RAG",
    "b": "agentic",
-   "count": 22
-  },
-  {
-   "a": "agentic",
-   "b": "automation",
-   "count": 22
+   "count": 23
   },
   {
    "a": "reasoning",
    "b": "robotics",
+   "count": 23
+  },
+  {
+   "a": "agentic",
+   "b": "automation",
    "count": 22
   },
   {
@@ -68,7 +68,7 @@
   {
    "a": "humanoid",
    "b": "multimodal",
-   "count": 16
+   "count": 18
   },
   {
    "a": "humanoid",
@@ -86,19 +86,19 @@
    "count": 14
   },
   {
+   "a": "AI agent",
+   "b": "reasoning",
+   "count": 13
+  },
+  {
    "a": "RAG",
    "b": "multimodal",
    "count": 13
   },
   {
    "a": "AI agent",
-   "b": "reasoning",
-   "count": 12
-  },
-  {
-   "a": "AI agent",
    "b": "agentic",
-   "count": 9
+   "count": 10
   },
   {
    "a": "automation",
@@ -118,7 +118,7 @@
   {
    "a": "automation",
    "b": "fine-tuning",
-   "count": 3
+   "count": 5
   },
   {
    "a": "AI agent",
@@ -155,6 +155,11 @@
   {
    "a": "automation",
    "b": "supply chain",
+   "count": 1
+  },
+  {
+   "a": "supply chain",
+   "b": "warehouse",
    "count": 1
   }
  ],

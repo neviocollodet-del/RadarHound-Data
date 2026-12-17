@@ -1,24 +1,24 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1611 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1671 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1611 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1611 recenti, 0 precedenti, 1611 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1671 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1671 recenti, 0 precedenti, 1671 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'SkillRefiner: Offline Skill Refinement from Historical Agent Traces' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1611 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1128 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1671 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1170 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1128 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1170 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1611 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1671 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1611 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: SkillRefiner: Offline Skill Refinement from Historical Agent Traces; Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging.",
+    "why_now": "Momentum +100 su 1671 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning; AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-     "link": "https://arxiv.org/abs/2612.22969",
+     "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+     "link": "https://arxiv.org/abs/2612.25152",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-     "link": "https://arxiv.org/abs/2612.22994",
+     "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+     "link": "https://arxiv.org/abs/2612.25217",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-     "link": "https://arxiv.org/abs/2612.23041",
+     "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+     "link": "https://arxiv.org/abs/2612.25357",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
-     "link": "https://arxiv.org/abs/2612.23085",
+     "title": "Can LLMs Plan Without PDDL Post-Training?",
+     "link": "https://arxiv.org/abs/2612.25471",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
-     "link": "https://arxiv.org/abs/2612.23378",
+     "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+     "link": "https://arxiv.org/abs/2612.25641",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
-     "link": "https://arxiv.org/abs/2612.23505",
+     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+     "link": "https://arxiv.org/abs/2612.25837",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1611,
+    "recent": 1671,
     "previous": 0,
-    "evidence_30": 1570
+    "evidence_30": 1517
    }
   },
   {
-   "headline": "RAG: accelerazione netta (130 ora, 0 prima)",
+   "headline": "RAG: accelerazione netta (138 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 130 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 130 recenti, 0 precedenti, 130 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'RAG' ha 138 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 138 recenti, 0 precedenti, 138 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 130 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~91 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 138 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~97 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~91 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~97 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 130 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 138 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 130 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification; R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design.",
+    "why_now": "Momentum +100 su 138 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents; TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,41 +129,41 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-     "link": "https://arxiv.org/abs/2612.22966",
+     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+     "link": "https://arxiv.org/abs/2612.25837",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
-     "link": "https://arxiv.org/abs/2612.23698",
+     "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+     "link": "https://arxiv.org/abs/2612.25259",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
-     "link": "https://arxiv.org/abs/2612.23986",
+     "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+     "link": "https://arxiv.org/abs/2506.21931",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
-     "link": "https://arxiv.org/abs/2612.25038",
+     "title": "Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private",
+     "link": "https://arxiv.org/abs/2511.07637",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
-     "link": "https://arxiv.org/abs/2612.05414",
+     "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
+     "link": "https://arxiv.org/abs/2604.08920",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
-     "link": "https://arxiv.org/abs/2612.25038v1",
-     "source": "arxiv-api"
+     "title": "RAG-Stack: Co-Optimizing RAG Serving Performance and Quality",
+     "link": "https://arxiv.org/abs/2608.03487",
+     "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 130,
+    "recent": 138,
     "previous": 0,
-    "evidence_30": 129
+    "evidence_30": 130
    }
   },
   {
@@ -408,30 +408,30 @@
    }
   },
   {
-   "headline": "wearable: rallentamento (23 ora, 23 prima)",
+   "headline": "wearable: rallentamento (22 ora, 24 prima)",
    "facts": [
-    "In parole semplici: 'wearable' ha 23 evidenze negli ultimi 45 giorni contro 23 nei 45 precedenti, da 4 fonti distinte — rallentamento.",
-    "Conteggi esatti: 23 recenti, 23 precedenti, 46 in 90 giorni, 4 fonti distinte.",
-    "Momentum +0 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "In parole semplici: 'wearable' ha 22 evidenze negli ultimi 45 giorni contro 24 nei 45 precedenti, da 4 fonti distinte — rallentamento.",
+    "Conteggi esatti: 22 recenti, 24 precedenti, 46 in 90 giorni, 4 fonti distinte.",
+    "Momentum -4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'Decoding of visual image categories with time-domain fNIRS' (arxiv-api)."
    ],
    "hypotheses": [
-    "PRO: bastano poche evidenze nuove e diverse per trasformare 'wearable' in un segnale vero (ipotesi, non previsione).",
-    "CONTRO: oggi ci sono solo 46 evidenze da 4 fonti: statisticamente e' quasi rumore.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: almeno 16 nuove evidenze in 14 giorni da almeno 2 fonti diverse che parlano di 'wearable'."
+    "PRO (inversa): il calo da 24 a 22 evidenze puo' semplicemente chiudere un ciclo di hype su 'wearable', non dimostrare che il tema sia morto (ipotesi, non previsione).",
+    "CONTRO: con momentum -4 il segnale si sta allontanando, non avvicinando.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: servono almeno ~12 nuove evidenze in 14 giorni per parlare di ripresa di 'wearable'."
    ],
    "scenarios": [
     {
-     "label": "Si conferma",
-     "text": "Entro 14 giorni compaiono almeno ~16 evidenze nuove da fonti diverse."
+     "label": "Ripresa",
+     "text": "Entro 14 giorni le evidenze su 'wearable' tornano sopra la meta' delle precedenti."
     },
     {
-     "label": "Resta piccolo",
-     "text": "Qualche evidenza in piu', ma sempre da poche fonti: non costruire nulla."
+     "label": "Resta debole",
+     "text": "Poche evidenze sparse: tema archiviato, nessun costo da sostenere."
     },
     {
-     "label": "Svanisce",
-     "text": "Nessuna evidenza nuova: era rumore, il radar lo dimentica da solo."
+     "label": "Scompare",
+     "text": "Nessuna evidenza nuova: il radar lo rimuove da solo alla prossima finestra."
     }
    ],
    "confidence": "bassa",
@@ -503,10 +503,10 @@
     }
    ],
    "baseline": {
-    "momentum": 0,
-    "recent": 23,
-    "previous": 23,
-    "evidence_30": 12
+    "momentum": -4,
+    "recent": 22,
+    "previous": 24,
+    "evidence_30": 11
    }
   }
  ]
