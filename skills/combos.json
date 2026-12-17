@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "combos": [
     {
-      "title": "Pdfcraft + Artex",
-      "hypothesis": "Usa 'Pdfcraft' (pdf) per la fase di raccolta/preparazione e 'Artex' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Paperclip + Dify",
+      "hypothesis": "Usa 'Paperclip' (skills) per la fase di raccolta/preparazione e 'Dify' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 100,
       "skills": [
-        "storytold__pdfcraft",
-        "baarai__artex"
+        "paperclipai__paperclip",
+        "langgenius__dify"
       ],
       "categories": [
-        "pdf",
-        "agents"
+        "skills",
+        "automation"
       ]
     },
     {
       "title": "Mika + Pdfcraft",
       "hypothesis": "Usa 'Mika' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 93.8,
+      "score": 100,
       "skills": [
         "wangzan101__mika",
         "storytold__pdfcraft"
@@ -28,9 +28,22 @@
       ]
     },
     {
+      "title": "Minibin Recycle Bin Cleaner + Dify",
+      "hypothesis": "Usa 'Minibin Recycle Bin Cleaner' (windows) per la fase di raccolta/preparazione e 'Dify' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 100,
+      "skills": [
+        "deciterrapinhex__minibin-recycle-bin-cleaner",
+        "langgenius__dify"
+      ],
+      "categories": [
+        "windows",
+        "automation"
+      ]
+    },
+    {
       "title": "Paperclip + Minibin Recycle Bin Cleaner",
       "hypothesis": "Usa 'Paperclip' (skills) per la fase di raccolta/preparazione e 'Minibin Recycle Bin Cleaner' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 91.2,
+      "score": 100,
       "skills": [
         "paperclipai__paperclip",
         "deciterrapinhex__minibin-recycle-bin-cleaner"
@@ -41,42 +54,29 @@
       ]
     },
     {
-      "title": "Artex + Openknowledge",
-      "hypothesis": "Usa 'Artex' (agents) per la fase di raccolta/preparazione e 'Openknowledge' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 73.3,
+      "title": "Pdfcraft + Hermes Agent",
+      "hypothesis": "Usa 'Pdfcraft' (pdf) per la fase di raccolta/preparazione e 'Hermes Agent' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 100,
       "skills": [
-        "baarai__artex",
-        "inkeep__openknowledge"
+        "storytold__pdfcraft",
+        "nousresearch__hermes-agent"
+      ],
+      "categories": [
+        "pdf",
+        "agents"
+      ]
+    },
+    {
+      "title": "Hermes Agent + Local Deep Research",
+      "hypothesis": "Usa 'Hermes Agent' (agents) per la fase di raccolta/preparazione e 'Local Deep Research' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 69.0,
+      "skills": [
+        "nousresearch__hermes-agent",
+        "learningcircuit__local-deep-research"
       ],
       "categories": [
         "agents",
         "research"
-      ]
-    },
-    {
-      "title": "Paperclip + N8N",
-      "hypothesis": "Usa 'Paperclip' (skills) per la fase di raccolta/preparazione e 'N8N' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 67.5,
-      "skills": [
-        "paperclipai__paperclip",
-        "n8n-io__n8n"
-      ],
-      "categories": [
-        "skills",
-        "automation"
-      ]
-    },
-    {
-      "title": "Minibin Recycle Bin Cleaner + N8N",
-      "hypothesis": "Usa 'Minibin Recycle Bin Cleaner' (windows) per la fase di raccolta/preparazione e 'N8N' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 58.7,
-      "skills": [
-        "deciterrapinhex__minibin-recycle-bin-cleaner",
-        "n8n-io__n8n"
-      ],
-      "categories": [
-        "windows",
-        "automation"
       ]
     }
   ]
