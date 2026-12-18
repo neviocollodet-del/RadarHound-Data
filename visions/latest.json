@@ -1,24 +1,24 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1671 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1737 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1671 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1671 recenti, 0 precedenti, 1671 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1737 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1737 recenti, 0 precedenti, 1737 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Decision-Process Cards: Rethinking How RL Claims Are Reported' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1671 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1170 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1737 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1216 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1170 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1216 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1671 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1737 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1671 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning; AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics.",
+    "why_now": "Momentum +100 su 1737 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Decision-Process Cards: Rethinking How RL Claims Are Reported; Forging Obstacles into Reasoning via Guided Exploration.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-     "link": "https://arxiv.org/abs/2612.25152",
+     "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+     "link": "https://arxiv.org/abs/2612.27947",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-     "link": "https://arxiv.org/abs/2612.25217",
+     "title": "Forging Obstacles into Reasoning via Guided Exploration",
+     "link": "https://arxiv.org/abs/2612.27975",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-     "link": "https://arxiv.org/abs/2612.25357",
+     "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+     "link": "https://arxiv.org/abs/2612.28117",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Can LLMs Plan Without PDDL Post-Training?",
-     "link": "https://arxiv.org/abs/2612.25471",
+     "title": "WeLA: Everything as Evidence for Local Personal Agents",
+     "link": "https://arxiv.org/abs/2612.28175",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
-     "link": "https://arxiv.org/abs/2612.25641",
+     "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
+     "link": "https://arxiv.org/abs/2612.28357",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-     "link": "https://arxiv.org/abs/2612.25837",
+     "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+     "link": "https://arxiv.org/abs/2612.28470",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1671,
+    "recent": 1737,
     "previous": 0,
-    "evidence_30": 1517
+    "evidence_30": 1515
    }
   },
   {
-   "headline": "RAG: accelerazione netta (138 ora, 0 prima)",
+   "headline": "RAG: accelerazione netta (141 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 138 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 138 recenti, 0 precedenti, 138 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'RAG' ha 141 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 141 recenti, 0 precedenti, 141 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 138 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~97 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 141 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~99 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~97 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~99 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 138 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 141 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 138 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents; TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG.",
+    "why_now": "Momentum +100 su 141 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG; Torn, Stale, or Exposed: What Vector Indexes Show When Wikipedia Edits Arrive Late or Are Undone.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,41 +129,41 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-     "link": "https://arxiv.org/abs/2612.25837",
+     "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+     "link": "https://arxiv.org/abs/2612.27273",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-     "link": "https://arxiv.org/abs/2612.25259",
+     "title": "Torn, Stale, or Exposed: What Vector Indexes Show When Wikipedia Edits Arrive Late or Are Undone",
+     "link": "https://arxiv.org/abs/2612.27585",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
-     "link": "https://arxiv.org/abs/2506.21931",
+     "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An",
+     "link": "https://arxiv.org/abs/2612.28042",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private",
-     "link": "https://arxiv.org/abs/2511.07637",
+     "title": "Building Agentic Inference Platforms: The Case for Storage",
+     "link": "https://arxiv.org/abs/2612.29155",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
-     "link": "https://arxiv.org/abs/2604.08920",
-     "source": "arxiv-cs-ai"
+     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+     "link": "https://arxiv.org/abs/2612.27440",
+     "source": "arxiv-cs-ro"
     },
     {
-     "title": "RAG-Stack: Co-Optimizing RAG Serving Performance and Quality",
-     "link": "https://arxiv.org/abs/2608.03487",
-     "source": "arxiv-cs-ai"
+     "title": "Building Agentic Inference Platforms: The Case for Storage",
+     "link": "https://arxiv.org/abs/2612.29155v1",
+     "source": "arxiv-api"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 138,
+    "recent": 141,
     "previous": 0,
-    "evidence_30": 130
+    "evidence_30": 127
    }
   },
   {
@@ -506,7 +506,7 @@
     "momentum": -4,
     "recent": 22,
     "previous": 24,
-    "evidence_30": 11
+    "evidence_30": 10
    }
   }
  ]

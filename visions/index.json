@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-18",
+  "headlines": [
+   "reasoning: accelerazione netta (1737 ora, 0 prima)",
+   "RAG: accelerazione netta (141 ora, 0 prima)",
+   "automation: accelerazione netta (10 ora, 0 prima)",
+   "tariff: accelerazione netta (5 ora, 0 prima)",
+   "recovery: crescita moderata (7 ora, 4 prima)",
+   "wearable: rallentamento (22 ora, 24 prima)"
+  ]
+ },
+ {
   "date": "2026-12-17",
   "headlines": [
    "reasoning: accelerazione netta (1671 ora, 0 prima)",

@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 72,
+ "items_scanned": 73,
  "items": [
   {
    "topic": "wearable",
@@ -46,9 +46,9 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 86,
-   "previous_count": 63,
-   "momentum": 15,
+   "recent_count": 85,
+   "previous_count": 64,
+   "momentum": 14,
    "score_status": "ok"
   },
   {
@@ -117,7 +117,7 @@
   },
   {
    "topic": "running shoe",
-   "evidence_count": 23,
+   "evidence_count": 24,
    "sources": [
     {
      "title": "tugberkbardak/whoobit (5 stelle GitHub)",
@@ -144,20 +144,20 @@
      "published": 1795028420
     },
     {
+     "title": "mengkongjiandie/sportworld-gui (5 stelle GitHub)",
+     "link": "https://github.com/mengkongjiandie/sportworld-gui",
+     "source": "github",
+     "published": 1795002374
+    },
+    {
      "title": "peol-13/unicum (9 stelle GitHub)",
      "link": "https://github.com/peol-13/unicum",
      "source": "github",
      "published": 1794835140
-    },
-    {
-     "title": "midudev/strands-sdk-video (9 stelle GitHub)",
-     "link": "https://github.com/midudev/strands-sdk-video",
-     "source": "github",
-     "published": 1794568845
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 21,
+   "recent_count": 22,
    "previous_count": 2,
    "momentum": 83,
    "score_status": "ok"

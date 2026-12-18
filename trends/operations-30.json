@@ -2,12 +2,18 @@
  "sector_id": "operations",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 57,
+ "items_scanned": 55,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 61,
+   "evidence_count": 60,
    "sources": [
+    {
+     "title": "2026’s top supply chain executive hires",
+     "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
+     "source": "supplychaindive",
+     "published": 1797511680
+    },
     {
      "title": "FedEx’s peak season operations receive a helping hand from robots",
      "link": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
@@ -37,18 +43,12 @@
      "link": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
      "source": "supplychaindive",
      "published": 1797250680
-    },
-    {
-     "title": "TileAreaNurture/action-audit (8 stelle GitHub)",
-     "link": "https://github.com/TileAreaNurture/action-audit",
-     "source": "github",
-     "published": 1797228758
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 30,
-   "previous_count": 31,
-   "momentum": -2,
+   "recent_count": 33,
+   "previous_count": 27,
+   "momentum": 10,
    "score_status": "ok"
   },
   {
@@ -103,6 +103,12 @@
    "evidence_count": 13,
    "sources": [
     {
+     "title": "2026’s top supply chain executive hires",
+     "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
+     "source": "supplychaindive",
+     "published": 1797511680
+    },
+    {
      "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
      "link": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
      "source": "supplychaindive",
@@ -131,18 +137,12 @@
      "link": "https://github.com/CoinCeylon/Beluga",
      "source": "github",
      "published": 1796405331
-    },
-    {
-     "title": "muneeb-io/skycargo-oss (5 stelle GitHub)",
-     "link": "https://github.com/muneeb-io/skycargo-oss",
-     "source": "github",
-     "published": 1796040993
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 6,
-   "previous_count": 7,
-   "momentum": -8,
+   "recent_count": 8,
+   "previous_count": 5,
+   "momentum": 23,
    "score_status": "ok"
   },
   {
@@ -187,9 +187,9 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 5,
-   "previous_count": 5,
-   "momentum": 0,
+   "recent_count": 4,
+   "previous_count": 6,
+   "momentum": -20,
    "score_status": "ok"
   },
   {

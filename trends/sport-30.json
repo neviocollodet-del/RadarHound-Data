@@ -2,11 +2,11 @@
  "sector_id": "sport",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 21,
+ "items_scanned": 20,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 11,
+   "evidence_count": 10,
    "sources": [
     {
      "title": "Decoding of visual image categories with time-domain fNIRS",
@@ -31,23 +31,17 @@
      "link": "https://github.com/DarioDML/OpenHoop",
      "source": "github",
      "published": 1795569621
-    },
-    {
-     "title": "Tiny magnets deep inside the brain could transform Parkinson’s treatment",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
-     "source": "sciencedaily-sports",
-     "published": 1794973764
     }
    ],
-   "independent_source_labels": 4,
+   "independent_source_labels": 3,
    "recent_count": 4,
-   "previous_count": 7,
-   "momentum": -27,
+   "previous_count": 6,
+   "momentum": -20,
    "score_status": "ok"
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 9,
+   "evidence_count": 8,
    "sources": [
     {
      "title": "geclon/Loxis (5 stelle GitHub)",
@@ -72,18 +66,12 @@
      "link": "https://github.com/lubaretsi/georgian-for-garmin",
      "source": "github",
      "published": 1795151052
-    },
-    {
-     "title": "jiabenguiyin/hongguo-watch (183 stelle GitHub)",
-     "link": "https://github.com/jiabenguiyin/hongguo-watch",
-     "source": "github",
-     "published": 1794918909
     }
    ],
    "independent_source_labels": 2,
    "recent_count": 3,
-   "previous_count": 6,
-   "momentum": -33,
+   "previous_count": 5,
+   "momentum": -25,
    "score_status": "ok"
   },
   {
@@ -135,7 +123,7 @@
   },
   {
    "topic": "running shoe",
-   "evidence_count": 4,
+   "evidence_count": 5,
    "sources": [
     {
      "title": "tugberkbardak/whoobit (5 stelle GitHub)",
@@ -160,11 +148,17 @@
      "link": "https://github.com/alisenn/stridefree",
      "source": "github",
      "published": 1795028420
+    },
+    {
+     "title": "mengkongjiandie/sportworld-gui (5 stelle GitHub)",
+     "link": "https://github.com/mengkongjiandie/sportworld-gui",
+     "source": "github",
+     "published": 1795002374
     }
    ],
    "independent_source_labels": 1,
    "recent_count": 1,
-   "previous_count": 3,
+   "previous_count": 4,
    "momentum": null,
    "score_status": "dati insufficienti"
   },
@@ -192,8 +186,18 @@
    "score_status": "dati insufficienti"
   },
   {
+   "topic": "biomechanics",
+   "evidence_count": 1,
+   "sources": [],
+   "independent_source_labels": 1,
+   "recent_count": 1,
+   "previous_count": 0,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  },
+  {
    "topic": "heart rate",
-   "evidence_count": 2,
+   "evidence_count": 1,
    "sources": [
     {
      "title": "Ayushxxy/Corvo (25 stelle GitHub)",
@@ -202,19 +206,9 @@
      "published": 1795177424
     }
    ],
-   "independent_source_labels": 2,
-   "recent_count": 0,
-   "previous_count": 2,
-   "momentum": null,
-   "score_status": "dati insufficienti"
-  },
-  {
-   "topic": "biomechanics",
-   "evidence_count": 1,
-   "sources": [],
    "independent_source_labels": 1,
-   "recent_count": 1,
-   "previous_count": 0,
+   "recent_count": 0,
+   "previous_count": 1,
    "momentum": null,
    "score_status": "dati insufficienti"
   },

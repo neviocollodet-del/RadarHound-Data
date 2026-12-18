@@ -3,37 +3,37 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 216
+   "count": 226
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 188
+   "count": 193
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 109
+   "count": 111
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 70
+   "count": 73
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 34
+   "count": 35
   },
   {
    "a": "agentic",
    "b": "fine-tuning",
-   "count": 29
+   "count": 30
   },
   {
    "a": "RAG",
    "b": "reasoning",
-   "count": 26
+   "count": 27
   },
   {
    "a": "agentic",
@@ -83,7 +83,7 @@
   {
    "a": "automation",
    "b": "reasoning",
-   "count": 14
+   "count": 15
   },
   {
    "a": "AI agent",
@@ -96,14 +96,14 @@
    "count": 13
   },
   {
+   "a": "automation",
+   "b": "robotics",
+   "count": 11
+  },
+  {
    "a": "AI agent",
    "b": "agentic",
    "count": 10
-  },
-  {
-   "a": "automation",
-   "b": "robotics",
-   "count": 9
   },
   {
    "a": "fine-tuning",
@@ -118,7 +118,7 @@
   {
    "a": "automation",
    "b": "fine-tuning",
-   "count": 5
+   "count": 6
   },
   {
    "a": "AI agent",
@@ -129,17 +129,17 @@
  "operations": [
   {
    "a": "logistics",
+   "b": "supply chain",
+   "count": 4
+  },
+  {
+   "a": "logistics",
    "b": "warehouse",
    "count": 4
   },
   {
    "a": "digital twin",
    "b": "warehouse",
-   "count": 3
-  },
-  {
-   "a": "logistics",
-   "b": "supply chain",
    "count": 3
   },
   {

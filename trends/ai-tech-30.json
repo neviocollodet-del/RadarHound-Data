@@ -2,200 +2,218 @@
  "sector_id": "ai-tech",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 3735,
+ "items_scanned": 3759,
  "items": [
   {
    "topic": "reasoning",
-   "evidence_count": 1517,
+   "evidence_count": 1515,
    "sources": [
     {
-     "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-     "link": "https://arxiv.org/abs/2612.25152",
+     "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+     "link": "https://arxiv.org/abs/2612.27947",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-     "link": "https://arxiv.org/abs/2612.25217",
+     "title": "Forging Obstacles into Reasoning via Guided Exploration",
+     "link": "https://arxiv.org/abs/2612.27975",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-     "link": "https://arxiv.org/abs/2612.25357",
+     "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+     "link": "https://arxiv.org/abs/2612.28117",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Can LLMs Plan Without PDDL Post-Training?",
-     "link": "https://arxiv.org/abs/2612.25471",
+     "title": "WeLA: Everything as Evidence for Local Personal Agents",
+     "link": "https://arxiv.org/abs/2612.28175",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
-     "link": "https://arxiv.org/abs/2612.25641",
+     "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
+     "link": "https://arxiv.org/abs/2612.28357",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-     "link": "https://arxiv.org/abs/2612.25837",
+     "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+     "link": "https://arxiv.org/abs/2612.28470",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 708,
-   "previous_count": 809,
-   "momentum": -7,
+   "recent_count": 774,
+   "previous_count": 741,
+   "momentum": 2,
    "score_status": "ok"
   },
   {
    "topic": "agentic",
-   "evidence_count": 1048,
+   "evidence_count": 1040,
    "sources": [
     {
-     "title": "Calibrating Agentic LLMs for Clinical Prediction",
-     "link": "https://arxiv.org/abs/2612.25160",
+     "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+     "link": "https://arxiv.org/abs/2612.27331",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-     "link": "https://arxiv.org/abs/2612.25217",
+     "title": "acumen: optimizing package-specific agentic skills",
+     "link": "https://arxiv.org/abs/2612.27552",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-     "link": "https://arxiv.org/abs/2612.25399",
+     "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+     "link": "https://arxiv.org/abs/2612.27611",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-     "link": "https://arxiv.org/abs/2612.25603",
+     "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+     "link": "https://arxiv.org/abs/2612.27944",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "FEAL: The First Exam for Agentic Laboratories",
-     "link": "https://arxiv.org/abs/2612.25628",
+     "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+     "link": "https://arxiv.org/abs/2612.28288",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-     "link": "https://arxiv.org/abs/2612.25630",
+     "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+     "link": "https://arxiv.org/abs/2612.29305",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 501,
-   "previous_count": 547,
-   "momentum": -4,
+   "recent_count": 531,
+   "previous_count": 509,
+   "momentum": 2,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 840,
+   "evidence_count": 852,
    "sources": [
     {
-     "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
-     "link": "https://arxiv.org/abs/2612.25814",
+     "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+     "link": "https://arxiv.org/abs/2612.28273",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-     "link": "https://arxiv.org/abs/2612.25928",
+     "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+     "link": "https://arxiv.org/abs/2612.28293",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
-     "link": "https://arxiv.org/abs/2612.26541",
+     "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+     "link": "https://arxiv.org/abs/2612.28730",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
-     "link": "https://arxiv.org/abs/2612.25240",
+     "title": "Quantifying Modality Contribution in Continuous User Memory",
+     "link": "https://arxiv.org/abs/2612.29118",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
-     "link": "https://arxiv.org/abs/2612.25836",
+     "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+     "link": "https://arxiv.org/abs/2612.29210",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement",
-     "link": "https://arxiv.org/abs/2612.26389",
+     "title": "HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis",
+     "link": "https://arxiv.org/abs/2612.29280",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 378,
-   "previous_count": 462,
-   "momentum": -10,
+   "recent_count": 419,
+   "previous_count": 433,
+   "momentum": -2,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 586,
+   "evidence_count": 589,
    "sources": [
     {
-     "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-     "link": "https://arxiv.org/abs/2612.25247",
+     "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+     "link": "https://arxiv.org/abs/2612.28354",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-     "link": "https://arxiv.org/abs/2612.25603",
+     "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+     "link": "https://arxiv.org/abs/2612.28478",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
-     "link": "https://arxiv.org/abs/2612.26013",
+     "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+     "link": "https://arxiv.org/abs/2612.28878",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
-     "link": "https://arxiv.org/abs/2612.26457",
+     "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+     "link": "https://arxiv.org/abs/2612.26436",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-     "link": "https://arxiv.org/abs/2612.27067",
+     "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+     "link": "https://arxiv.org/abs/2612.27546",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
-     "link": "https://arxiv.org/abs/2612.27068",
+     "title": "What Adapter Reuse Buys: Early Gains and the Cost of Source Selection",
+     "link": "https://arxiv.org/abs/2612.27687",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 254,
-   "previous_count": 332,
-   "momentum": -13,
+   "recent_count": 283,
+   "previous_count": 306,
+   "momentum": -4,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 330,
+   "evidence_count": 320,
    "sources": [
+    {
+     "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+     "link": "https://arxiv.org/abs/2612.27710",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
+    },
+    {
+     "title": "Coordinating AI Agent Emergency Shutdowns",
+     "link": "https://arxiv.org/abs/2612.29291",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
+    },
+    {
+     "title": "Coordinating AI Agent Emergency Shutdowns",
+     "link": "https://arxiv.org/abs/2612.29291v1",
+     "source": "arxiv-api",
+     "published": 1797530866
+    },
     {
      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
      "link": "https://arxiv.org/abs/2612.26529",
@@ -213,29 +231,11 @@
      "link": "https://arxiv.org/abs/2604.19657",
      "source": "arxiv-cs-ai",
      "published": 1797397200
-    },
-    {
-     "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
-     "link": "https://arxiv.org/abs/2612.23640",
-     "source": "arxiv-cs-ai",
-     "published": 1797397200
-    },
-    {
-     "title": "Agentic-J: An AI Agent for Biological Microscopy Image Analysis",
-     "link": "https://arxiv.org/abs/2606.02080",
-     "source": "arxiv-cs-ai",
-     "published": 1797397200
-    },
-    {
-     "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-     "link": "https://arxiv.org/abs/2612.24873",
-     "source": "arxiv-cs-ai",
-     "published": 1797397200
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 159,
-   "previous_count": 171,
+   "recent_count": 153,
+   "previous_count": 167,
    "momentum": -4,
    "score_status": "ok"
   },
@@ -244,126 +244,126 @@
    "evidence_count": 301,
    "sources": [
     {
-     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-     "link": "https://arxiv.org/abs/2612.25837",
+     "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+     "link": "https://arxiv.org/abs/2612.27944",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-     "link": "https://arxiv.org/abs/2612.26213",
+     "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+     "link": "https://arxiv.org/abs/2612.27239",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
-     "link": "https://arxiv.org/abs/2612.25201",
+     "title": "Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge",
+     "link": "https://arxiv.org/abs/2612.28887",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Pogobot: An Open-Source Robot Bridging Swarm Robotics and Programmable Active Matter",
-     "link": "https://arxiv.org/abs/2504.08686",
+     "title": "Domain3D-CIL: Evaluating and Improving Heterogeneous 3D Class-Incremental Learning",
+     "link": "https://arxiv.org/abs/2609.04860",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
-     "link": "https://arxiv.org/abs/2612.25167",
+     "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+     "link": "https://arxiv.org/abs/2612.27239",
      "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
-     "link": "https://arxiv.org/abs/2612.25201",
+     "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+     "link": "https://arxiv.org/abs/2612.28275",
      "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 150,
-   "previous_count": 151,
-   "momentum": 0,
+   "recent_count": 166,
+   "previous_count": 135,
+   "momentum": 10,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 290,
+   "evidence_count": 289,
    "sources": [
     {
-     "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
-     "link": "https://arxiv.org/abs/2612.25410",
-     "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+     "link": "https://arxiv.org/abs/2612.28589",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
     },
     {
-     "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
-     "link": "https://arxiv.org/abs/2612.25700",
+     "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+     "link": "https://arxiv.org/abs/2612.28923",
      "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
-     "link": "https://arxiv.org/abs/2612.26057",
+     "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+     "link": "https://arxiv.org/abs/2612.29055",
      "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "published": 1797570000
     },
     {
-     "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
-     "link": "https://arxiv.org/abs/2612.26114",
-     "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+     "link": "https://arxiv.org/abs/2612.29055v1",
+     "source": "arxiv-api",
+     "published": 1797524302
     },
     {
-     "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
-     "link": "https://arxiv.org/abs/2612.26246",
-     "source": "arxiv-cs-ro",
-     "published": 1797483600
+     "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+     "link": "https://arxiv.org/abs/2612.28923v1",
+     "source": "arxiv-api",
+     "published": 1797521344
     },
     {
-     "title": "MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids",
-     "link": "https://arxiv.org/abs/2612.26521",
+     "title": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
+     "link": "https://arxiv.org/abs/2612.26546",
      "source": "arxiv-cs-ro",
      "published": 1797483600
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 147,
-   "previous_count": 143,
-   "momentum": 1,
+   "recent_count": 152,
+   "previous_count": 137,
+   "momentum": 5,
    "score_status": "ok"
   },
   {
    "topic": "RAG",
-   "evidence_count": 130,
+   "evidence_count": 127,
    "sources": [
     {
-     "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-     "link": "https://arxiv.org/abs/2612.25837",
+     "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+     "link": "https://arxiv.org/abs/2612.27273",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
+    },
+    {
+     "title": "Torn, Stale, or Exposed: What Vector Indexes Show When Wikipedia Edits Arrive Late or Are Undone",
+     "link": "https://arxiv.org/abs/2612.27585",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
+    },
+    {
+     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+     "link": "https://arxiv.org/abs/2612.27440",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
+     "link": "https://arxiv.org/abs/2604.08920",
      "source": "arxiv-cs-ai",
      "published": 1797483600
     },
     {
      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
      "link": "https://arxiv.org/abs/2612.25259",
-     "source": "arxiv-cs-ai",
-     "published": 1797483600
-    },
-    {
-     "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
-     "link": "https://arxiv.org/abs/2506.21931",
-     "source": "arxiv-cs-ai",
-     "published": 1797483600
-    },
-    {
-     "title": "Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private",
-     "link": "https://arxiv.org/abs/2511.07637",
-     "source": "arxiv-cs-ai",
-     "published": 1797483600
-    },
-    {
-     "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
-     "link": "https://arxiv.org/abs/2604.08920",
      "source": "arxiv-cs-ai",
      "published": 1797483600
     },
@@ -375,56 +375,56 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 60,
-   "previous_count": 70,
-   "momentum": -8,
+   "recent_count": 63,
+   "previous_count": 64,
+   "momentum": -1,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 100,
+   "evidence_count": 101,
    "sources": [
     {
-     "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-     "link": "https://arxiv.org/abs/2612.25247",
+     "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+     "link": "https://arxiv.org/abs/2612.28759",
      "source": "arxiv-cs-ai",
-     "published": 1797483600
+     "published": 1797570000
+    },
+    {
+     "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
+     "link": "https://arxiv.org/abs/2612.29043",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
+    },
+    {
+     "title": "End-to-End Test-Time Training for Object Navigation",
+     "link": "https://arxiv.org/abs/2612.27496",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+     "link": "https://arxiv.org/abs/2612.29047",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+     "link": "https://arxiv.org/abs/2612.29047v1",
+     "source": "arxiv-api",
+     "published": 1797524117
     },
     {
      "title": "SmartHomeSecure: Automated Detection and Repair of Smart Home Configuration Errors Using Large Language Models",
      "link": "https://arxiv.org/abs/2607.06748",
      "source": "arxiv-cs-ai",
      "published": 1797483600
-    },
-    {
-     "title": "Towards LLM-Driven Automated Testing of small Uncrewed Aerial Systems",
-     "link": "https://arxiv.org/abs/2612.25189",
-     "source": "arxiv-cs-ro",
-     "published": 1797483600
-    },
-    {
-     "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-     "link": "https://arxiv.org/abs/2612.25247",
-     "source": "arxiv-cs-ro",
-     "published": 1797483600
-    },
-    {
-     "title": "EngiWorld: What Can Frontier Agents Deliver in Professional Engineering Environments?",
-     "link": "https://arxiv.org/abs/2609.37686",
-     "source": "arxiv-cs-ai",
-     "published": 1797397200
-    },
-    {
-     "title": "Toward Collective-Centric Evaluation of Preference Inference for Participatory Democracy",
-     "link": "https://arxiv.org/abs/2609.02990",
-     "source": "arxiv-cs-ai",
-     "published": 1797397200
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 44,
-   "previous_count": 56,
-   "momentum": -12,
+   "recent_count": 49,
+   "previous_count": 52,
+   "momentum": -3,
    "score_status": "ok"
   },
   {
