@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "combos": [
     {
       "title": "Paperclip + Dify",
@@ -15,11 +15,24 @@
       ]
     },
     {
-      "title": "Minibin Recycle Bin Cleaner + Dify",
-      "hypothesis": "Usa 'Minibin Recycle Bin Cleaner' (windows) per la fase di raccolta/preparazione e 'Dify' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Mika + Pdfcraft",
+      "hypothesis": "Usa 'Mika' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 100,
       "skills": [
-        "deciterrapinhex__minibin-recycle-bin-cleaner",
+        "wangzan101__mika",
+        "storytold__pdfcraft"
+      ],
+      "categories": [
+        "android",
+        "pdf"
+      ]
+    },
+    {
+      "title": "Agent Orchestrator + Dify",
+      "hypothesis": "Usa 'Agent Orchestrator' (windows) per la fase di raccolta/preparazione e 'Dify' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 100,
+      "skills": [
+        "orchestratorinc__agent-orchestrator",
         "langgenius__dify"
       ],
       "categories": [
@@ -28,12 +41,12 @@
       ]
     },
     {
-      "title": "Paperclip + Minibin Recycle Bin Cleaner",
-      "hypothesis": "Usa 'Paperclip' (skills) per la fase di raccolta/preparazione e 'Minibin Recycle Bin Cleaner' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Paperclip + Agent Orchestrator",
+      "hypothesis": "Usa 'Paperclip' (skills) per la fase di raccolta/preparazione e 'Agent Orchestrator' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 100,
       "skills": [
         "paperclipai__paperclip",
-        "deciterrapinhex__minibin-recycle-bin-cleaner"
+        "orchestratorinc__agent-orchestrator"
       ],
       "categories": [
         "skills",
@@ -54,29 +67,16 @@
       ]
     },
     {
-      "title": "Orca + Local Deep Research",
-      "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Local Deep Research' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 77.2,
+      "title": "Orca + Openknowledge",
+      "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Openknowledge' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 82.5,
       "skills": [
         "stablyai__orca",
-        "learningcircuit__local-deep-research"
+        "inkeep__openknowledge"
       ],
       "categories": [
         "agents",
         "research"
-      ]
-    },
-    {
-      "title": "Harmony Ng + Pdfcraft",
-      "hypothesis": "Usa 'Harmony Ng' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 75.9,
-      "skills": [
-        "iranl__harmony-ng",
-        "storytold__pdfcraft"
-      ],
-      "categories": [
-        "android",
-        "pdf"
       ]
     }
   ]
