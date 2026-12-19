@@ -2,12 +2,24 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 113,
+ "items_scanned": 116,
  "items": [
   {
    "topic": "supply chain",
    "evidence_count": 763,
    "sources": [
+    {
+     "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
+     "link": "https://www.manufacturingdive.com/news/ndaa-fy2027-congress-defense-industrial-base-dod-pete-hegseth/877010/",
+     "source": "manufacturingdive",
+     "published": 1797614581
+    },
+    {
+     "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
+     "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
+     "source": "supplychaindive",
+     "published": 1797611725
+    },
     {
      "title": "2026’s top supply chain executive hires",
      "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
@@ -31,30 +43,24 @@
      "link": "https://github.com/crateosai/warehouse-twin",
      "source": "github",
      "published": 1797380325
-    },
-    {
-     "title": "Toyota taps chief supply chain officer for North America",
-     "link": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
-     "source": "supplychaindive",
-     "published": 1797354540
-    },
-    {
-     "title": "House passes bill to map critical supply chain risks",
-     "link": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
-     "source": "supplychaindive",
-     "published": 1797250680
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 290,
-   "previous_count": 473,
-   "momentum": -24,
+   "recent_count": 292,
+   "previous_count": 471,
+   "momentum": -23,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 164,
+   "evidence_count": 165,
    "sources": [
+    {
+     "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
+     "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
+     "source": "supplychaindive",
+     "published": 1797611725
+    },
     {
      "title": "2026’s top supply chain executive hires",
      "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
@@ -84,23 +90,17 @@
      "link": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
      "source": "supplychaindive",
      "published": 1796904960
-    },
-    {
-     "title": "CoinCeylon/Beluga (6 stelle GitHub)",
-     "link": "https://github.com/CoinCeylon/Beluga",
-     "source": "github",
-     "published": 1796405331
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 74,
+   "recent_count": 75,
    "previous_count": 90,
-   "momentum": -10,
+   "momentum": -9,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 163,
+   "evidence_count": 164,
    "sources": [
     {
      "title": "crateosai/warehouse-twin (91 stelle GitHub)",
@@ -140,9 +140,9 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 84,
+   "recent_count": 85,
    "previous_count": 79,
-   "momentum": 3,
+   "momentum": 4,
    "score_status": "ok"
   },
   {

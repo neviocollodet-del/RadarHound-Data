@@ -2,39 +2,27 @@
  "sector_id": "ai-tech",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 4341,
+ "items_scanned": 4343,
  "items": [
   {
    "topic": "agentic",
-   "evidence_count": 4645,
+   "evidence_count": 4647,
    "sources": [
     {
-     "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-     "link": "https://arxiv.org/abs/2612.27331",
+     "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
+     "link": "https://arxiv.org/abs/2612.05996",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "acumen: optimizing package-specific agentic skills",
-     "link": "https://arxiv.org/abs/2612.27552",
-     "source": "arxiv-cs-ai",
+     "title": "\"Subtask Is All You Need\" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench",
+     "link": "https://arxiv.org/abs/2612.20742",
+     "source": "arxiv-cs-ro",
      "published": 1797570000
     },
     {
-     "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-     "link": "https://arxiv.org/abs/2612.27611",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
-    },
-    {
-     "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
-     "link": "https://arxiv.org/abs/2612.27944",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
-    },
-    {
-     "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
-     "link": "https://arxiv.org/abs/2612.28288",
+     "title": "Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search",
+     "link": "https://arxiv.org/abs/2612.27276",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
@@ -43,27 +31,39 @@
      "link": "https://arxiv.org/abs/2612.29305",
      "source": "arxiv-cs-ai",
      "published": 1797570000
+    },
+    {
+     "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+     "link": "https://arxiv.org/abs/2612.27331",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
+    },
+    {
+     "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+     "link": "https://arxiv.org/abs/2612.29395",
+     "source": "arxiv-cs-ai",
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 6,
    "recent_count": 2565,
-   "previous_count": 2080,
+   "previous_count": 2082,
    "momentum": 10,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 3655,
+   "evidence_count": 3664,
    "sources": [
     {
-     "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-     "link": "https://arxiv.org/abs/2612.27710",
+     "title": "Coordinating AI Agent Emergency Shutdowns",
+     "link": "https://arxiv.org/abs/2612.29291",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "Coordinating AI Agent Emergency Shutdowns",
-     "link": "https://arxiv.org/abs/2612.29291",
+     "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+     "link": "https://arxiv.org/abs/2612.27710",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
@@ -93,108 +93,108 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 1632,
-   "previous_count": 2023,
+   "recent_count": 1638,
+   "previous_count": 2026,
    "momentum": -11,
    "score_status": "ok"
   },
   {
    "topic": "reasoning",
-   "evidence_count": 1739,
+   "evidence_count": 1740,
    "sources": [
     {
-     "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-     "link": "https://arxiv.org/abs/2612.27947",
+     "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+     "link": "https://arxiv.org/abs/2609.01736",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "Forging Obstacles into Reasoning via Guided Exploration",
-     "link": "https://arxiv.org/abs/2612.27975",
+     "title": "PEAR-Go: Learning to Use Robots Efficiently",
+     "link": "https://arxiv.org/abs/2612.29072",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Self-Guided Adaptive Safety Alignment: Synthesizing and Internalizing Guidelines in Reasoning Models",
+     "link": "https://arxiv.org/abs/2511.21214",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
-     "link": "https://arxiv.org/abs/2612.28117",
+     "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
+     "link": "https://arxiv.org/abs/2610.01892",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "WeLA: Everything as Evidence for Local Personal Agents",
-     "link": "https://arxiv.org/abs/2612.28175",
+     "title": "Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents",
+     "link": "https://arxiv.org/abs/2612.28109",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
-     "link": "https://arxiv.org/abs/2612.28357",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
-    },
-    {
-     "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
-     "link": "https://arxiv.org/abs/2612.28470",
+     "title": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
+     "link": "https://arxiv.org/abs/2612.27238",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 1737,
+   "recent_count": 1738,
    "previous_count": 2,
    "momentum": 100,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 1229,
+   "evidence_count": 1228,
    "sources": [
     {
-     "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
-     "link": "https://arxiv.org/abs/2612.28273",
+     "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
+     "link": "https://arxiv.org/abs/2610.01892",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
-     "link": "https://arxiv.org/abs/2612.28293",
+     "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+     "link": "https://arxiv.org/abs/2612.29424",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
-     "link": "https://arxiv.org/abs/2612.28730",
+     "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+     "link": "https://arxiv.org/abs/2612.28667",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "Quantifying Modality Contribution in Continuous User Memory",
-     "link": "https://arxiv.org/abs/2612.29118",
+     "title": "IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR",
+     "link": "https://arxiv.org/abs/2612.28180",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search",
+     "link": "https://arxiv.org/abs/2612.27276",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
-     "link": "https://arxiv.org/abs/2612.29210",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
-    },
-    {
-     "title": "HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis",
-     "link": "https://arxiv.org/abs/2612.29280",
+     "title": "Ego-Trajectory Prediction for Autonomous Driving in Roadway Work Zones Using Multimodal Human-Driving Data",
+     "link": "https://arxiv.org/abs/2610.12747",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     }
    ],
    "independent_source_labels": 5,
    "recent_count": 1043,
-   "previous_count": 186,
+   "previous_count": 185,
    "momentum": 70,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 919,
+   "evidence_count": 917,
    "sources": [
     {
      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
@@ -203,20 +203,26 @@
      "published": 1797570000
     },
     {
-     "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
-     "link": "https://arxiv.org/abs/2612.28478",
+     "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+     "link": "https://arxiv.org/abs/2612.28003",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
+     "link": "https://arxiv.org/abs/2612.28604",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
+    },
+    {
+     "title": "Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs",
+     "link": "https://arxiv.org/abs/2612.28588",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
-     "link": "https://arxiv.org/abs/2612.28878",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
-    },
-    {
-     "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
-     "link": "https://arxiv.org/abs/2612.26436",
+     "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An",
+     "link": "https://arxiv.org/abs/2612.28042",
      "source": "arxiv-cs-ai",
      "published": 1797570000
     },
@@ -225,34 +231,22 @@
      "link": "https://arxiv.org/abs/2612.27546",
      "source": "arxiv-cs-ai",
      "published": 1797570000
-    },
-    {
-     "title": "What Adapter Reuse Buys: Early Gains and the Cost of Source Selection",
-     "link": "https://arxiv.org/abs/2612.27687",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
     }
    ],
    "independent_source_labels": 5,
    "recent_count": 746,
-   "previous_count": 173,
-   "momentum": 62,
+   "previous_count": 171,
+   "momentum": 63,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 852,
+   "evidence_count": 853,
    "sources": [
     {
-     "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
-     "link": "https://arxiv.org/abs/2612.27944",
-     "source": "arxiv-cs-ai",
-     "published": 1797570000
-    },
-    {
-     "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
-     "link": "https://arxiv.org/abs/2612.27239",
-     "source": "arxiv-cs-ai",
+     "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
+     "link": "https://arxiv.org/abs/2612.28861",
+     "source": "arxiv-cs-ro",
      "published": 1797570000
     },
     {
@@ -268,8 +262,8 @@
      "published": 1797570000
     },
     {
-     "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
-     "link": "https://arxiv.org/abs/2612.27239",
+     "title": "Before Autonomy Takes Control: Software Testing in Robotics",
+     "link": "https://arxiv.org/abs/2602.02293",
      "source": "arxiv-cs-ro",
      "published": 1797570000
     },
@@ -278,12 +272,18 @@
      "link": "https://arxiv.org/abs/2612.28275",
      "source": "arxiv-cs-ro",
      "published": 1797570000
+    },
+    {
+     "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+     "link": "https://arxiv.org/abs/2612.29047",
+     "source": "arxiv-cs-ro",
+     "published": 1797570000
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 598,
-   "previous_count": 254,
-   "momentum": 40,
+   "recent_count": 600,
+   "previous_count": 253,
+   "momentum": 41,
    "score_status": "ok"
   },
   {
@@ -291,9 +291,9 @@
    "evidence_count": 603,
    "sources": [
     {
-     "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
-     "link": "https://arxiv.org/abs/2612.28589",
-     "source": "arxiv-cs-ai",
+     "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+     "link": "https://arxiv.org/abs/2612.29055",
+     "source": "arxiv-cs-ro",
      "published": 1797570000
     },
     {
@@ -303,9 +303,9 @@
      "published": 1797570000
     },
     {
-     "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
-     "link": "https://arxiv.org/abs/2612.29055",
-     "source": "arxiv-cs-ro",
+     "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+     "link": "https://arxiv.org/abs/2612.28589",
+     "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
@@ -338,9 +338,9 @@
    "evidence_count": 141,
    "sources": [
     {
-     "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-     "link": "https://arxiv.org/abs/2612.27273",
-     "source": "arxiv-cs-ai",
+     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+     "link": "https://arxiv.org/abs/2612.27440",
+     "source": "arxiv-cs-ro",
      "published": 1797570000
     },
     {
@@ -350,9 +350,9 @@
      "published": 1797570000
     },
     {
-     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
-     "link": "https://arxiv.org/abs/2612.27440",
-     "source": "arxiv-cs-ro",
+     "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+     "link": "https://arxiv.org/abs/2612.27273",
+     "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
@@ -385,9 +385,9 @@
    "evidence_count": 120,
    "sources": [
     {
-     "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
-     "link": "https://arxiv.org/abs/2612.28759",
-     "source": "arxiv-cs-ai",
+     "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+     "link": "https://arxiv.org/abs/2612.29047",
+     "source": "arxiv-cs-ro",
      "published": 1797570000
     },
     {
@@ -397,14 +397,14 @@
      "published": 1797570000
     },
     {
-     "title": "End-to-End Test-Time Training for Object Navigation",
-     "link": "https://arxiv.org/abs/2612.27496",
-     "source": "arxiv-cs-ro",
+     "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+     "link": "https://arxiv.org/abs/2612.28759",
+     "source": "arxiv-cs-ai",
      "published": 1797570000
     },
     {
-     "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
-     "link": "https://arxiv.org/abs/2612.29047",
+     "title": "End-to-End Test-Time Training for Object Navigation",
+     "link": "https://arxiv.org/abs/2612.27496",
      "source": "arxiv-cs-ro",
      "published": 1797570000
     },

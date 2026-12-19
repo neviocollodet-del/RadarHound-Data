@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 73,
+ "items_scanned": 74,
  "items": [
   {
    "topic": "wearable",
@@ -53,8 +53,14 @@
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 54,
+   "evidence_count": 55,
    "sources": [
+    {
+     "title": "avilabss/bitty.cool (24 stelle GitHub)",
+     "link": "https://github.com/avilabss/bitty.cool",
+     "source": "github",
+     "published": 1797529426
+    },
     {
      "title": "geclon/Loxis (5 stelle GitHub)",
      "link": "https://github.com/geclon/Loxis",
@@ -84,18 +90,12 @@
      "link": "https://github.com/jiabenguiyin/hongguo-watch",
      "source": "github",
      "published": 1794918909
-    },
-    {
-     "title": "KeyArgo/hail-hermes (8 stelle GitHub)",
-     "link": "https://github.com/KeyArgo/hail-hermes",
-     "source": "github",
-     "published": 1794432370
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 31,
+   "recent_count": 32,
    "previous_count": 23,
-   "momentum": 15,
+   "momentum": 16,
    "score_status": "ok"
   },
   {

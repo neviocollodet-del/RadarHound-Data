@@ -1,24 +1,24 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1737 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1738 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1737 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1737 recenti, 0 precedenti, 1737 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1738 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1738 recenti, 0 precedenti, 1738 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Decision-Process Cards: Rethinking How RL Claims Are Reported' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1737 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1216 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1738 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1217 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1216 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1217 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1737 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1738 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1737 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Decision-Process Cards: Rethinking How RL Claims Are Reported; Forging Obstacles into Reasoning via Guided Exploration.",
+    "why_now": "Momentum +100 su 1738 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives; PEAR-Go: Learning to Use Robots Efficiently.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,41 +47,41 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-     "link": "https://arxiv.org/abs/2612.27947",
+     "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+     "link": "https://arxiv.org/abs/2609.01736",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Forging Obstacles into Reasoning via Guided Exploration",
-     "link": "https://arxiv.org/abs/2612.27975",
+     "title": "PEAR-Go: Learning to Use Robots Efficiently",
+     "link": "https://arxiv.org/abs/2612.29072",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Self-Guided Adaptive Safety Alignment: Synthesizing and Internalizing Guidelines in Reasoning Models",
+     "link": "https://arxiv.org/abs/2511.21214",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
-     "link": "https://arxiv.org/abs/2612.28117",
+     "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
+     "link": "https://arxiv.org/abs/2610.01892",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "WeLA: Everything as Evidence for Local Personal Agents",
-     "link": "https://arxiv.org/abs/2612.28175",
+     "title": "Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents",
+     "link": "https://arxiv.org/abs/2612.28109",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
-     "link": "https://arxiv.org/abs/2612.28357",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
-     "link": "https://arxiv.org/abs/2612.28470",
+     "title": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
+     "link": "https://arxiv.org/abs/2612.27238",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1737,
+    "recent": 1738,
     "previous": 0,
-    "evidence_30": 1515
+    "evidence_30": 1466
    }
   },
   {
@@ -90,7 +90,7 @@
     "In parole semplici: 'RAG' ha 141 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
     "Conteggi esatti: 141 recenti, 0 precedenti, 141 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
@@ -118,7 +118,7 @@
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 141 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG; Torn, Stale, or Exposed: What Vector Indexes Show When Wikipedia Edits Arrive Late or Are Undone.",
+    "why_now": "Momentum +100 su 141 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An; Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,9 +129,14 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-     "link": "https://arxiv.org/abs/2612.27273",
+     "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An",
+     "link": "https://arxiv.org/abs/2612.28042",
      "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+     "link": "https://arxiv.org/abs/2612.27440",
+     "source": "arxiv-cs-ro"
     },
     {
      "title": "Torn, Stale, or Exposed: What Vector Indexes Show When Wikipedia Edits Arrive Late or Are Undone",
@@ -139,19 +144,14 @@
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An",
-     "link": "https://arxiv.org/abs/2612.28042",
+     "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+     "link": "https://arxiv.org/abs/2612.27273",
      "source": "arxiv-cs-ai"
     },
     {
      "title": "Building Agentic Inference Platforms: The Case for Storage",
      "link": "https://arxiv.org/abs/2612.29155",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
-     "link": "https://arxiv.org/abs/2612.27440",
-     "source": "arxiv-cs-ro"
     },
     {
      "title": "Building Agentic Inference Platforms: The Case for Storage",
@@ -163,7 +163,7 @@
     "momentum": 100,
     "recent": 141,
     "previous": 0,
-    "evidence_30": 127
+    "evidence_30": 123
    }
   },
   {
@@ -404,109 +404,109 @@
     "momentum": 27,
     "recent": 7,
     "previous": 4,
-    "evidence_30": 6
+    "evidence_30": 5
    }
   },
   {
-   "headline": "wearable: rallentamento (22 ora, 24 prima)",
+   "headline": "smartwatch: crescita moderata (14 ora, 13 prima)",
    "facts": [
-    "In parole semplici: 'wearable' ha 22 evidenze negli ultimi 45 giorni contro 24 nei 45 precedenti, da 4 fonti distinte — rallentamento.",
-    "Conteggi esatti: 22 recenti, 24 precedenti, 46 in 90 giorni, 4 fonti distinte.",
-    "Momentum -4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Decoding of visual image categories with time-domain fNIRS' (arxiv-api)."
+    "In parole semplici: 'smartwatch' ha 14 evidenze negli ultimi 45 giorni contro 13 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 14 recenti, 13 precedenti, 27 in 90 giorni, 2 fonti distinte.",
+    "Momentum +4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'avilabss/bitty.cool (24 stelle GitHub)' (github)."
    ],
    "hypotheses": [
-    "PRO (inversa): il calo da 24 a 22 evidenze puo' semplicemente chiudere un ciclo di hype su 'wearable', non dimostrare che il tema sia morto (ipotesi, non previsione).",
-    "CONTRO: con momentum -4 il segnale si sta allontanando, non avvicinando.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: servono almeno ~12 nuove evidenze in 14 giorni per parlare di ripresa di 'wearable'."
+    "PRO: se il ritmo attuale regge, 'smartwatch' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 13 a 14 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~10 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
-     "label": "Ripresa",
-     "text": "Entro 14 giorni le evidenze su 'wearable' tornano sopra la meta' delle precedenti."
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~10 nuove evidenze su 'smartwatch' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
-     "label": "Resta debole",
-     "text": "Poche evidenze sparse: tema archiviato, nessun costo da sostenere."
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
     },
     {
-     "label": "Scompare",
-     "text": "Nessuna evidenza nuova: il radar lo rimuove da solo alla prossima finestra."
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'smartwatch': era un picco, non una direzione."
     }
    ],
-   "confidence": "bassa",
-   "limits": "Limiti: conteggi su 46 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 27 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
-    "idea": "App per chi segue 'wearable' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "idea": "App per chi segue 'smartwatch' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Segnale debole ma presente (46 evidenze): chi si muove presto valida a basso costo. Prime fonti collegate: Decoding of visual image categories with time-domain fNIRS; leemingynng-create/yuyin (5 stelle GitHub).",
-    "difficulty": 2,
+    "why_now": "Momentum +4 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: avilabss/bitty.cool (24 stelle GitHub); geclon/Loxis (5 stelle GitHub).",
+    "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
-    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'wearable'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'smartwatch'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
     "generated_by": "regole"
    },
    "sector_id": "sport",
    "sector_name": "Sport e innovazione",
-   "topic": "wearable",
+   "topic": "smartwatch",
    "sources": [
     {
-     "title": "Decoding of visual image categories with time-domain fNIRS",
-     "link": "https://arxiv.org/abs/2612.20661v1",
-     "source": "arxiv-api"
-    },
-    {
-     "title": "leemingynng-create/yuyin (5 stelle GitHub)",
-     "link": "https://github.com/leemingynng-create/yuyin",
+     "title": "avilabss/bitty.cool (24 stelle GitHub)",
+     "link": "https://github.com/avilabss/bitty.cool",
      "source": "github"
     },
     {
-     "title": "MuseAiBot/MuseAi-Glasses (19 stelle GitHub)",
-     "link": "https://github.com/MuseAiBot/MuseAi-Glasses",
+     "title": "geclon/Loxis (5 stelle GitHub)",
+     "link": "https://github.com/geclon/Loxis",
      "source": "github"
     },
     {
-     "title": "DarioDML/OpenHoop (8 stelle GitHub)",
-     "link": "https://github.com/DarioDML/OpenHoop",
+     "title": "sidevesh/pebble-wear (5 stelle GitHub)",
+     "link": "https://github.com/sidevesh/pebble-wear",
      "source": "github"
     },
     {
-     "title": "Tiny magnets deep inside the brain could transform Parkinson’s treatment",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
-     "source": "sciencedaily-sports"
+     "title": "harshtripathi272/tapdrop (20 stelle GitHub)",
+     "link": "https://github.com/harshtripathi272/tapdrop",
+     "source": "github"
     },
     {
-     "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
-     "source": "sciencedaily-sports"
+     "title": "lubaretsi/georgian-for-garmin (68 stelle GitHub)",
+     "link": "https://github.com/lubaretsi/georgian-for-garmin",
+     "source": "github"
     },
     {
-     "title": "FDA authorizes first wearable device that monitors ketone and blood sugar levels",
-     "link": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-first-wearable-device-continuously-monitors-both-ketone-levels-and-blood-sugar",
+     "title": "jiabenguiyin/hongguo-watch (183 stelle GitHub)",
+     "link": "https://github.com/jiabenguiyin/hongguo-watch",
+     "source": "github"
+    },
+    {
+     "title": "Researchers track whole body movement with just a smartwatch",
+     "link": "https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch",
      "source": "hackernews"
     },
     {
-     "title": "Wearable device makers are using brain data to train AI without telling users",
-     "link": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users",
+     "title": "After wearing the Pebble Time 2 for two weeks, I'll never buy another smartwatch",
+     "link": "https://www.androidauthority.com/pebble-time-2-smartwatch-hands-on-3680077/",
      "source": "hackernews"
     },
     {
-     "title": "Norway considers ban on camera-enabled wearable 'pervert glasses'",
-     "link": "https://techcrunch.com/2026/09/02/norway-considers-ban-on-camera-enabled-wearable-pervert-glasses/",
+     "title": "Hackers Stalked Me by Hijacking a Smartwatch for Kids",
+     "link": "https://www.wired.com/story/hackers-stalked-me-by-hijacking-a-smartwatch-for-kids/",
      "source": "hackernews"
     },
     {
-     "title": "Show HN: I spent 3 years building a wearable to understand my back pain",
-     "link": "https://gem-manatee-cd0.notion.site/Back-Pain-Care-A-New-Hope-3cec8d172a2480aab9c5d75cb889b538",
+     "title": "Barbie smartwatch with calorie counter sparks eating disorder fears",
+     "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
      "source": "hackernews"
     }
    ],
    "baseline": {
-    "momentum": -4,
-    "recent": 22,
-    "previous": 24,
-    "evidence_30": 10
+    "momentum": 4,
+    "recent": 14,
+    "previous": 13,
+    "evidence_30": 9
    }
   }
  ]
