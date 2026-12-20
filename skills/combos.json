@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "combos": [
     {
       "title": "Paperclip + Dify",
@@ -69,7 +69,7 @@
     {
       "title": "Orca + Openknowledge",
       "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Openknowledge' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 82.5,
+      "score": 84.2,
       "skills": [
         "stablyai__orca",
         "inkeep__openknowledge"
