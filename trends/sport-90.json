@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 72,
+ "items_scanned": 71,
  "items": [
   {
    "topic": "wearable",
@@ -93,9 +93,9 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 14,
-   "previous_count": 13,
-   "momentum": 4,
+   "recent_count": 15,
+   "previous_count": 12,
+   "momentum": 11,
    "score_status": "ok"
   },
   {

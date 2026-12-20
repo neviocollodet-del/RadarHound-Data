@@ -46,14 +46,14 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 2565,
-   "previous_count": 2082,
+   "recent_count": 2559,
+   "previous_count": 2088,
    "momentum": 10,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 3664,
+   "evidence_count": 3663,
    "sources": [
     {
      "title": "Coordinating AI Agent Emergency Shutdowns",
@@ -93,8 +93,8 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 1638,
-   "previous_count": 2026,
+   "recent_count": 1631,
+   "previous_count": 2032,
    "momentum": -11,
    "score_status": "ok"
   },
@@ -147,7 +147,7 @@
   },
   {
    "topic": "multimodal",
-   "evidence_count": 1228,
+   "evidence_count": 1229,
    "sources": [
     {
      "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
@@ -187,14 +187,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 1043,
+   "recent_count": 1044,
    "previous_count": 185,
    "momentum": 70,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 917,
+   "evidence_count": 914,
    "sources": [
     {
      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
@@ -234,14 +234,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 746,
-   "previous_count": 171,
+   "recent_count": 747,
+   "previous_count": 167,
    "momentum": 63,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 853,
+   "evidence_count": 852,
    "sources": [
     {
      "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
@@ -281,8 +281,8 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 600,
-   "previous_count": 253,
+   "recent_count": 601,
+   "previous_count": 251,
    "momentum": 41,
    "score_status": "ok"
   },

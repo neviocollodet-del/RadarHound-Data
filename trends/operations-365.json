@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 763,
+   "evidence_count": 765,
    "sources": [
     {
      "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
@@ -47,8 +47,8 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 292,
-   "previous_count": 471,
-   "momentum": -23,
+   "previous_count": 473,
+   "momentum": -24,
    "score_status": "ok"
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "topic": "warehouse",
-   "evidence_count": 164,
+   "evidence_count": 163,
    "sources": [
     {
      "title": "crateosai/warehouse-twin (91 stelle GitHub)",
@@ -141,7 +141,7 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 85,
-   "previous_count": 79,
+   "previous_count": 78,
    "momentum": 4,
    "score_status": "ok"
   },

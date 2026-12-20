@@ -2,11 +2,11 @@
  "sector_id": "ai-tech",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 3630,
+ "items_scanned": 3474,
  "items": [
   {
    "topic": "reasoning",
-   "evidence_count": 1466,
+   "evidence_count": 1404,
    "sources": [
     {
      "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
@@ -47,13 +47,13 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 775,
-   "previous_count": 691,
-   "momentum": 6,
+   "previous_count": 629,
+   "momentum": 10,
    "score_status": "ok"
   },
   {
    "topic": "agentic",
-   "evidence_count": 1001,
+   "evidence_count": 958,
    "sources": [
     {
      "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
@@ -93,14 +93,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 535,
-   "previous_count": 466,
-   "momentum": 7,
+   "recent_count": 528,
+   "previous_count": 430,
+   "momentum": 10,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 821,
+   "evidence_count": 784,
    "sources": [
     {
      "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
@@ -140,14 +140,14 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 417,
-   "previous_count": 404,
-   "momentum": 2,
+   "recent_count": 418,
+   "previous_count": 366,
+   "momentum": 7,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 566,
+   "evidence_count": 548,
    "sources": [
     {
      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
@@ -188,13 +188,13 @@
    ],
    "independent_source_labels": 5,
    "recent_count": 283,
-   "previous_count": 283,
-   "momentum": 0,
+   "previous_count": 265,
+   "momentum": 3,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 320,
+   "evidence_count": 308,
    "sources": [
     {
      "title": "Coordinating AI Agent Emergency Shutdowns",
@@ -234,14 +234,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 154,
-   "previous_count": 166,
-   "momentum": -4,
+   "recent_count": 153,
+   "previous_count": 155,
+   "momentum": -1,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 286,
+   "evidence_count": 273,
    "sources": [
     {
      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
@@ -282,13 +282,13 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 151,
-   "previous_count": 135,
-   "momentum": 6,
+   "previous_count": 122,
+   "momentum": 11,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 286,
+   "evidence_count": 273,
    "sources": [
     {
      "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
@@ -328,14 +328,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 166,
-   "previous_count": 120,
-   "momentum": 16,
+   "recent_count": 165,
+   "previous_count": 108,
+   "momentum": 21,
    "score_status": "ok"
   },
   {
    "topic": "RAG",
-   "evidence_count": 123,
+   "evidence_count": 119,
    "sources": [
     {
      "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
@@ -376,13 +376,13 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 63,
-   "previous_count": 60,
-   "momentum": 2,
+   "previous_count": 56,
+   "momentum": 6,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 96,
+   "evidence_count": 92,
    "sources": [
     {
      "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
@@ -423,13 +423,13 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 49,
-   "previous_count": 47,
-   "momentum": 2,
+   "previous_count": 43,
+   "momentum": 7,
    "score_status": "ok"
   },
   {
    "topic": "open-source model",
-   "evidence_count": 6,
+   "evidence_count": 5,
    "sources": [
     {
      "title": "51bodila/all-uncensored-ai (6581 stelle GitHub)",
@@ -458,8 +458,8 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 3,
-   "previous_count": 3,
-   "momentum": 0,
+   "previous_count": 2,
+   "momentum": 20,
    "score_status": "ok"
   }
  ]

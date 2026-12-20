@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "generated_by": "regole",
  "visions": [
   {
@@ -81,7 +81,7 @@
     "momentum": 100,
     "recent": 1738,
     "previous": 0,
-    "evidence_30": 1466
+    "evidence_30": 1404
    }
   },
   {
@@ -163,7 +163,7 @@
     "momentum": 100,
     "recent": 141,
     "previous": 0,
-    "evidence_30": 123
+    "evidence_30": 119
    }
   },
   {
@@ -245,7 +245,7 @@
     "momentum": 100,
     "recent": 10,
     "previous": 0,
-    "evidence_30": 10
+    "evidence_30": 9
    }
   },
   {
@@ -408,16 +408,16 @@
    }
   },
   {
-   "headline": "smartwatch: crescita moderata (14 ora, 13 prima)",
+   "headline": "smartwatch: crescita moderata (15 ora, 12 prima)",
    "facts": [
-    "In parole semplici: 'smartwatch' ha 14 evidenze negli ultimi 45 giorni contro 13 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 14 recenti, 13 precedenti, 27 in 90 giorni, 2 fonti distinte.",
-    "Momentum +4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "In parole semplici: 'smartwatch' ha 15 evidenze negli ultimi 45 giorni contro 12 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 15 recenti, 12 precedenti, 27 in 90 giorni, 2 fonti distinte.",
+    "Momentum +11 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'avilabss/bitty.cool (24 stelle GitHub)' (github)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'smartwatch' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 13 a 14 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "CONTRO: il salto da 12 a 15 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
     "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~10 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
@@ -441,7 +441,7 @@
     "idea": "App per chi segue 'smartwatch' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +4 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: avilabss/bitty.cool (24 stelle GitHub); geclon/Loxis (5 stelle GitHub).",
+    "why_now": "Momentum +11 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: avilabss/bitty.cool (24 stelle GitHub); geclon/Loxis (5 stelle GitHub).",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
     "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'smartwatch'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
@@ -503,9 +503,9 @@
     }
    ],
    "baseline": {
-    "momentum": 4,
-    "recent": 14,
-    "previous": 13,
+    "momentum": 11,
+    "recent": 15,
+    "previous": 12,
     "evidence_30": 9
    }
   }

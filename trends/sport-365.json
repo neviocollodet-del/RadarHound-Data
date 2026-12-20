@@ -46,14 +46,14 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 85,
-   "previous_count": 64,
-   "momentum": 14,
+   "recent_count": 84,
+   "previous_count": 65,
+   "momentum": 13,
    "score_status": "ok"
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 55,
+   "evidence_count": 56,
    "sources": [
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
@@ -93,9 +93,9 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 32,
+   "recent_count": 33,
    "previous_count": 23,
-   "momentum": 16,
+   "momentum": 18,
    "score_status": "ok"
   },
   {

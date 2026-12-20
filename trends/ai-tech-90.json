@@ -2,7 +2,7 @@
  "sector_id": "ai-tech",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 4317,
+ "items_scanned": 4315,
  "items": [
   {
    "topic": "reasoning",
@@ -53,7 +53,7 @@
   },
   {
    "topic": "agentic",
-   "evidence_count": 1726,
+   "evidence_count": 1720,
    "sources": [
     {
      "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
@@ -93,14 +93,14 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 1295,
-   "previous_count": 431,
+   "recent_count": 1287,
+   "previous_count": 433,
    "momentum": 50,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 991,
+   "evidence_count": 992,
    "sources": [
     {
      "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
@@ -140,7 +140,7 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 957,
+   "recent_count": 958,
    "previous_count": 34,
    "momentum": 93,
    "score_status": "ok"
@@ -187,14 +187,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 463,
-   "previous_count": 429,
-   "momentum": 4,
+   "recent_count": 455,
+   "previous_count": 437,
+   "momentum": 2,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 708,
+   "evidence_count": 709,
    "sources": [
     {
      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
@@ -234,14 +234,14 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 682,
-   "previous_count": 26,
-   "momentum": 93,
+   "recent_count": 681,
+   "previous_count": 28,
+   "momentum": 92,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 458,
+   "evidence_count": 459,
    "sources": [
     {
      "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
@@ -282,13 +282,13 @@
    ],
    "independent_source_labels": 5,
    "recent_count": 378,
-   "previous_count": 80,
+   "previous_count": 81,
    "momentum": 65,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 350,
+   "evidence_count": 351,
    "sources": [
     {
      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
@@ -329,8 +329,8 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 325,
-   "previous_count": 25,
-   "momentum": 86,
+   "previous_count": 26,
+   "momentum": 85,
    "score_status": "ok"
   },
   {
