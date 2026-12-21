@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 116,
+ "items_scanned": 119,
  "items": [
   {
    "topic": "supply chain",
@@ -46,14 +46,14 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 292,
-   "previous_count": 473,
-   "momentum": -24,
+   "recent_count": 293,
+   "previous_count": 472,
+   "momentum": -23,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 165,
+   "evidence_count": 166,
    "sources": [
     {
      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
@@ -93,14 +93,14 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 75,
+   "recent_count": 76,
    "previous_count": 90,
-   "momentum": -9,
+   "momentum": -8,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 163,
+   "evidence_count": 166,
    "sources": [
     {
      "title": "crateosai/warehouse-twin (91 stelle GitHub)",
@@ -127,22 +127,22 @@
      "published": 1796873779
     },
     {
+     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
+     "link": "https://github.com/DrOctogon/pallet-optimizer",
+     "source": "github",
+     "published": 1796764194
+    },
+    {
      "title": "davidscotttufts/openflow3d (35 stelle GitHub)",
      "link": "https://github.com/davidscotttufts/openflow3d",
      "source": "github",
      "published": 1796668548
-    },
-    {
-     "title": "suatalikoch/transportdigital (1 stelle GitHub)",
-     "link": "https://github.com/suatalikoch/transportdigital",
-     "source": "github",
-     "published": 1795797650
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 85,
+   "recent_count": 88,
    "previous_count": 78,
-   "momentum": 4,
+   "momentum": 6,
    "score_status": "ok"
   },
   {

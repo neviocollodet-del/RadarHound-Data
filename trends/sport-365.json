@@ -2,12 +2,18 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 74,
+ "items_scanned": 78,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 149,
+   "evidence_count": 152,
    "sources": [
+    {
+     "title": "GAMX-28/onix-open (4 stelle GitHub)",
+     "link": "https://github.com/GAMX-28/onix-open",
+     "source": "github",
+     "published": 1797235920
+    },
     {
      "title": "Decoding of visual image categories with time-domain fNIRS",
      "link": "https://arxiv.org/abs/2612.20661v1",
@@ -37,18 +43,12 @@
      "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
      "source": "sciencedaily-sports",
      "published": 1794973764
-    },
-    {
-     "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
-     "source": "sciencedaily-sports",
-     "published": 1794824535
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 84,
+   "recent_count": 87,
    "previous_count": 65,
-   "momentum": 13,
+   "momentum": 14,
    "score_status": "ok"
   },
   {
@@ -117,7 +117,7 @@
   },
   {
    "topic": "running shoe",
-   "evidence_count": 24,
+   "evidence_count": 25,
    "sources": [
     {
      "title": "tugberkbardak/whoobit (5 stelle GitHub)",
@@ -157,9 +157,9 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 22,
+   "recent_count": 23,
    "previous_count": 2,
-   "momentum": 83,
+   "momentum": 84,
    "score_status": "ok"
   },
   {

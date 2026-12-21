@@ -3,27 +3,27 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 226
+   "count": 236
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 194
+   "count": 202
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 111
+   "count": 112
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 73
+   "count": 80
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 35
+   "count": 38
   },
   {
    "a": "agentic",
@@ -38,22 +38,22 @@
   {
    "a": "agentic",
    "b": "robotics",
+   "count": 26
+  },
+  {
+   "a": "agentic",
+   "b": "automation",
    "count": 25
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
+   "count": 24
   },
   {
    "a": "RAG",
    "b": "agentic",
    "count": 23
-  },
-  {
-   "a": "reasoning",
-   "b": "robotics",
-   "count": 23
-  },
-  {
-   "a": "agentic",
-   "b": "automation",
-   "count": 22
   },
   {
    "a": "multimodal",
@@ -66,6 +66,11 @@
    "count": 19
   },
   {
+   "a": "agentic",
+   "b": "humanoid",
+   "count": 18
+  },
+  {
    "a": "humanoid",
    "b": "multimodal",
    "count": 18
@@ -74,11 +79,6 @@
    "a": "humanoid",
    "b": "robotics",
    "count": 16
-  },
-  {
-   "a": "agentic",
-   "b": "humanoid",
-   "count": 15
   },
   {
    "a": "automation",
@@ -133,12 +133,12 @@
    "count": 5
   },
   {
-   "a": "logistics",
+   "a": "digital twin",
    "b": "warehouse",
-   "count": 4
+   "count": 3
   },
   {
-   "a": "digital twin",
+   "a": "logistics",
    "b": "warehouse",
    "count": 3
   },

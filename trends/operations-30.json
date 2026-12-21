@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 62,
+   "evidence_count": 59,
    "sources": [
     {
      "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
@@ -47,8 +47,8 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 37,
-   "previous_count": 25,
-   "momentum": 19,
+   "previous_count": 22,
+   "momentum": 25,
    "score_status": "ok"
   },
   {
@@ -80,27 +80,27 @@
      "published": 1796873779
     },
     {
+     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
+     "link": "https://github.com/DrOctogon/pallet-optimizer",
+     "source": "github",
+     "published": 1796764194
+    },
+    {
      "title": "davidscotttufts/openflow3d (35 stelle GitHub)",
      "link": "https://github.com/davidscotttufts/openflow3d",
      "source": "github",
      "published": 1796668548
-    },
-    {
-     "title": "suatalikoch/transportdigital (1 stelle GitHub)",
-     "link": "https://github.com/suatalikoch/transportdigital",
-     "source": "github",
-     "published": 1795797650
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 10,
-   "previous_count": 7,
-   "momentum": 18,
+   "recent_count": 11,
+   "previous_count": 6,
+   "momentum": 29,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 13,
+   "evidence_count": 14,
    "sources": [
     {
      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
@@ -140,9 +140,9 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 8,
+   "recent_count": 9,
    "previous_count": 5,
-   "momentum": 23,
+   "momentum": 29,
    "score_status": "ok"
   },
   {

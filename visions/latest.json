@@ -1,24 +1,24 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1738 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1818 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1738 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1738 recenti, 0 precedenti, 1738 in 90 giorni, 4 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1818 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1818 recenti, 0 precedenti, 1818 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Delta Steering: Can RLVR Math Reasoning Transfer Across Models?' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1738 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1217 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1818 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1273 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1217 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1273 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1738 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1818 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1738 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives; PEAR-Go: Learning to Use Robots Efficiently.",
+    "why_now": "Momentum +100 su 1818 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Delta Steering: Can RLVR Math Reasoning Transfer Across Models?; Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
-     "link": "https://arxiv.org/abs/2609.01736",
+     "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+     "link": "https://arxiv.org/abs/2612.29747",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "PEAR-Go: Learning to Use Robots Efficiently",
-     "link": "https://arxiv.org/abs/2612.29072",
-     "source": "arxiv-cs-ro"
-    },
-    {
-     "title": "Self-Guided Adaptive Safety Alignment: Synthesizing and Internalizing Guidelines in Reasoning Models",
-     "link": "https://arxiv.org/abs/2511.21214",
+     "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+     "link": "https://arxiv.org/abs/2612.29759",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
-     "link": "https://arxiv.org/abs/2610.01892",
+     "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+     "link": "https://arxiv.org/abs/2612.29781",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents",
-     "link": "https://arxiv.org/abs/2612.28109",
+     "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+     "link": "https://arxiv.org/abs/2612.29807",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
-     "link": "https://arxiv.org/abs/2612.27238",
+     "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+     "link": "https://arxiv.org/abs/2612.29823",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Rubric Optimization for LLM-Based Automated Grading with Data Synthesis",
+     "link": "https://arxiv.org/abs/2612.29950",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1738,
+    "recent": 1818,
     "previous": 0,
-    "evidence_30": 1404
+    "evidence_30": 1484
    }
   },
   {
-   "headline": "RAG: accelerazione netta (141 ora, 0 prima)",
+   "headline": "RAG: accelerazione netta (143 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 141 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 141 recenti, 0 precedenti, 141 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'RAG' ha 143 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 143 recenti, 0 precedenti, 143 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 141 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~99 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 143 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~100 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~99 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~100 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 141 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 143 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 141 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An; Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation.",
+    "why_now": "Momentum +100 su 143 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation; EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -128,6 +128,16 @@
    "sector_name": "AI e tecnologia",
    "topic": "RAG",
    "sources": [
+    {
+     "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
+     "link": "https://arxiv.org/abs/2612.30830",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
+     "link": "https://arxiv.org/abs/2612.30707",
+     "source": "arxiv-cs-ai"
+    },
     {
      "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question An",
      "link": "https://arxiv.org/abs/2612.28042",
@@ -147,23 +157,13 @@
      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
      "link": "https://arxiv.org/abs/2612.27273",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Building Agentic Inference Platforms: The Case for Storage",
-     "link": "https://arxiv.org/abs/2612.29155",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Building Agentic Inference Platforms: The Case for Storage",
-     "link": "https://arxiv.org/abs/2612.29155v1",
-     "source": "arxiv-api"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 141,
+    "recent": 143,
     "previous": 0,
-    "evidence_30": 119
+    "evidence_30": 121
    }
   },
   {
@@ -408,16 +408,16 @@
    }
   },
   {
-   "headline": "smartwatch: crescita moderata (15 ora, 12 prima)",
+   "headline": "smartwatch: crescita moderata (14 ora, 13 prima)",
    "facts": [
-    "In parole semplici: 'smartwatch' ha 15 evidenze negli ultimi 45 giorni contro 12 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 15 recenti, 12 precedenti, 27 in 90 giorni, 2 fonti distinte.",
-    "Momentum +11 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "In parole semplici: 'smartwatch' ha 14 evidenze negli ultimi 45 giorni contro 13 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 14 recenti, 13 precedenti, 27 in 90 giorni, 2 fonti distinte.",
+    "Momentum +4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'avilabss/bitty.cool (24 stelle GitHub)' (github)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'smartwatch' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 12 a 15 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "CONTRO: il salto da 13 a 14 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
     "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~10 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
@@ -441,7 +441,7 @@
     "idea": "App per chi segue 'smartwatch' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +11 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: avilabss/bitty.cool (24 stelle GitHub); geclon/Loxis (5 stelle GitHub).",
+    "why_now": "Momentum +4 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: avilabss/bitty.cool (24 stelle GitHub); geclon/Loxis (5 stelle GitHub).",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
     "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'smartwatch'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
@@ -503,10 +503,10 @@
     }
    ],
    "baseline": {
-    "momentum": 11,
-    "recent": 15,
-    "previous": 12,
-    "evidence_30": 9
+    "momentum": 4,
+    "recent": 14,
+    "previous": 13,
+    "evidence_30": 8
    }
   }
  ]

@@ -1,15 +1,15 @@
 {
- "updated": 1797761444,
+ "updated": 1797853943,
  "sources": {
   "arxiv-cs-ai": {
-   "nuovi": 0,
-   "letti": 0,
-   "con_keyword": 0
+   "nuovi": 116,
+   "letti": 399,
+   "con_keyword": 129
   },
   "arxiv-cs-ro": {
-   "nuovi": 0,
-   "letti": 0,
-   "con_keyword": 0
+   "nuovi": 40,
+   "letti": 129,
+   "con_keyword": 44
   },
   "huggingface-blog": {
    "nuovi": 0,
@@ -45,21 +45,39 @@
    "letti": 20
   },
   "github:robotics": {
+   "nuovi": 1,
+   "letti": 20
+  },
+  "github:supply-chain": {
    "nuovi": 0,
    "letti": 20
   },
-  "github:supply-chain": "errore: HTTP Error 403: rate limit exceeded",
-  "github:logistics": "errore: HTTP Error 403: rate limit exceeded",
-  "github:warehouse": "errore: HTTP Error 403: rate limit exceeded",
-  "github:wearable": "errore: HTTP Error 403: rate limit exceeded",
-  "github:smartwatch": "errore: HTTP Error 403: rate limit exceeded",
-  "github:running": "errore: HTTP Error 403: rate limit exceeded",
-  "arxiv-api:cs.AI": {
+  "github:logistics": {
    "nuovi": 0,
+   "letti": 20
+  },
+  "github:warehouse": {
+   "nuovi": 3,
+   "letti": 20
+  },
+  "github:wearable": {
+   "nuovi": 3,
+   "letti": 20
+  },
+  "github:smartwatch": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:running": {
+   "nuovi": 1,
+   "letti": 20
+  },
+  "arxiv-api:cs.AI": {
+   "nuovi": 21,
    "letti": 50
   },
   "arxiv-api:cs.RO": {
-   "nuovi": 0,
+   "nuovi": 14,
    "letti": 50
   },
   "arxiv-api:cs.SY": {

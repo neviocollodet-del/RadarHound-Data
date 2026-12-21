@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 114,
+ "items_scanned": 115,
  "items": [
   {
    "topic": "supply chain",
@@ -46,14 +46,14 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 89,
-   "previous_count": 78,
-   "momentum": 7,
+   "recent_count": 87,
+   "previous_count": 80,
+   "momentum": 4,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 65,
+   "evidence_count": 66,
    "sources": [
     {
      "title": "crateosai/warehouse-twin (91 stelle GitHub)",
@@ -80,22 +80,22 @@
      "published": 1796873779
     },
     {
+     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
+     "link": "https://github.com/DrOctogon/pallet-optimizer",
+     "source": "github",
+     "published": 1796764194
+    },
+    {
      "title": "davidscotttufts/openflow3d (35 stelle GitHub)",
      "link": "https://github.com/davidscotttufts/openflow3d",
      "source": "github",
      "published": 1796668548
-    },
-    {
-     "title": "suatalikoch/transportdigital (1 stelle GitHub)",
-     "link": "https://github.com/suatalikoch/transportdigital",
-     "source": "github",
-     "published": 1795797650
     }
    ],
    "independent_source_labels": 3,
    "recent_count": 31,
-   "previous_count": 34,
-   "momentum": -5,
+   "previous_count": 35,
+   "momentum": -6,
    "score_status": "ok"
   },
   {
@@ -140,9 +140,9 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 18,
-   "previous_count": 22,
-   "momentum": -10,
+   "recent_count": 17,
+   "previous_count": 23,
+   "momentum": -15,
    "score_status": "ok"
   },
   {
