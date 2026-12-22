@@ -1,5 +1,5 @@
 {
- "updated": 1797980684,
+ "updated": 1797981000,
  "sources": {
   "arxiv-cs-ai": {
    "nuovi": 0,
@@ -40,7 +40,10 @@
    "nuovi": 0,
    "letti": 20
   },
-  "github:llm": "errore: HTTP Error 403: rate limit exceeded",
+  "github:llm": {
+   "nuovi": 0,
+   "letti": 20
+  },
   "github:robotics": {
    "nuovi": 0,
    "letti": 20
@@ -90,8 +93,8 @@
    "errori": 0
   },
   "visioni": {
-   "gemini": 1,
-   "regole": 5
+   "gemini": 0,
+   "regole": 6
   }
  }
 }

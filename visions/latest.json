@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_by": "gemini",
+ "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: accelerazione netta (1984 ora, 0 prima)",
@@ -167,44 +167,44 @@
    }
   },
   {
-   "headline": "Automazione: momentum a 100 con 11 evidenze e divario del 70% nella physical AI",
+   "headline": "automation: accelerazione netta (11 ora, 0 prima)",
    "facts": [
-    "In parole semplici: l'interesse verso l'automazione ha registrato un'accelerazione improvvisa, passando da 0 a 11 evidenze negli ultimi 90 giorni su 3 fonti distinte, attestando il momentum al valore massimo di 100.",
-    "Nel settore della distribuzione, UNFI ha reso operativa l'automazione full-case in Illinois e si analizza l'uso di sistemi goods-to-person per incrementare la capacità operativa senza estendere le superfici fisiche.",
-    "Un sondaggio rileva un divario del 70% tra gli obiettivi dichiarati dai produttori in termini di intelligenza artificiale fisica e l'effettivo livello di prontezza operativa.",
-    "Sul fronte della ricerca e degli investimenti emergono il progetto open source FabianoSeara/yard-control-system-agent-QA con 10 stelle GitHub e l'aumento dei finanziamenti per la physical AI nel 2026, spinto dalla startup Prometheus di Bezos, mentre lo sviluppo dei data center risente delle elezioni di metà mandato."
+    "In parole semplici: 'automation' ha 11 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 11 recenti, 0 precedenti, 11 in 90 giorni, 3 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'UNFI brings full-case automation online at Illinois site' (supplychaindive)."
    ],
    "hypotheses": [
-    "Ipotesi favorevole: La concentrazione di capitali sulla physical AI (guidata da Prometheus) e l'adozione di impianti full-case come quello di UNFI potrebbero accelerare l'implementazione industriale, offrendo soluzioni rapide per colmare il divario del 70% di prontezza.",
-    "Ipotesi contraria: L'ampio gap di preparazione tecnica (70%) e l'incertezza infrastrutturale legata ai data center potrebbero rallentare i progetti complessi, confinando gli agenti di controllo piazzale come yard-control-system-agent-QA a test isolati e a bassa diffusione.",
-    "Falsificazione: L'ipotesi di una rapida diffusione dell'automazione fisica verrà smentita se entro 90 giorni non compariranno nuovi casi di integrazione reale oltre a UNFI o se il repository yard-control-system-agent-QA resterà fermo a 10 stelle senza aggiornamenti."
+    "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 11 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~8 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
-     "label": "Consolidamento logistico goods-to-person",
-     "text": "Entro 60 giorni, i distributori vincolati dallo spazio fisico aumenteranno le richieste di analisi per sistemi goods-to-person. Se si registreranno più di 3 annunci pubblici di transizione simili a UNFI, gli integratori di magazzino vedranno un picco di commesse; lo scenario risulterà falsificato da zero contratti annunciati entro 90 giorni."
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~8 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
-     "label": "Stallo operativo da divario tecnologico",
-     "text": "Entro 90 giorni, i responsabili d'impianto esiteranno nell'investire in physical AI a causa del gap di competenze del 70%. Se Prometheus o altri fornitori non renderanno disponibili strumenti di deployment semplificati, i budget verranno congelati; il trend sarà smentito qualora l'adozione aziendale acceleri con tassi di chiusura progetti superiori al 20% entro il trimestre."
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
     },
     {
-     "label": "Validazione comunitaria di agenti per yard control",
-     "text": "Entro 30 giorni, sviluppatori indipendenti valuteranno l'agente FabianoSeara/yard-control-system-agent-QA per il controllo dei piazzali. Se il progetto supererà la soglia di 50 stelle GitHub e vedrà almeno 5 fork, diverrà base per test industriali pilota; la mancanza di nuove interazioni entro 60 giorni falsificherà l'utilità pratica dell'approccio."
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'automation': era un picco, non una direzione."
     }
    ],
    "confidence": "media",
-   "limits": "Il quadro si fonda su un campione circoscritto a 11 evidenze recenti (contro 0 del periodo precedente) rilevate in un arco di 90 giorni da sole 3 fonti distinte, con momentum pari a 100.",
-   "generated_by": "gemini",
+   "limits": "Limiti: conteggi su 11 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
    "opportunity": {
-    "idea": "Programma Windows per calcolare il throughput logistico goods-to-person senza espansione di spazio",
+    "idea": "Programma Windows per gestire 'automation' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
     "kind": "programma",
-    "target": "Responsabili operativi e direttori di magazzino della distribuzione intermedia.",
-    "why_now": "Il tema dell'automazione segna 11 evidenze recenti con momentum 100, guidato da casi come UNFI e dall'esigenza di incrementare i volumi senza acquistare nuovi spazi.",
-    "difficulty": 2,
-    "cost_estimate": "0 euro, realizzato in Python con interfaccia grafica Tkinter su PC locale.",
-    "first_step_48h": "In 48 ore: creare l'interfaccia base per inserire superficie attuale e numero colli, implementare la formula di stima del throughput incrementale per configurazioni goods-to-person e mostrarla a 1 responsabile operativo locale.",
-    "generated_by": "gemini"
+    "target": "PMI manifatturiere/logistiche con processi ancora manuali",
+    "why_now": "Momentum +100 su 11 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: UNFI brings full-case automation online at Illinois site; Survey shows 70% gap between manufacturers’ physical AI goals and readiness.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
    },
    "sector_id": "operations",
    "sector_name": "Industria e Operations",
