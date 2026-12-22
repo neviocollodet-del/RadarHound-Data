@@ -1,5 +1,5 @@
 {
- "updated": 1797979647,
+ "updated": 1797980168,
  "sources": {
   "arxiv-cs-ai": {
    "nuovi": 0,
@@ -17,7 +17,7 @@
    "con_keyword": 10
   },
   "supplychaindive": {
-   "nuovi": 2,
+   "nuovi": 0,
    "letti": 10,
    "con_keyword": 3
   },
@@ -37,7 +37,7 @@
    "con_keyword": 5
   },
   "github:ai-agent": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:llm": {
@@ -49,7 +49,7 @@
    "letti": 20
   },
   "github:supply-chain": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:logistics": {
@@ -60,18 +60,9 @@
    "nuovi": 0,
    "letti": 20
   },
-  "github:wearable": {
-   "nuovi": 0,
-   "letti": 20
-  },
-  "github:smartwatch": {
-   "nuovi": 1,
-   "letti": 20
-  },
-  "github:running": {
-   "nuovi": 0,
-   "letti": 20
-  },
+  "github:wearable": "errore: HTTP Error 403: rate limit exceeded",
+  "github:smartwatch": "errore: HTTP Error 403: rate limit exceeded",
+  "github:running": "errore: HTTP Error 403: rate limit exceeded",
   "arxiv-api:cs.AI": {
    "nuovi": 0,
    "letti": 50
