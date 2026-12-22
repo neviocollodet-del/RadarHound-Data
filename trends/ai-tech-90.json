@@ -246,7 +246,7 @@
   },
   {
    "topic": "AI agent",
-   "evidence_count": 888,
+   "evidence_count": 887,
    "sources": [
     {
      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
@@ -286,7 +286,7 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 472,
+   "recent_count": 471,
    "previous_count": 416,
    "momentum": 6,
    "history30": [
