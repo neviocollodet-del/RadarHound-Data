@@ -2,12 +2,18 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 120,
+ "items_scanned": 123,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 765,
+   "evidence_count": 769,
    "sources": [
+    {
+     "title": "DHL Supply Chain ramps up robot use during peak season",
+     "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+     "source": "supplychaindive",
+     "published": 1797948000
+    },
     {
      "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
      "link": "https://www.manufacturingdive.com/news/ndaa-fy2027-congress-defense-industrial-base-dod-pete-hegseth/877010/",
@@ -37,18 +43,59 @@
      "link": "https://github.com/Meridiosourcing/aql-z14-sourcing-checklists",
      "source": "github",
      "published": 1797425627
-    },
-    {
-     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
-     "link": "https://github.com/crateosai/warehouse-twin",
-     "source": "github",
-     "published": 1797380325
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 293,
-   "previous_count": 472,
+   "recent_count": 296,
+   "previous_count": 473,
    "momentum": -23,
+   "score_status": "ok"
+  },
+  {
+   "topic": "logistics",
+   "evidence_count": 167,
+   "sources": [
+    {
+     "title": "DHL Supply Chain ramps up robot use during peak season",
+     "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+     "source": "supplychaindive",
+     "published": 1797948000
+    },
+    {
+     "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
+     "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
+     "source": "supplychaindive",
+     "published": 1797611725
+    },
+    {
+     "title": "2026’s top supply chain executive hires",
+     "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
+     "source": "supplychaindive",
+     "published": 1797511680
+    },
+    {
+     "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
+     "link": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
+     "source": "supplychaindive",
+     "published": 1797423000
+    },
+    {
+     "title": "FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub)",
+     "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
+     "source": "github",
+     "published": 1797278257
+    },
+    {
+     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
+     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
+     "source": "github",
+     "published": 1797139181
+    }
+   ],
+   "independent_source_labels": 3,
+   "recent_count": 77,
+   "previous_count": 90,
+   "momentum": -8,
    "score_status": "ok"
   },
   {
@@ -96,53 +143,6 @@
    "recent_count": 89,
    "previous_count": 78,
    "momentum": 7,
-   "score_status": "ok"
-  },
-  {
-   "topic": "logistics",
-   "evidence_count": 166,
-   "sources": [
-    {
-     "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
-     "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
-     "source": "supplychaindive",
-     "published": 1797611725
-    },
-    {
-     "title": "2026’s top supply chain executive hires",
-     "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
-     "source": "supplychaindive",
-     "published": 1797511680
-    },
-    {
-     "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
-     "link": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
-     "source": "supplychaindive",
-     "published": 1797423000
-    },
-    {
-     "title": "FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub)",
-     "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
-     "source": "github",
-     "published": 1797278257
-    },
-    {
-     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
-     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
-     "source": "github",
-     "published": 1797139181
-    },
-    {
-     "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-     "link": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
-     "source": "supplychaindive",
-     "published": 1796904960
-    }
-   ],
-   "independent_source_labels": 3,
-   "recent_count": 76,
-   "previous_count": 90,
-   "momentum": -8,
    "score_status": "ok"
   },
   {
@@ -223,8 +223,14 @@
   },
   {
    "topic": "tariff",
-   "evidence_count": 5,
+   "evidence_count": 6,
    "sources": [
+    {
+     "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+     "link": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+     "source": "supplychaindive",
+     "published": 1797952800
+    },
     {
      "title": "US concludes tariff agreement talks with Vietnam, India",
      "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
@@ -257,7 +263,7 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 5,
+   "recent_count": 6,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"

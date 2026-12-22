@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 11,
+   "evidence_count": 12,
    "sources": [
     {
      "title": "GAMX-28/onix-open (4 stelle GitHub)",
@@ -46,9 +46,9 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 3,
+   "recent_count": 4,
    "previous_count": 8,
-   "momentum": -45,
+   "momentum": -33,
    "score_status": "ok"
   },
   {

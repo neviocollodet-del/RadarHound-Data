@@ -2,11 +2,11 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 80,
+ "items_scanned": 81,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 153,
+   "evidence_count": 154,
    "sources": [
     {
      "title": "GAMX-28/onix-open (4 stelle GitHub)",
@@ -46,14 +46,14 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 87,
+   "recent_count": 88,
    "previous_count": 66,
    "momentum": 14,
    "score_status": "ok"
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 56,
+   "evidence_count": 57,
    "sources": [
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
@@ -74,6 +74,12 @@
      "published": 1796047828
     },
     {
+     "title": "ste1lifex/PROTORIG-ES (4 stelle GitHub)",
+     "link": "https://github.com/ste1lifex/PROTORIG-ES",
+     "source": "github",
+     "published": 1795249613
+    },
+    {
      "title": "harshtripathi272/tapdrop (20 stelle GitHub)",
      "link": "https://github.com/harshtripathi272/tapdrop",
      "source": "github",
@@ -84,18 +90,12 @@
      "link": "https://github.com/lubaretsi/georgian-for-garmin",
      "source": "github",
      "published": 1795151052
-    },
-    {
-     "title": "jiabenguiyin/hongguo-watch (183 stelle GitHub)",
-     "link": "https://github.com/jiabenguiyin/hongguo-watch",
-     "source": "github",
-     "published": 1794918909
     }
    ],
    "independent_source_labels": 2,
    "recent_count": 33,
-   "previous_count": 23,
-   "momentum": 18,
+   "previous_count": 24,
+   "momentum": 16,
    "score_status": "ok"
   },
   {

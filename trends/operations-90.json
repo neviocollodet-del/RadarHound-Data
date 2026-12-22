@@ -2,12 +2,18 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 115,
+ "items_scanned": 118,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 165,
+   "evidence_count": 169,
    "sources": [
+    {
+     "title": "DHL Supply Chain ramps up robot use during peak season",
+     "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+     "source": "supplychaindive",
+     "published": 1797948000
+    },
     {
      "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
      "link": "https://www.manufacturingdive.com/news/ndaa-fy2027-congress-defense-industrial-base-dod-pete-hegseth/877010/",
@@ -37,23 +43,17 @@
      "link": "https://github.com/Meridiosourcing/aql-z14-sourcing-checklists",
      "source": "github",
      "published": 1797425627
-    },
-    {
-     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
-     "link": "https://github.com/crateosai/warehouse-twin",
-     "source": "github",
-     "published": 1797380325
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 85,
+   "recent_count": 89,
    "previous_count": 80,
-   "momentum": 3,
+   "momentum": 5,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 67,
+   "evidence_count": 66,
    "sources": [
     {
      "title": "UNFI brings full-case automation online at Illinois site",
@@ -93,15 +93,21 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 32,
-   "previous_count": 35,
-   "momentum": -4,
+   "recent_count": 30,
+   "previous_count": 36,
+   "momentum": -9,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 40,
+   "evidence_count": 41,
    "sources": [
+    {
+     "title": "DHL Supply Chain ramps up robot use during peak season",
+     "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+     "source": "supplychaindive",
+     "published": 1797948000
+    },
     {
      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
      "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
@@ -131,18 +137,12 @@
      "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
      "source": "github",
      "published": 1797139181
-    },
-    {
-     "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-     "link": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
-     "source": "supplychaindive",
-     "published": 1796904960
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 17,
+   "recent_count": 18,
    "previous_count": 23,
-   "momentum": -15,
+   "momentum": -12,
    "score_status": "ok"
   },
   {
@@ -223,8 +223,14 @@
   },
   {
    "topic": "tariff",
-   "evidence_count": 5,
+   "evidence_count": 6,
    "sources": [
+    {
+     "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+     "link": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+     "source": "supplychaindive",
+     "published": 1797952800
+    },
     {
      "title": "US concludes tariff agreement talks with Vietnam, India",
      "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
@@ -257,7 +263,7 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 5,
+   "recent_count": 6,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"

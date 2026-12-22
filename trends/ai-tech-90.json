@@ -9,38 +9,38 @@
    "evidence_count": 1984,
    "sources": [
     {
-     "title": "Interactions between tree search and task simplification in planning",
-     "link": "https://arxiv.org/abs/2612.31704",
+     "title": "Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning",
+     "link": "https://arxiv.org/abs/2609.37203",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
-     "link": "https://arxiv.org/abs/2612.31769",
+     "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
+     "link": "https://arxiv.org/abs/2612.32395",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+     "link": "https://arxiv.org/abs/2612.34715",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
-     "link": "https://arxiv.org/abs/2612.31834",
-     "source": "arxiv-cs-ai",
+     "title": "TypeGo: An OS Runtime for Embodied Agents",
+     "link": "https://arxiv.org/abs/2607.05482",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
-     "title": "Skill-$\\pi$: Skill-Policy Co-Evolution for Self-Improving Multimodal Reasoning",
-     "link": "https://arxiv.org/abs/2612.32245",
-     "source": "arxiv-cs-ai",
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "link": "https://arxiv.org/abs/2612.35514",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
-     "title": "Runtime Intervention for Reliable Coding Agents",
-     "link": "https://arxiv.org/abs/2612.32257",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
-     "link": "https://arxiv.org/abs/2612.32309",
+     "title": "$\\Psi$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
+     "link": "https://arxiv.org/abs/2610.32177",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     }
@@ -53,36 +53,30 @@
   },
   {
    "topic": "agentic",
-   "evidence_count": 1825,
+   "evidence_count": 1826,
    "sources": [
     {
-     "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-     "link": "https://arxiv.org/abs/2612.31562",
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "link": "https://arxiv.org/abs/2612.35514",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "A Graded Delegation Architecture for Agentic Commerce",
+     "link": "https://arxiv.org/abs/2612.31368",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-     "link": "https://arxiv.org/abs/2612.31742",
+     "title": "Multiplexer: Shaping Web Agents as Standing Information Needs Evolve",
+     "link": "https://arxiv.org/abs/2612.33723",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-     "link": "https://arxiv.org/abs/2612.31832",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
-     "link": "https://arxiv.org/abs/2612.31885",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Skill2Env: Reinforcing Agents with Collective Skills",
-     "link": "https://arxiv.org/abs/2612.31936",
-     "source": "arxiv-cs-ai",
+     "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+     "link": "https://arxiv.org/abs/2612.35284",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
@@ -90,12 +84,18 @@
      "link": "https://arxiv.org/abs/2612.32892",
      "source": "arxiv-cs-ai",
      "published": 1797915600
+    },
+    {
+     "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+     "link": "https://arxiv.org/abs/2612.33934",
+     "source": "arxiv-cs-ai",
+     "published": 1797915600
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 1397,
-   "previous_count": 428,
-   "momentum": 53,
+   "recent_count": 1404,
+   "previous_count": 422,
+   "momentum": 54,
    "score_status": "ok"
   },
   {
@@ -103,38 +103,38 @@
    "evidence_count": 1119,
    "sources": [
     {
-     "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-     "link": "https://arxiv.org/abs/2612.31555",
+     "title": "Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection",
+     "link": "https://arxiv.org/abs/2612.32036",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
+     "link": "https://arxiv.org/abs/2612.32395",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "On Stronger Computational Separations Between Multimodal and Unimodal Machine Learning",
+     "link": "https://arxiv.org/abs/2404.02254",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
-     "link": "https://arxiv.org/abs/2612.31897",
+     "title": "MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models",
+     "link": "https://arxiv.org/abs/2612.33049",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-     "link": "https://arxiv.org/abs/2612.31986",
+     "title": "When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting",
+     "link": "https://arxiv.org/abs/2612.33984",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-     "link": "https://arxiv.org/abs/2612.32044",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-     "link": "https://arxiv.org/abs/2612.32088",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Skill-$\\pi$: Skill-Policy Co-Evolution for Self-Improving Multimodal Reasoning",
-     "link": "https://arxiv.org/abs/2612.32245",
+     "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+     "link": "https://arxiv.org/abs/2612.35217",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     }
@@ -147,18 +147,24 @@
   },
   {
    "topic": "AI agent",
-   "evidence_count": 891,
+   "evidence_count": 888,
    "sources": [
-    {
-     "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
-     "link": "https://arxiv.org/abs/2612.32598",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
     {
      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
      "link": "https://arxiv.org/abs/2612.35130",
      "source": "arxiv-cs-ai",
+     "published": 1797915600
+    },
+    {
+     "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+     "link": "https://arxiv.org/abs/2612.34431",
+     "source": "arxiv-cs-ai",
+     "published": 1797915600
+    },
+    {
+     "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+     "link": "https://arxiv.org/abs/2612.34431",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
@@ -168,93 +174,75 @@
      "published": 1797915600
     },
     {
-     "title": "Security Challenges and Malicious Skills in AI Agent Ecosystems",
-     "link": "https://arxiv.org/abs/2612.32876",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
-     "link": "https://arxiv.org/abs/2612.34431",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
      "title": "The End of Consensus Research?",
      "link": "https://arxiv.org/abs/2610.30114",
+     "source": "arxiv-cs-ai",
+     "published": 1797915600
+    },
+    {
+     "title": "Security Challenges and Malicious Skills in AI Agent Ecosystems",
+     "link": "https://arxiv.org/abs/2612.32876",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 466,
-   "previous_count": 425,
-   "momentum": 5,
+   "recent_count": 472,
+   "previous_count": 416,
+   "momentum": 6,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 790,
+   "evidence_count": 789,
    "sources": [
     {
-     "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
-     "link": "https://arxiv.org/abs/2612.31696",
+     "title": "Large Language Models: A Survey",
+     "link": "https://arxiv.org/abs/2402.06196",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
-     "link": "https://arxiv.org/abs/2612.31979",
+     "title": "Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving",
+     "link": "https://arxiv.org/abs/2608.30122",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples",
-     "link": "https://arxiv.org/abs/2612.32024",
+     "title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+     "link": "https://arxiv.org/abs/2612.34794",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "ChipSeer: Bringing Visual Intelligence to Chip Physical Design",
-     "link": "https://arxiv.org/abs/2612.32115",
+     "title": "Rotation-Preserving Supervised Fine-Tuning",
+     "link": "https://arxiv.org/abs/2605.10973",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
-     "link": "https://arxiv.org/abs/2612.33738",
+     "title": "NullSlot: Open-World Modular LLMs with Hot-Swappable Parametric Extensions",
+     "link": "https://arxiv.org/abs/2612.34879",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "Ichnia: From General to Medical Deep Research",
-     "link": "https://arxiv.org/abs/2612.34550",
-     "source": "arxiv-cs-ai",
+     "title": "Language-in-the-Loop Culvert Inspection on the Erie Canal",
+     "link": "https://arxiv.org/abs/2509.21370",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     }
    ],
    "independent_source_labels": 5,
    "recent_count": 763,
-   "previous_count": 27,
+   "previous_count": 26,
    "momentum": 93,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 484,
+   "evidence_count": 487,
    "sources": [
-    {
-     "title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
-     "link": "https://arxiv.org/abs/2612.31897",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes",
-     "link": "https://arxiv.org/abs/2612.31692",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
     {
      "title": "Anomaly detection using a lite PatchCore for mobile robotic industrial application",
      "link": "https://arxiv.org/abs/2612.32391",
@@ -262,56 +250,15 @@
      "published": 1797915600
     },
     {
-     "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
-     "link": "https://arxiv.org/abs/2612.34431",
-     "source": "arxiv-cs-ai",
+     "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+     "link": "https://arxiv.org/abs/2612.35051",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
-     "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-     "link": "https://arxiv.org/abs/2612.35449",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "RobotValues: Evaluating Household Robots When Human Values Conflict",
-     "link": "https://arxiv.org/abs/2606.03312",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    }
-   ],
-   "independent_source_labels": 5,
-   "recent_count": 403,
-   "previous_count": 81,
-   "momentum": 67,
-   "score_status": "ok"
-  },
-  {
-   "topic": "humanoid",
-   "evidence_count": 405,
-   "sources": [
-    {
-     "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
-     "link": "https://arxiv.org/abs/2612.32725",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
-     "link": "https://arxiv.org/abs/2612.34636",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
-     "link": "https://arxiv.org/abs/2612.35138",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
-     "link": "https://arxiv.org/abs/2612.35284",
-     "source": "arxiv-cs-ai",
+     "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
+     "link": "https://arxiv.org/abs/2612.32233",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
@@ -321,16 +268,69 @@
      "published": 1797915600
     },
     {
-     "title": "When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies",
-     "link": "https://arxiv.org/abs/2612.31783",
+     "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+     "link": "https://arxiv.org/abs/2612.34431",
+     "source": "arxiv-cs-ai",
+     "published": 1797915600
+    },
+    {
+     "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+     "link": "https://arxiv.org/abs/2612.34431",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    }
+   ],
+   "independent_source_labels": 5,
+   "recent_count": 406,
+   "previous_count": 81,
+   "momentum": 67,
+   "score_status": "ok"
+  },
+  {
+   "topic": "humanoid",
+   "evidence_count": 405,
+   "sources": [
+    {
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "link": "https://arxiv.org/abs/2612.35514",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+     "link": "https://arxiv.org/abs/2612.35284",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "A Crane-Suspended Endpoint Robot for Stabilized Bimanual Physical Interaction",
+     "link": "https://arxiv.org/abs/2612.33612",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
+     "link": "https://arxiv.org/abs/2612.34636",
+     "source": "arxiv-cs-ai",
+     "published": 1797915600
+    },
+    {
+     "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
+     "link": "https://arxiv.org/abs/2612.35153",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "\"Iron Buddies\": Embedding, Resisting, and Extending Robot Imaginaries at China's Spring Festival Gala",
+     "link": "https://arxiv.org/abs/2612.31958",
      "source": "arxiv-cs-ro",
      "published": 1797915600
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 373,
-   "previous_count": 32,
-   "momentum": 84,
+   "recent_count": 374,
+   "previous_count": 31,
+   "momentum": 85,
    "score_status": "ok"
   },
   {
@@ -338,8 +338,8 @@
    "evidence_count": 150,
    "sources": [
     {
-     "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
-     "link": "https://arxiv.org/abs/2612.33760",
+     "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+     "link": "https://arxiv.org/abs/2612.34002",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
@@ -350,8 +350,14 @@
      "published": 1797915600
     },
     {
-     "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-     "link": "https://arxiv.org/abs/2612.34002",
+     "title": "Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives",
+     "link": "https://arxiv.org/abs/2610.35240",
+     "source": "arxiv-cs-ai",
+     "published": 1797915600
+    },
+    {
+     "title": "Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation",
+     "link": "https://arxiv.org/abs/2609.15800",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
@@ -364,12 +370,6 @@
     {
      "title": "When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation",
      "link": "https://arxiv.org/abs/2612.34833",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation",
-     "link": "https://arxiv.org/abs/2609.15800",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     }
@@ -385,39 +385,39 @@
    "evidence_count": 142,
    "sources": [
     {
-     "title": "ChipSeer: Bringing Visual Intelligence to Chip Physical Design",
-     "link": "https://arxiv.org/abs/2612.32115",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
      "link": "https://arxiv.org/abs/2612.35130",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
-     "link": "https://arxiv.org/abs/2612.35246",
+     "title": "Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot",
+     "link": "https://arxiv.org/abs/2612.33169",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+     "link": "https://arxiv.org/abs/2612.35051",
+     "source": "arxiv-cs-ro",
+     "published": 1797915600
+    },
+    {
+     "title": "DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice",
+     "link": "https://arxiv.org/abs/2603.10249",
      "source": "arxiv-cs-ai",
      "published": 1797915600
     },
     {
-     "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
-     "link": "https://arxiv.org/abs/2612.34742",
-     "source": "arxiv-cs-ai",
+     "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+     "link": "https://arxiv.org/abs/2612.35038",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     },
     {
-     "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-     "link": "https://arxiv.org/abs/2612.35488",
-     "source": "arxiv-cs-ai",
-     "published": 1797915600
-    },
-    {
-     "title": "CADET: Construction of PCB Routing Instances with Executable Demonstrations",
-     "link": "https://arxiv.org/abs/2611.16913",
-     "source": "arxiv-cs-ai",
+     "title": "ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning",
+     "link": "https://arxiv.org/abs/2612.33888",
+     "source": "arxiv-cs-ro",
      "published": 1797915600
     }
    ],
@@ -429,7 +429,7 @@
   },
   {
    "topic": "open-source model",
-   "evidence_count": 26,
+   "evidence_count": 25,
    "sources": [
     {
      "title": "51bodila/all-uncensored-ai (6581 stelle GitHub)",
@@ -470,8 +470,8 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 8,
-   "previous_count": 18,
-   "momentum": -38,
+   "previous_count": 17,
+   "momentum": -36,
    "score_status": "ok"
   }
  ]
