@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 167,
+   "evidence_count": 165,
    "sources": [
     {
      "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
@@ -46,15 +46,21 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 87,
+   "recent_count": 85,
    "previous_count": 80,
-   "momentum": 4,
+   "momentum": 3,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 66,
+   "evidence_count": 67,
    "sources": [
+    {
+     "title": "UNFI brings full-case automation online at Illinois site",
+     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+     "source": "supplychaindive",
+     "published": 1797866131
+    },
     {
      "title": "crateosai/warehouse-twin (91 stelle GitHub)",
      "link": "https://github.com/crateosai/warehouse-twin",
@@ -84,18 +90,12 @@
      "link": "https://github.com/DrOctogon/pallet-optimizer",
      "source": "github",
      "published": 1796764194
-    },
-    {
-     "title": "davidscotttufts/openflow3d (35 stelle GitHub)",
-     "link": "https://github.com/davidscotttufts/openflow3d",
-     "source": "github",
-     "published": 1796668548
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 31,
+   "recent_count": 32,
    "previous_count": 35,
-   "momentum": -6,
+   "momentum": -4,
    "score_status": "ok"
   },
   {
@@ -147,8 +147,14 @@
   },
   {
    "topic": "automation",
-   "evidence_count": 10,
+   "evidence_count": 11,
    "sources": [
+    {
+     "title": "UNFI brings full-case automation online at Illinois site",
+     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+     "source": "supplychaindive",
+     "published": 1797866131
+    },
     {
      "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
      "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
@@ -178,16 +184,10 @@
      "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
      "source": "manufacturingdive",
      "published": 1796229120
-    },
-    {
-     "title": "How Lego is leveraging automation with its latest Portugal factory",
-     "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
-     "source": "supplychaindive",
-     "published": 1796051040
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 10,
+   "recent_count": 11,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"

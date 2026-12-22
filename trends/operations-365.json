@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 119,
+ "items_scanned": 120,
  "items": [
   {
    "topic": "supply chain",
@@ -49,6 +49,53 @@
    "recent_count": 293,
    "previous_count": 472,
    "momentum": -23,
+   "score_status": "ok"
+  },
+  {
+   "topic": "warehouse",
+   "evidence_count": 167,
+   "sources": [
+    {
+     "title": "UNFI brings full-case automation online at Illinois site",
+     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+     "source": "supplychaindive",
+     "published": 1797866131
+    },
+    {
+     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
+     "link": "https://github.com/crateosai/warehouse-twin",
+     "source": "github",
+     "published": 1797380325
+    },
+    {
+     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
+     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
+     "source": "github",
+     "published": 1797139181
+    },
+    {
+     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+     "source": "supplychaindive",
+     "published": 1796990760
+    },
+    {
+     "title": "guangjie2023-cell/aftersales-warehouse-board (1 stelle GitHub)",
+     "link": "https://github.com/guangjie2023-cell/aftersales-warehouse-board",
+     "source": "github",
+     "published": 1796873779
+    },
+    {
+     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
+     "link": "https://github.com/DrOctogon/pallet-optimizer",
+     "source": "github",
+     "published": 1796764194
+    }
+   ],
+   "independent_source_labels": 3,
+   "recent_count": 89,
+   "previous_count": 78,
+   "momentum": 7,
    "score_status": "ok"
   },
   {
@@ -99,55 +146,8 @@
    "score_status": "ok"
   },
   {
-   "topic": "warehouse",
-   "evidence_count": 166,
-   "sources": [
-    {
-     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
-     "link": "https://github.com/crateosai/warehouse-twin",
-     "source": "github",
-     "published": 1797380325
-    },
-    {
-     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
-     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
-     "source": "github",
-     "published": 1797139181
-    },
-    {
-     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
-     "source": "supplychaindive",
-     "published": 1796990760
-    },
-    {
-     "title": "guangjie2023-cell/aftersales-warehouse-board (1 stelle GitHub)",
-     "link": "https://github.com/guangjie2023-cell/aftersales-warehouse-board",
-     "source": "github",
-     "published": 1796873779
-    },
-    {
-     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
-     "link": "https://github.com/DrOctogon/pallet-optimizer",
-     "source": "github",
-     "published": 1796764194
-    },
-    {
-     "title": "davidscotttufts/openflow3d (35 stelle GitHub)",
-     "link": "https://github.com/davidscotttufts/openflow3d",
-     "source": "github",
-     "published": 1796668548
-    }
-   ],
-   "independent_source_labels": 3,
-   "recent_count": 88,
-   "previous_count": 78,
-   "momentum": 6,
-   "score_status": "ok"
-  },
-  {
    "topic": "digital twin",
-   "evidence_count": 41,
+   "evidence_count": 40,
    "sources": [
     {
      "title": "suatalikoch/transportdigital (1 stelle GitHub)",
@@ -170,14 +170,20 @@
    ],
    "independent_source_labels": 2,
    "recent_count": 13,
-   "previous_count": 28,
-   "momentum": -37,
+   "previous_count": 27,
+   "momentum": -35,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 10,
+   "evidence_count": 11,
    "sources": [
+    {
+     "title": "UNFI brings full-case automation online at Illinois site",
+     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+     "source": "supplychaindive",
+     "published": 1797866131
+    },
     {
      "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
      "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
@@ -207,16 +213,10 @@
      "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
      "source": "manufacturingdive",
      "published": 1796229120
-    },
-    {
-     "title": "How Lego is leveraging automation with its latest Portugal factory",
-     "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
-     "source": "supplychaindive",
-     "published": 1796051040
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 10,
+   "recent_count": 11,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"

@@ -2,11 +2,11 @@
  "sector_id": "sport",
  "window_days": 30,
  "data_status": "insufficient",
- "items_scanned": 15,
+ "items_scanned": 17,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 10,
+   "evidence_count": 11,
    "sources": [
     {
      "title": "GAMX-28/onix-open (4 stelle GitHub)",
@@ -27,6 +27,12 @@
      "published": 1796800703
     },
     {
+     "title": "G4bri3lYang/watch-bridge (4 stelle GitHub)",
+     "link": "https://github.com/G4bri3lYang/watch-bridge",
+     "source": "github",
+     "published": 1796184845
+    },
+    {
      "title": "MuseAiBot/MuseAi-Glasses (19 stelle GitHub)",
      "link": "https://github.com/MuseAiBot/MuseAi-Glasses",
      "source": "github",
@@ -41,8 +47,8 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 3,
-   "previous_count": 7,
-   "momentum": -40,
+   "previous_count": 8,
+   "momentum": -45,
    "score_status": "ok"
   },
   {
@@ -117,8 +123,14 @@
   },
   {
    "topic": "GPS",
-   "evidence_count": 1,
+   "evidence_count": 2,
    "sources": [
+    {
+     "title": "G4bri3lYang/watch-bridge (4 stelle GitHub)",
+     "link": "https://github.com/G4bri3lYang/watch-bridge",
+     "source": "github",
+     "published": 1796184845
+    },
     {
      "title": "The Best GPS Sport Watches (2026 Recommendations Guide)",
      "link": "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html",
@@ -126,26 +138,22 @@
      "published": 1795714746
     }
    ],
-   "independent_source_labels": 1,
+   "independent_source_labels": 2,
    "recent_count": 0,
-   "previous_count": 1,
-   "momentum": null,
-   "score_status": "dati insufficienti"
-  },
-  {
-   "topic": "biomechanics",
-   "evidence_count": 1,
-   "sources": [],
-   "independent_source_labels": 1,
-   "recent_count": 1,
-   "previous_count": 0,
+   "previous_count": 2,
    "momentum": null,
    "score_status": "dati insufficienti"
   },
   {
    "topic": "running shoe",
-   "evidence_count": 1,
+   "evidence_count": 2,
    "sources": [
+    {
+     "title": "prakashperam/Norwegian-Singles (32 stelle GitHub)",
+     "link": "https://github.com/prakashperam/Norwegian-Singles",
+     "source": "github",
+     "published": 1797325794
+    },
     {
      "title": "tugberkbardak/whoobit (5 stelle GitHub)",
      "link": "https://github.com/tugberkbardak/whoobit",
@@ -153,6 +161,16 @@
      "published": 1796920133
     }
    ],
+   "independent_source_labels": 1,
+   "recent_count": 2,
+   "previous_count": 0,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  },
+  {
+   "topic": "biomechanics",
+   "evidence_count": 1,
+   "sources": [],
    "independent_source_labels": 1,
    "recent_count": 1,
    "previous_count": 0,

@@ -3,87 +3,87 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 236
+   "count": 259
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 202
+   "count": 226
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 112
+   "count": 122
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 80
+   "count": 83
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 38
+   "count": 43
   },
   {
    "a": "agentic",
    "b": "fine-tuning",
-   "count": 30
-  },
-  {
-   "a": "RAG",
-   "b": "reasoning",
-   "count": 27
+   "count": 33
   },
   {
    "a": "agentic",
    "b": "robotics",
+   "count": 31
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
+   "count": 29
+  },
+  {
+   "a": "RAG",
+   "b": "reasoning",
+   "count": 28
+  },
+  {
+   "a": "RAG",
+   "b": "agentic",
    "count": 26
   },
   {
    "a": "agentic",
    "b": "automation",
-   "count": 25
+   "count": 26
   },
   {
-   "a": "reasoning",
-   "b": "robotics",
-   "count": 24
+   "a": "agentic",
+   "b": "humanoid",
+   "count": 26
   },
   {
-   "a": "RAG",
-   "b": "agentic",
+   "a": "humanoid",
+   "b": "reasoning",
    "count": 23
   },
   {
    "a": "multimodal",
    "b": "robotics",
-   "count": 20
+   "count": 23
   },
   {
-   "a": "humanoid",
+   "a": "automation",
    "b": "reasoning",
    "count": 19
   },
   {
-   "a": "agentic",
-   "b": "humanoid",
-   "count": 18
+   "a": "humanoid",
+   "b": "robotics",
+   "count": 19
   },
   {
    "a": "humanoid",
    "b": "multimodal",
    "count": 18
-  },
-  {
-   "a": "humanoid",
-   "b": "robotics",
-   "count": 16
-  },
-  {
-   "a": "automation",
-   "b": "reasoning",
-   "count": 15
   },
   {
    "a": "AI agent",
@@ -98,12 +98,12 @@
   {
    "a": "automation",
    "b": "robotics",
-   "count": 11
+   "count": 13
   },
   {
    "a": "AI agent",
    "b": "agentic",
-   "count": 10
+   "count": 11
   },
   {
    "a": "fine-tuning",
@@ -111,12 +111,12 @@
    "count": 8
   },
   {
-   "a": "RAG",
+   "a": "automation",
    "b": "fine-tuning",
-   "count": 6
+   "count": 7
   },
   {
-   "a": "automation",
+   "a": "RAG",
    "b": "fine-tuning",
    "count": 6
   },
@@ -158,6 +158,11 @@
    "count": 1
   },
   {
+   "a": "automation",
+   "b": "warehouse",
+   "count": 1
+  },
+  {
    "a": "supply chain",
    "b": "warehouse",
    "count": 1
@@ -175,13 +180,13 @@
    "count": 2
   },
   {
-   "a": "smartwatch",
-   "b": "wearable",
-   "count": 2
+   "a": "GPS",
+   "b": "heart rate",
+   "count": 1
   },
   {
    "a": "GPS",
-   "b": "heart rate",
+   "b": "wearable",
    "count": 1
   },
   {
@@ -192,6 +197,11 @@
   {
    "a": "running shoe",
    "b": "training load",
+   "count": 1
+  },
+  {
+   "a": "smartwatch",
+   "b": "wearable",
    "count": 1
   }
  ]
