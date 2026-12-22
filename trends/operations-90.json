@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 118,
+ "items_scanned": 119,
  "items": [
   {
    "topic": "supply chain",
@@ -86,7 +86,7 @@
   },
   {
    "topic": "warehouse",
-   "evidence_count": 66,
+   "evidence_count": 67,
    "sources": [
     {
      "title": "UNFI brings full-case automation online at Illinois site",
@@ -126,9 +126,9 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 30,
+   "recent_count": 31,
    "previous_count": 36,
-   "momentum": -9,
+   "momentum": -7,
    "history30": [
     0,
     1,

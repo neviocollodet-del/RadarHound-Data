@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 123,
+ "items_scanned": 124,
  "items": [
   {
    "topic": "supply chain",
@@ -85,6 +85,86 @@
    "score_status": "ok"
   },
   {
+   "topic": "warehouse",
+   "evidence_count": 168,
+   "sources": [
+    {
+     "title": "UNFI brings full-case automation online at Illinois site",
+     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+     "source": "supplychaindive",
+     "published": 1797866131
+    },
+    {
+     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
+     "link": "https://github.com/crateosai/warehouse-twin",
+     "source": "github",
+     "published": 1797380325
+    },
+    {
+     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
+     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
+     "source": "github",
+     "published": 1797139181
+    },
+    {
+     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+     "source": "supplychaindive",
+     "published": 1796990760
+    },
+    {
+     "title": "guangjie2023-cell/aftersales-warehouse-board (1 stelle GitHub)",
+     "link": "https://github.com/guangjie2023-cell/aftersales-warehouse-board",
+     "source": "github",
+     "published": 1796873779
+    },
+    {
+     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
+     "link": "https://github.com/DrOctogon/pallet-optimizer",
+     "source": "github",
+     "published": 1796764194
+    }
+   ],
+   "independent_source_labels": 3,
+   "recent_count": 90,
+   "previous_count": 78,
+   "momentum": 7,
+   "history30": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "delta7": -3,
+   "score_status": "ok"
+  },
+  {
    "topic": "logistics",
    "evidence_count": 167,
    "sources": [
@@ -162,86 +242,6 @@
     0
    ],
    "delta7": -1,
-   "score_status": "ok"
-  },
-  {
-   "topic": "warehouse",
-   "evidence_count": 167,
-   "sources": [
-    {
-     "title": "UNFI brings full-case automation online at Illinois site",
-     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
-     "source": "supplychaindive",
-     "published": 1797866131
-    },
-    {
-     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
-     "link": "https://github.com/crateosai/warehouse-twin",
-     "source": "github",
-     "published": 1797380325
-    },
-    {
-     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
-     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
-     "source": "github",
-     "published": 1797139181
-    },
-    {
-     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
-     "source": "supplychaindive",
-     "published": 1796990760
-    },
-    {
-     "title": "guangjie2023-cell/aftersales-warehouse-board (1 stelle GitHub)",
-     "link": "https://github.com/guangjie2023-cell/aftersales-warehouse-board",
-     "source": "github",
-     "published": 1796873779
-    },
-    {
-     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
-     "link": "https://github.com/DrOctogon/pallet-optimizer",
-     "source": "github",
-     "published": 1796764194
-    }
-   ],
-   "independent_source_labels": 3,
-   "recent_count": 89,
-   "previous_count": 78,
-   "momentum": 7,
-   "history30": [
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "delta7": -3,
    "score_status": "ok"
   },
   {

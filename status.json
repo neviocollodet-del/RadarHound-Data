@@ -1,5 +1,5 @@
 {
- "updated": 1797980168,
+ "updated": 1797980229,
  "sources": {
   "arxiv-cs-ai": {
    "nuovi": 0,
@@ -57,12 +57,21 @@
    "letti": 20
   },
   "github:warehouse": {
+   "nuovi": 1,
+   "letti": 20
+  },
+  "github:wearable": {
    "nuovi": 0,
    "letti": 20
   },
-  "github:wearable": "errore: HTTP Error 403: rate limit exceeded",
-  "github:smartwatch": "errore: HTTP Error 403: rate limit exceeded",
-  "github:running": "errore: HTTP Error 403: rate limit exceeded",
+  "github:smartwatch": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:running": {
+   "nuovi": 0,
+   "letti": 20
+  },
   "arxiv-api:cs.AI": {
    "nuovi": 0,
    "letti": 50
