@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 124,
+ "items_scanned": 160,
  "items": [
   {
    "topic": "supply chain",
@@ -82,12 +82,19 @@
     0
    ],
    "delta7": -5,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 168,
+   "evidence_count": 185,
    "sources": [
+    {
+     "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+     "link": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+     "source": "dev.to",
+     "published": 1797940888
+    },
     {
      "title": "UNFI brings full-case automation online at Illinois site",
      "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
@@ -95,73 +102,68 @@
      "published": 1797866131
     },
     {
-     "title": "crateosai/warehouse-twin (91 stelle GitHub)",
-     "link": "https://github.com/crateosai/warehouse-twin",
-     "source": "github",
-     "published": 1797380325
+     "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+     "link": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+     "source": "dev.to",
+     "published": 1797774681
     },
     {
-     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
-     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
-     "source": "github",
-     "published": 1797139181
+     "title": "5 tools that helped me stop reaching for my phone between builds",
+     "link": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+     "source": "dev.to",
+     "published": 1797758549
     },
     {
-     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
-     "source": "supplychaindive",
-     "published": 1796990760
+     "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+     "link": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+     "source": "dev.to",
+     "published": 1797725947
     },
     {
-     "title": "guangjie2023-cell/aftersales-warehouse-board (1 stelle GitHub)",
-     "link": "https://github.com/guangjie2023-cell/aftersales-warehouse-board",
-     "source": "github",
-     "published": 1796873779
-    },
-    {
-     "title": "DrOctogon/pallet-optimizer (1 stelle GitHub)",
-     "link": "https://github.com/DrOctogon/pallet-optimizer",
-     "source": "github",
-     "published": 1796764194
+     "title": "Execution Is Cheap Now. Attention Isn't.",
+     "link": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+     "source": "dev.to",
+     "published": 1797590700
     }
    ],
-   "independent_source_labels": 3,
-   "recent_count": 90,
+   "independent_source_labels": 4,
+   "recent_count": 107,
    "previous_count": 78,
-   "momentum": 7,
+   "momentum": 16,
    "history30": [
     0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    2,
     0,
     1,
     1,
     0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
     1,
     1,
     0,
     1,
     0,
-    0,
     1,
     0,
-    0,
-    0,
-    0,
+    3,
     1,
-    0,
+    1,
     0
    ],
-   "delta7": -3,
+   "delta7": 1,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
@@ -242,6 +244,7 @@
     0
    ],
    "delta7": -1,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
@@ -304,11 +307,93 @@
     0
    ],
    "delta7": 0,
+   "duplicates_removed": 0,
+   "score_status": "ok"
+  },
+  {
+   "topic": "predictive maintenance",
+   "evidence_count": 21,
+   "sources": [
+    {
+     "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+     "link": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+     "source": "dev.to",
+     "published": 1797605700
+    },
+    {
+     "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+     "link": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+     "source": "dev.to",
+     "published": 1797561044
+    },
+    {
+     "title": "Checking DigitalOcean's new pricing API against a real Droplet",
+     "link": "https://dev.to/alexgeorgiev17/checking-digitaloceans-new-pricing-api-against-a-real-droplet-55fg",
+     "source": "dev.to",
+     "published": 1797508809
+    },
+    {
+     "title": "What happened when I pointed a Valkey replica at my Redis primary",
+     "link": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
+     "source": "dev.to",
+     "published": 1797505200
+    },
+    {
+     "title": "Local Kubernetes on your Mac, without Docker Desktop",
+     "link": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+     "source": "dev.to",
+     "published": 1797498029
+    },
+    {
+     "title": "Nobody Orders the Documentation ☕",
+     "link": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
+     "source": "dev.to",
+     "published": 1797406302
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 19,
+   "previous_count": 2,
+   "momentum": 81,
+   "history30": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta7": 0,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 11,
+   "evidence_count": 10,
    "sources": [
     {
      "title": "UNFI brings full-case automation online at Illinois site",
@@ -348,7 +433,7 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 11,
+   "recent_count": 10,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
@@ -358,7 +443,7 @@
     0,
     0,
     0,
-    1,
+    0,
     0,
     1,
     0,
@@ -384,11 +469,12 @@
     0
    ],
    "delta7": -1,
+   "duplicates_removed": 1,
    "score_status": "ok"
   },
   {
    "topic": "tariff",
-   "evidence_count": 6,
+   "evidence_count": 5,
    "sources": [
     {
      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
@@ -419,16 +505,10 @@
      "link": "https://www.supplychaindive.com/news/bipartisan-push-possible-to-curb-trump-tariffs/874347/",
      "source": "supplychaindive",
      "published": 1794486300
-    },
-    {
-     "title": "Bipartisan push possible to curb Trump tariffs",
-     "link": "https://www.manufacturingdive.com/news/bipartisan-push-possible-to-curb-trump-tariffs/874502/",
-     "source": "manufacturingdive",
-     "published": 1794486300
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 6,
+   "recent_count": 5,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
@@ -464,50 +544,8 @@
     0
    ],
    "delta7": -1,
+   "duplicates_removed": 1,
    "score_status": "ok"
-  },
-  {
-   "topic": "predictive maintenance",
-   "evidence_count": 2,
-   "sources": [],
-   "independent_source_labels": 1,
-   "recent_count": 0,
-   "previous_count": 2,
-   "momentum": null,
-   "history30": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "delta7": 0,
-   "score_status": "dati insufficienti"
   },
   {
    "topic": "ERP",
@@ -557,6 +595,7 @@
     0
    ],
    "delta7": 0,
+   "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
   {
@@ -600,6 +639,7 @@
     0
    ],
    "delta7": 0,
+   "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   }
  ]

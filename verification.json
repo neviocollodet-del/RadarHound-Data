@@ -1,8 +1,25 @@
 {
- "updated": 1797981000,
+ "updated": 1797982115,
  "checked": 28,
  "confirmed": 18,
  "reliability_pct": 64,
+ "per_sector": {
+  "ai-tech": {
+   "checked": 14,
+   "confirmed": 14,
+   "reliability_pct": 100
+  },
+  "operations": {
+   "checked": 7,
+   "confirmed": 4,
+   "reliability_pct": 57
+  },
+  "sport": {
+   "checked": 7,
+   "confirmed": 0,
+   "reliability_pct": 0
+  }
+ },
  "items": [
   {
    "date": "2026-11-16",

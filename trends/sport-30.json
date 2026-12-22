@@ -1,13 +1,181 @@
 {
  "sector_id": "sport",
  "window_days": 30,
- "data_status": "insufficient",
- "items_scanned": 17,
+ "data_status": "ok",
+ "items_scanned": 49,
  "items": [
   {
-   "topic": "wearable",
-   "evidence_count": 12,
+   "topic": "training load",
+   "evidence_count": 20,
    "sources": [
+    {
+     "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
+     "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
+     "source": "dev.to",
+     "published": 1797807881
+    },
+    {
+     "title": "A round timer that does not drift: end times, not setInterval counting",
+     "link": "https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e",
+     "source": "dev.to",
+     "published": 1797757200
+    },
+    {
+     "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
+     "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
+     "source": "dev.to",
+     "published": 1797681638
+    },
+    {
+     "title": "Exact Barbell Plate Loading in JavaScript: Why Greedy Fails and Dynamic Programming Works",
+     "link": "https://dev.to/yimubuilder/exact-barbell-plate-loading-in-javascript-why-greedy-fails-and-dynamic-programming-works-1ei8",
+     "source": "dev.to",
+     "published": 1797680646
+    },
+    {
+     "title": "Stuck at the same weight for three weeks? A deload week you can run from one spreadsheet",
+     "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
+     "source": "dev.to",
+     "published": 1797626672
+    },
+    {
+     "title": "I built a free offline interval timer that needs no account (Tabata, HIIT, EMOM)",
+     "link": "https://dev.to/li_luo_27d57e013b52e2cc4e/i-built-a-free-offline-interval-timer-that-needs-no-account-tabata-hiit-emom-1ff9",
+     "source": "dev.to",
+     "published": 1797433403
+    }
+   ],
+   "independent_source_labels": 1,
+   "recent_count": 10,
+   "previous_count": 10,
+   "momentum": null,
+   "history30": [
+    3,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "delta7": 0,
+   "duplicates_removed": 0,
+   "score_status": "dati insufficienti"
+  },
+  {
+   "topic": "running shoe",
+   "evidence_count": 13,
+   "sources": [
+    {
+     "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
+     "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
+     "source": "dev.to",
+     "published": 1797917648
+    },
+    {
+     "title": "prakashperam/Norwegian-Singles (32 stelle GitHub)",
+     "link": "https://github.com/prakashperam/Norwegian-Singles",
+     "source": "github",
+     "published": 1797325794
+    },
+    {
+     "title": "HYROX Is a Running Race With Eight Interruptions",
+     "link": "https://dev.to/hyroxraces/hyrox-is-a-running-race-with-eight-interruptions-2jep",
+     "source": "dev.to",
+     "published": 1797003529
+    },
+    {
+     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
+     "link": "https://github.com/tugberkbardak/whoobit",
+     "source": "github",
+     "published": 1796920133
+    },
+    {
+     "title": "How I built a free half marathon pace chart (and a printable race band)",
+     "link": "https://dev.to/chang_liu_5c66886e829829c/how-i-built-a-free-half-marathon-pace-chart-and-a-printable-race-band-19am",
+     "source": "dev.to",
+     "published": 1796830344
+    },
+    {
+     "title": "The day before our baby came home, I got the house ready and then went for a run",
+     "link": "https://dev.to/inwoox/the-day-before-our-baby-came-home-i-got-the-house-ready-and-then-went-for-a-run-567c",
+     "source": "dev.to",
+     "published": 1796569620
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 5,
+   "previous_count": 8,
+   "momentum": -23,
+   "history30": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "delta7": -2,
+   "duplicates_removed": 0,
+   "score_status": "ok"
+  },
+  {
+   "topic": "wearable",
+   "evidence_count": 13,
+   "sources": [
+    {
+     "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
+     "link": "https://dev.to/pudir/ray-ban-meta-gen-3-vs-ray-ban-meta-audio-vs-oura-ring-5-ai-wearables-compared-for-2027-460a",
+     "source": "dev.to",
+     "published": 1797643303
+    },
     {
      "title": "GAMX-28/onix-open (4 stelle GitHub)",
      "link": "https://github.com/GAMX-28/onix-open",
@@ -37,18 +205,12 @@
      "link": "https://github.com/MuseAiBot/MuseAi-Glasses",
      "source": "github",
      "published": 1796100397
-    },
-    {
-     "title": "DarioDML/OpenHoop (8 stelle GitHub)",
-     "link": "https://github.com/DarioDML/OpenHoop",
-     "source": "github",
-     "published": 1795569621
     }
    ],
-   "independent_source_labels": 3,
-   "recent_count": 4,
+   "independent_source_labels": 4,
+   "recent_count": 5,
    "previous_count": 8,
-   "momentum": -33,
+   "momentum": -23,
    "history30": [
     0,
     1,
@@ -75,13 +237,14 @@
     0,
     0,
     0,
-    0,
+    1,
     0,
     0,
     0,
     0
    ],
-   "delta7": -2,
+   "delta7": -1,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
@@ -144,6 +307,7 @@
     0
    ],
    "delta7": 0,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
@@ -218,6 +382,7 @@
     0
    ],
    "delta7": -2,
+   "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
@@ -274,62 +439,7 @@
     0
    ],
    "delta7": 0,
-   "score_status": "dati insufficienti"
-  },
-  {
-   "topic": "running shoe",
-   "evidence_count": 2,
-   "sources": [
-    {
-     "title": "prakashperam/Norwegian-Singles (32 stelle GitHub)",
-     "link": "https://github.com/prakashperam/Norwegian-Singles",
-     "source": "github",
-     "published": 1797325794
-    },
-    {
-     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
-     "link": "https://github.com/tugberkbardak/whoobit",
-     "source": "github",
-     "published": 1796920133
-    }
-   ],
-   "independent_source_labels": 1,
-   "recent_count": 2,
-   "previous_count": 0,
-   "momentum": null,
-   "history30": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "delta7": -2,
+   "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
   {
@@ -373,6 +483,7 @@
     0
    ],
    "delta7": 0,
+   "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
   {
@@ -423,6 +534,7 @@
     0
    ],
    "delta7": 0,
+   "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   }
  ]

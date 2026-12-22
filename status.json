@@ -1,5 +1,5 @@
 {
- "updated": 1797981000,
+ "updated": 1797982115,
  "sources": {
   "arxiv-cs-ai": {
    "nuovi": 0,
@@ -88,13 +88,45 @@
    "nuovi": 0,
    "letti": 50
   },
+  "devto:ai": {
+   "nuovi": 20,
+   "letti": 20
+  },
+  "devto:llm": {
+   "nuovi": 20,
+   "letti": 20
+  },
+  "devto:automation": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "devto:devops": {
+   "nuovi": 19,
+   "letti": 20
+  },
+  "devto:productivity": {
+   "nuovi": 17,
+   "letti": 20
+  },
+  "devto:fitness": {
+   "nuovi": 20,
+   "letti": 20
+  },
+  "devto:running": {
+   "nuovi": 11,
+   "letti": 11
+  },
+  "devto:wearable": {
+   "nuovi": 1,
+   "letti": 1
+  },
   "hackernews": {
    "ok": 60,
    "errori": 0
   },
   "visioni": {
-   "gemini": 0,
-   "regole": 6
+   "gemini": 1,
+   "regole": 5
   }
  }
 }

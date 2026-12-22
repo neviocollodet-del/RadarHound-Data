@@ -1,24 +1,24 @@
 {
  "date": "2026-12-22",
- "generated_by": "regole",
+ "generated_by": "gemini",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1984 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1815 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1984 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1984 recenti, 0 precedenti, 1984 in 90 giorni, 4 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1815 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1815 recenti, 0 precedenti, 1815 in 90 giorni, 5 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1984 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1389 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1815 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1270 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1389 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1270 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1984 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1815 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1984 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning; EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents.",
+    "why_now": "Momentum +100 su 1815 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning; EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -79,83 +79,82 @@
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1984,
+    "recent": 1815,
     "previous": 0,
-    "evidence_30": 1650
+    "evidence_30": 1495
    }
   },
   {
-   "headline": "RAG: accelerazione netta (150 ora, 0 prima)",
+   "headline": "Automation: 150 evidenze da zero in 90 giorni tra robotica e orchestrazione agentica",
    "facts": [
-    "In parole semplici: 'RAG' ha 150 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 150 recenti, 0 precedenti, 150 in 90 giorni, 3 fonti distinte.",
-    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing' (arxiv-cs-ai)."
+    "In parole semplici: negli ultimi 90 giorni l'argomento automation ha registrato un'impennata improvvisa con 150 evidenze rispetto alle 0 del periodo precedente, distribuite su 4 fonti distinte e con un momentum pari a 100.",
+    "La produzione recente copre metodologie software per ridurre la complessità d'integrazione, esemplificate dal titolo 'How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses)' e dall'orchestrazione avanzata di 'DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice'.",
+    "I dati mostrano un'estensione dell'automazione verso applicazioni fisiche e industriali specializzate, come l'analisi di benchmark per chip in 'MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?' e lo studio sull'integrazione di umanoidi nei cantieri edili."
    ],
    "hypotheses": [
-    "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 150 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~105 nuove evidenze da fonti diverse dalle attuali."
+    "PRO (Ipotesi): L'automazione sta superando gli script procedurali di base per convergere su agenti autonomi capaci sia di operare in domini ad alta precisione (chip design, robotica parallela) sia di standardizzare stack open-source leggeri.",
+    "CONTRO (Ipotesi): L'assoluta mancanza di evidenze pregresse (0 nel periodo anteriore) e il numero ristretto a sole 4 fonti distinte suggeriscono che l'ondata attuale potrebbe essere un picco isolato di interesse accademico-divulgativo senza trazione sul lungo periodo.",
+    "Falsificazione: L'ipotesi di espansione agentica verrà falsificata se entro 60 giorni le nuove evidenze su automation scenderanno sotto 40 o se gli sviluppi su framework aperti tipo MCP e n8n cesseranno di produrre implementazioni documentate."
    ],
    "scenarios": [
     {
-     "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~105 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "label": "Espansione degli stack agentici a basso costo",
+     "text": "Entro 30-60 giorni, utenti tecnici e piccoli team adotteranno configurazioni basate su CLAUDE.md, MCP e n8n per aggirare software proprietari costosi; se oltre il 30% delle nuove discussioni citerà questi protocolli aperti, si consoliderà uno standard de facto per micro-automazioni. Lo scenario sarà falsificato se entro 90 giorni il tema non genererà repository o guide derivate."
     },
     {
-     "label": "Cresce piano",
-     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+     "label": "Sperimentazione controllata di agenti in ingegneria e EDA",
+     "text": "Entro 90 giorni, team di R&D replicheranno benchmark come MetaEDA-Bench e DUCTILE per testare LLM nella progettazione di circuiti e analisi ingegneristiche; una soglia di affidabilità superiore al 25% su compiti complessi porterà all'annuncio di prime integrazioni pilota. L'assenza di nuove misurazioni o paper applicativi entro 3 mesi falsificherà questa transizione."
     },
     {
-     "label": "Si sgonfia",
-     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'RAG': era un picco, non una direzione."
+     "label": "Stallo operativo dell'automazione fisica nei cantieri",
+     "text": "Entro 60-90 giorni, le verifiche sui requisiti di sicurezza e precisione evidenziati negli studi sui robot umanoidi e Delta porteranno i responsabili operativi a frenare l'adozione sul campo, mantenendo l'autonomia confinata a test simulati. La pubblicazione di trial commerciali autorizzati su cantieri entro 90 giorni falsificherà questo rallentamento."
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 150 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
-   "generated_by": "regole",
+   "limits": "Il segnale si basa esclusivamente su 150 evidenze raccolte negli ultimi 90 giorni a fronte di 0 evidenze nel periodo precedente, con dati aggregati provenienti da sole 4 fonti distinte nel settore AI e tecnologia.",
+   "generated_by": "gemini",
    "opportunity": {
-    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
+    "idea": "Algoritmo/script per generare file di configurazione AGENTS.md e CLAUDE.md integrati con webhook n8n",
     "kind": "programma",
-    "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 150 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing; ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education.",
-    "difficulty": 3,
-    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
-    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
-    "generated_by": "regole"
+    "target": "Sviluppatori e consulenti di automazione che devono configurare stack agentici leggeri evitando passaggi manuali",
+    "why_now": "Il momentum è al valore massimo di 100 con 150 evidenze recenti incentrate su stack zero-bloat (come esplicitato dal titolo sulla guida per n8n, MCP e CLAUDE.md).",
+    "difficulty": 2,
+    "cost_estimate": "0 € (script Python/Bash in ambiente locale senza API a pagamento)",
+    "first_step_48h": "In 48 ore: crea uno script Python minimale che analizza i parametri di un workflow esportato da n8n e produce in output un file CLAUDE.md strutturato, condividendolo con uno sviluppatore che utilizza n8n per raccogliere feedback immediato.",
+    "generated_by": "gemini"
    },
    "sector_id": "ai-tech",
    "sector_name": "AI e tecnologia",
-   "topic": "RAG",
+   "topic": "automation",
    "sources": [
     {
-     "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-     "link": "https://arxiv.org/abs/2612.34002",
+     "title": "How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses)",
+     "link": "https://dev.to/juristechsolutions/how-to-build-a-zero-bloat-agentsmd-claudemd-mcp-n8n-stack-without-400-courses-1ign",
+     "source": "dev.to"
+    },
+    {
+     "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+     "link": "https://arxiv.org/abs/2612.35130",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
-     "link": "https://arxiv.org/abs/2612.34804",
+     "title": "Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot",
+     "link": "https://arxiv.org/abs/2612.33169",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+     "link": "https://arxiv.org/abs/2612.35051",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice",
+     "link": "https://arxiv.org/abs/2603.10249",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives",
-     "link": "https://arxiv.org/abs/2610.35240",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Which Reasoning Paths Should Post-Training Preserve? A Markovian Analysis of Coverage and Compute",
-     "link": "https://arxiv.org/abs/2511.07368",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation",
-     "link": "https://arxiv.org/abs/2609.15800",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries",
-     "link": "https://arxiv.org/abs/2612.32191",
+     "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+     "link": "https://arxiv.org/abs/2612.35038",
      "source": "arxiv-cs-ro"
     }
    ],
@@ -163,26 +162,26 @@
     "momentum": 100,
     "recent": 150,
     "previous": 0,
-    "evidence_30": 128
+    "evidence_30": 123
    }
   },
   {
-   "headline": "automation: accelerazione netta (11 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (10 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'automation' ha 11 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 11 recenti, 0 precedenti, 11 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'automation' ha 10 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 10 recenti, 0 precedenti, 10 in 90 giorni, 3 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'UNFI brings full-case automation online at Illinois site' (supplychaindive)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 11 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~8 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 10 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~7 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~8 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~7 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -194,13 +193,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 11 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 10 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per gestire 'automation' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
     "kind": "programma",
     "target": "PMI manifatturiere/logistiche con processi ancora manuali",
-    "why_now": "Momentum +100 su 11 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: UNFI brings full-case automation online at Illinois site; Survey shows 70% gap between manufacturers’ physical AI goals and readiness.",
+    "why_now": "Momentum +100 su 10 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: UNFI brings full-case automation online at Illinois site; Survey shows 70% gap between manufacturers’ physical AI goals and readiness.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -243,22 +242,22 @@
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 11,
+    "recent": 10,
     "previous": 0,
-    "evidence_30": 10
+    "evidence_30": 9
    }
   },
   {
-   "headline": "tariff: accelerazione netta (6 ora, 0 prima)",
+   "headline": "tariff: accelerazione netta (5 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'tariff' ha 6 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 6 recenti, 0 precedenti, 6 in 90 giorni, 2 fonti distinte.",
+    "In parole semplici: 'tariff' ha 5 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 5 recenti, 0 precedenti, 5 in 90 giorni, 2 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'Senator calls on retailers to keep tariff refunds out of executive pay packages' (supplychaindive)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'tariff' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 6 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "CONTRO: il salto da 0 a 5 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
     "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~4 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
@@ -276,13 +275,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 6 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 5 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per gestire 'tariff' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
     "kind": "programma",
     "target": "PMI manifatturiere/logistiche con processi ancora manuali",
-    "why_now": "Momentum +100 su 6 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Senator calls on retailers to keep tariff refunds out of executive pay packages; US concludes tariff agreement talks with Vietnam, India.",
+    "why_now": "Momentum +100 su 5 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Senator calls on retailers to keep tariff refunds out of executive pay packages; US concludes tariff agreement talks with Vietnam, India.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'tariff' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -325,9 +324,91 @@
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 6,
+    "recent": 5,
     "previous": 0,
     "evidence_30": 4
+   }
+  },
+  {
+   "headline": "training load: accelerazione netta (20 ora, 1 prima)",
+   "facts": [
+    "In parole semplici: 'training load' ha 20 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 20 recenti, 1 precedenti, 21 in 90 giorni, 2 fonti distinte.",
+    "Momentum +90 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Building Halley Fit: an AI strength coach that only changes what you allow' (dev.to)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'training load' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 1 a 20 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~14 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~14 nuove evidenze su 'training load' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'training load': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 21 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "App per chi segue 'training load' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "kind": "app",
+    "target": "runner e sportivi amatoriali attenti ai dati",
+    "why_now": "Momentum +90 su 21 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Building Halley Fit: an AI strength coach that only changes what you allow; A round timer that does not drift: end times, not setInterval counting.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'training load'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "generated_by": "regole"
+   },
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "training load",
+   "sources": [
+    {
+     "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
+     "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
+     "source": "dev.to"
+    },
+    {
+     "title": "A round timer that does not drift: end times, not setInterval counting",
+     "link": "https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e",
+     "source": "dev.to"
+    },
+    {
+     "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
+     "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
+     "source": "dev.to"
+    },
+    {
+     "title": "Exact Barbell Plate Loading in JavaScript: Why Greedy Fails and Dynamic Programming Works",
+     "link": "https://dev.to/yimubuilder/exact-barbell-plate-loading-in-javascript-why-greedy-fails-and-dynamic-programming-works-1ei8",
+     "source": "dev.to"
+    },
+    {
+     "title": "Stuck at the same weight for three weeks? A deload week you can run from one spreadsheet",
+     "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
+     "source": "dev.to"
+    },
+    {
+     "title": "I built a free offline interval timer that needs no account (Tabata, HIIT, EMOM)",
+     "link": "https://dev.to/li_luo_27d57e013b52e2cc4e/i-built-a-free-offline-interval-timer-that-needs-no-account-tabata-hiit-emom-1ff9",
+     "source": "dev.to"
+    }
+   ],
+   "baseline": {
+    "momentum": 90,
+    "recent": 20,
+    "previous": 1,
+    "evidence_30": 20
    }
   },
   {
@@ -410,108 +491,6 @@
     "recent": 7,
     "previous": 4,
     "evidence_30": 5
-   }
-  },
-  {
-   "headline": "smartwatch: crescita moderata (14 ora, 13 prima)",
-   "facts": [
-    "In parole semplici: 'smartwatch' ha 14 evidenze negli ultimi 45 giorni contro 13 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 14 recenti, 13 precedenti, 27 in 90 giorni, 2 fonti distinte.",
-    "Momentum +4 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'avilabss/bitty.cool (24 stelle GitHub)' (github)."
-   ],
-   "hypotheses": [
-    "PRO: se il ritmo attuale regge, 'smartwatch' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 13 a 14 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~10 nuove evidenze da fonti diverse dalle attuali."
-   ],
-   "scenarios": [
-    {
-     "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~10 nuove evidenze su 'smartwatch' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
-    },
-    {
-     "label": "Cresce piano",
-     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
-    },
-    {
-     "label": "Si sgonfia",
-     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'smartwatch': era un picco, non una direzione."
-    }
-   ],
-   "confidence": "media",
-   "limits": "Limiti: conteggi su 27 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
-   "generated_by": "regole",
-   "opportunity": {
-    "idea": "App per chi segue 'smartwatch' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
-    "kind": "app",
-    "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +4 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: avilabss/bitty.cool (24 stelle GitHub); geclon/Loxis (5 stelle GitHub).",
-    "difficulty": 3,
-    "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
-    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'smartwatch'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
-    "generated_by": "regole"
-   },
-   "sector_id": "sport",
-   "sector_name": "Sport e innovazione",
-   "topic": "smartwatch",
-   "sources": [
-    {
-     "title": "avilabss/bitty.cool (24 stelle GitHub)",
-     "link": "https://github.com/avilabss/bitty.cool",
-     "source": "github"
-    },
-    {
-     "title": "geclon/Loxis (5 stelle GitHub)",
-     "link": "https://github.com/geclon/Loxis",
-     "source": "github"
-    },
-    {
-     "title": "sidevesh/pebble-wear (5 stelle GitHub)",
-     "link": "https://github.com/sidevesh/pebble-wear",
-     "source": "github"
-    },
-    {
-     "title": "ste1lifex/PROTORIG-ES (4 stelle GitHub)",
-     "link": "https://github.com/ste1lifex/PROTORIG-ES",
-     "source": "github"
-    },
-    {
-     "title": "harshtripathi272/tapdrop (20 stelle GitHub)",
-     "link": "https://github.com/harshtripathi272/tapdrop",
-     "source": "github"
-    },
-    {
-     "title": "lubaretsi/georgian-for-garmin (68 stelle GitHub)",
-     "link": "https://github.com/lubaretsi/georgian-for-garmin",
-     "source": "github"
-    },
-    {
-     "title": "Researchers track whole body movement with just a smartwatch",
-     "link": "https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch",
-     "source": "hackernews"
-    },
-    {
-     "title": "After wearing the Pebble Time 2 for two weeks, I'll never buy another smartwatch",
-     "link": "https://www.androidauthority.com/pebble-time-2-smartwatch-hands-on-3680077/",
-     "source": "hackernews"
-    },
-    {
-     "title": "Hackers Stalked Me by Hijacking a Smartwatch for Kids",
-     "link": "https://www.wired.com/story/hackers-stalked-me-by-hijacking-a-smartwatch-for-kids/",
-     "source": "hackernews"
-    },
-    {
-     "title": "Barbie smartwatch with calorie counter sparks eating disorder fears",
-     "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-     "source": "hackernews"
-    }
-   ],
-   "baseline": {
-    "momentum": 4,
-    "recent": 14,
-    "previous": 13,
-    "evidence_30": 8
    }
   }
  ]
