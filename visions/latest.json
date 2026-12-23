@@ -1,24 +1,24 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1815 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (1893 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1815 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1815 recenti, 0 precedenti, 1815 in 90 giorni, 5 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 1893 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 1893 recenti, 0 precedenti, 1893 in 90 giorni, 5 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Artificial Intelligence in Wargaming and the Future of Operational Planning' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1815 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1270 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 1893 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1325 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1270 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1325 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1815 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 1893 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1815 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning; EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents.",
+    "why_now": "Momentum +100 su 1893 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Artificial Intelligence in Wargaming and the Future of Operational Planning; Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning",
-     "link": "https://arxiv.org/abs/2609.37203",
+     "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+     "link": "https://arxiv.org/abs/2612.35591",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
-     "link": "https://arxiv.org/abs/2612.32395",
-     "source": "arxiv-cs-ro"
-    },
-    {
-     "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
-     "link": "https://arxiv.org/abs/2612.34715",
+     "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+     "link": "https://arxiv.org/abs/2612.35713",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "TypeGo: An OS Runtime for Embodied Agents",
-     "link": "https://arxiv.org/abs/2607.05482",
-     "source": "arxiv-cs-ro"
+     "title": "FlipPy: Pythonic Probabilistic Programming",
+     "link": "https://arxiv.org/abs/2612.35808",
+     "source": "arxiv-cs-ai"
     },
     {
-     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-     "link": "https://arxiv.org/abs/2612.35514",
-     "source": "arxiv-cs-ro"
+     "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+     "link": "https://arxiv.org/abs/2612.35870",
+     "source": "arxiv-cs-ai"
     },
     {
-     "title": "$\\Psi$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
-     "link": "https://arxiv.org/abs/2610.32177",
+     "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+     "link": "https://arxiv.org/abs/2612.35873",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+     "link": "https://arxiv.org/abs/2612.36094",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1815,
+    "recent": 1893,
     "previous": 0,
-    "evidence_30": 1495
+    "evidence_30": 1517
    }
   },
   {
-   "headline": "automation: accelerazione netta (150 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (156 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'automation' ha 150 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 150 recenti, 0 precedenti, 150 in 90 giorni, 4 fonti distinte.",
+    "In parole semplici: 'automation' ha 156 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 156 recenti, 0 precedenti, 156 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses)' (dev.to)."
+    "Un segnale concreto tra le fonti: 'Artificial Intelligence in Wargaming and the Future of Operational Planning' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 150 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~105 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 156 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~109 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~105 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~109 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 150 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 156 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'automation': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 150 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses); MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?.",
+    "why_now": "Momentum +100 su 156 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Artificial Intelligence in Wargaming and the Future of Operational Planning; ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,6 +129,26 @@
    "topic": "automation",
    "sources": [
     {
+     "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+     "link": "https://arxiv.org/abs/2612.35591",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+     "link": "https://arxiv.org/abs/2612.36465",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Beyond Detection: A Comprehensive Benchmark and Study on Representation Learning for Fine-Grained Webshell Family Classification",
+     "link": "https://arxiv.org/abs/2512.05288",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "TARMAC as a taxonomy for robot manipulation in chemistry",
+     "link": "https://arxiv.org/abs/2510.19289",
+     "source": "arxiv-cs-ro"
+    },
+    {
      "title": "How to Build a Zero-Bloat AGENTS.md, CLAUDE.md, MCP & n8n Stack (Without $400 Courses)",
      "link": "https://dev.to/juristechsolutions/how-to-build-a-zero-bloat-agentsmd-claudemd-mcp-n8n-stack-without-400-courses-1ign",
      "source": "dev.to"
@@ -137,31 +157,11 @@
      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
      "link": "https://arxiv.org/abs/2612.35130",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot",
-     "link": "https://arxiv.org/abs/2612.33169",
-     "source": "arxiv-cs-ro"
-    },
-    {
-     "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
-     "link": "https://arxiv.org/abs/2612.35051",
-     "source": "arxiv-cs-ro"
-    },
-    {
-     "title": "DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice",
-     "link": "https://arxiv.org/abs/2603.10249",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-     "link": "https://arxiv.org/abs/2612.35038",
-     "source": "arxiv-cs-ro"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 150,
+    "recent": 156,
     "previous": 0,
     "evidence_30": 123
    }
