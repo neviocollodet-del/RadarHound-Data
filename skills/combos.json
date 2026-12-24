@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "combos": [
     {
       "title": "Paperclip + Orca",
@@ -41,12 +41,12 @@
       ]
     },
     {
-      "title": "Stirling Pdf + Aisoc",
-      "hypothesis": "Usa 'Stirling Pdf' (pdf) per la fase di raccolta/preparazione e 'Aisoc' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Stirling Pdf + Omega",
+      "hypothesis": "Usa 'Stirling Pdf' (pdf) per la fase di raccolta/preparazione e 'Omega' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 100,
       "skills": [
         "stirling-tools__stirling-pdf",
-        "beenuar__aisoc"
+        "future-agi__omega"
       ],
       "categories": [
         "pdf",
@@ -54,11 +54,11 @@
       ]
     },
     {
-      "title": "Aisoc + Local Deep Research",
-      "hypothesis": "Usa 'Aisoc' (agents) per la fase di raccolta/preparazione e 'Local Deep Research' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 92.0,
+      "title": "Omega + Local Deep Research",
+      "hypothesis": "Usa 'Omega' (agents) per la fase di raccolta/preparazione e 'Local Deep Research' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 93.9,
       "skills": [
-        "beenuar__aisoc",
+        "future-agi__omega",
         "learningcircuit__local-deep-research"
       ],
       "categories": [
@@ -67,11 +67,11 @@
       ]
     },
     {
-      "title": "Rustyrelay + Stirling Pdf",
-      "hypothesis": "Usa 'Rustyrelay' (android) per la fase di raccolta/preparazione e 'Stirling Pdf' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 67.5,
+      "title": "Once Home + Stirling Pdf",
+      "hypothesis": "Usa 'Once Home' (android) per la fase di raccolta/preparazione e 'Stirling Pdf' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 71.9,
       "skills": [
-        "sujalx77__rustyrelay",
+        "fk0u__once-home",
         "stirling-tools__stirling-pdf"
       ],
       "categories": [
