@@ -1,14 +1,14 @@
 {
- "updated": 1798025471,
+ "updated": 1798111893,
  "sources": {
   "arxiv-cs-ai": {
-   "nuovi": 124,
-   "letti": 492,
-   "con_keyword": 146
+   "nuovi": 116,
+   "letti": 453,
+   "con_keyword": 143
   },
   "arxiv-cs-ro": {
-   "nuovi": 41,
-   "letti": 161,
+   "nuovi": 33,
+   "letti": 155,
    "con_keyword": 47
   },
   "huggingface-blog": {
@@ -17,7 +17,7 @@
    "con_keyword": 10
   },
   "supplychaindive": {
-   "nuovi": 0,
+   "nuovi": 2,
    "letti": 10,
    "con_keyword": 3
   },
@@ -36,30 +36,48 @@
    "letti": 60,
    "con_keyword": 5
   },
-  "github:ai-agent": "errore: HTTP Error 403: rate limit exceeded",
-  "github:llm": "errore: HTTP Error 403: rate limit exceeded",
-  "github:robotics": "errore: HTTP Error 403: rate limit exceeded",
-  "github:supply-chain": "errore: HTTP Error 403: rate limit exceeded",
-  "github:logistics": "errore: HTTP Error 403: rate limit exceeded",
-  "github:warehouse": "errore: HTTP Error 403: rate limit exceeded",
-  "github:wearable": {
+  "github:ai-agent": {
    "nuovi": 0,
+   "letti": 20
+  },
+  "github:llm": {
+   "nuovi": 1,
+   "letti": 20
+  },
+  "github:robotics": {
+   "nuovi": 6,
+   "letti": 20
+  },
+  "github:supply-chain": {
+   "nuovi": 1,
+   "letti": 20
+  },
+  "github:logistics": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:warehouse": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:wearable": {
+   "nuovi": 2,
    "letti": 20
   },
   "github:smartwatch": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
   "github:running": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
   "arxiv-api:cs.AI": {
-   "nuovi": 15,
+   "nuovi": 16,
    "letti": 50
   },
   "arxiv-api:cs.RO": {
-   "nuovi": 12,
+   "nuovi": 14,
    "letti": 50
   },
   "arxiv-api:cs.SY": {
@@ -87,7 +105,7 @@
    "letti": 20
   },
   "devto:productivity": {
-   "nuovi": 0,
+   "nuovi": 2,
    "letti": 20
   },
   "devto:fitness": {
@@ -95,8 +113,8 @@
    "letti": 20
   },
   "devto:running": {
-   "nuovi": 0,
-   "letti": 11
+   "nuovi": 5,
+   "letti": 13
   },
   "devto:wearable": {
    "nuovi": 0,

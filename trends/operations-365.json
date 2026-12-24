@@ -2,12 +2,18 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 161,
+ "items_scanned": 167,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 769,
+   "evidence_count": 770,
    "sources": [
+    {
+     "title": "vestigonhq/vestigonhq (82 stelle GitHub)",
+     "link": "https://github.com/vestigonhq/vestigonhq",
+     "source": "github",
+     "published": 1798094894
+    },
     {
      "title": "DHL Supply Chain ramps up robot use during peak season",
      "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
@@ -37,20 +43,13 @@
      "link": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
      "source": "supplychaindive",
      "published": 1797434820
-    },
-    {
-     "title": "Meridiosourcing/aql-z14-sourcing-checklists (61 stelle GitHub)",
-     "link": "https://github.com/Meridiosourcing/aql-z14-sourcing-checklists",
-     "source": "github",
-     "published": 1797425627
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 292,
-   "previous_count": 477,
-   "momentum": -24,
+   "recent_count": 290,
+   "previous_count": 480,
+   "momentum": -25,
    "history30": [
-    1,
     1,
     0,
     0,
@@ -79,6 +78,7 @@
     0,
     0,
     1,
+    1,
     0
    ],
    "delta7": -5,
@@ -87,13 +87,25 @@
   },
   {
    "topic": "warehouse",
-   "evidence_count": 185,
+   "evidence_count": 187,
    "sources": [
+    {
+     "title": "5 ways to practice a tech talk (or your next standup) before it counts",
+     "link": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
+     "source": "dev.to",
+     "published": 1797943875
+    },
     {
      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
      "link": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
      "source": "dev.to",
      "published": 1797940888
+    },
+    {
+     "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+     "link": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+     "source": "dev.to",
+     "published": 1797924890
     },
     {
      "title": "UNFI brings full-case automation online at Illinois site",
@@ -112,26 +124,13 @@
      "link": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
      "source": "dev.to",
      "published": 1797758549
-    },
-    {
-     "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-     "link": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-     "source": "dev.to",
-     "published": 1797725947
-    },
-    {
-     "title": "Execution Is Cheap Now. Attention Isn't.",
-     "link": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-     "source": "dev.to",
-     "published": 1797590700
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 107,
+   "recent_count": 109,
    "previous_count": 78,
-   "momentum": 16,
+   "momentum": 17,
    "history30": [
-    1,
     1,
     0,
     2,
@@ -158,8 +157,9 @@
     0,
     2,
     1,
-    1,
-    1,
+    2,
+    2,
+    0,
     0
    ],
    "delta7": 2,
@@ -212,7 +212,6 @@
    "previous_count": 89,
    "momentum": -7,
    "history30": [
-    0,
     1,
     0,
     0,
@@ -241,9 +240,10 @@
     0,
     0,
     1,
+    0,
     0
    ],
-   "delta7": -1,
+   "delta7": -2,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -277,8 +277,8 @@
    "history30": [
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -312,8 +312,14 @@
   },
   {
    "topic": "predictive maintenance",
-   "evidence_count": 22,
+   "evidence_count": 23,
    "sources": [
+    {
+     "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+     "link": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
+     "source": "dev.to",
+     "published": 1798061279
+    },
     {
      "title": "Timing Git's new way to fold commits against the old one",
      "link": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
@@ -343,20 +349,13 @@
      "link": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
      "source": "dev.to",
      "published": 1797505200
-    },
-    {
-     "title": "Local Kubernetes on your Mac, without Docker Desktop",
-     "link": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
-     "source": "dev.to",
-     "published": 1797498029
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 20,
+   "recent_count": 21,
    "previous_count": 2,
-   "momentum": 82,
+   "momentum": 83,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -385,16 +384,23 @@
     0,
     1,
     0,
+    1,
     0
    ],
-   "delta7": -2,
+   "delta7": -5,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 10,
+   "evidence_count": 11,
    "sources": [
+    {
+     "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+     "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+     "source": "supplychaindive",
+     "published": 1798052160
+    },
     {
      "title": "UNFI brings full-case automation online at Illinois site",
      "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
@@ -424,20 +430,13 @@
      "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
      "source": "supplychaindive",
      "published": 1796637600
-    },
-    {
-     "title": "Data center development in flux after midterm election results",
-     "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
-     "source": "manufacturingdive",
-     "published": 1796229120
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 10,
+   "recent_count": 11,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -466,16 +465,23 @@
     0,
     1,
     0,
+    1,
     0
    ],
-   "delta7": -1,
+   "delta7": 0,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
   {
    "topic": "tariff",
-   "evidence_count": 5,
+   "evidence_count": 6,
    "sources": [
+    {
+     "title": "Court paves path for $30B of additional tariff refunds",
+     "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+     "source": "supplychaindive",
+     "published": 1798039740
+    },
     {
      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
      "link": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
@@ -508,7 +514,7 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 5,
+   "recent_count": 6,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
@@ -520,7 +526,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -540,10 +545,11 @@
     0,
     0,
     0,
+    1,
     1,
     0
    ],
-   "delta7": -1,
+   "delta7": 0,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
@@ -572,8 +578,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

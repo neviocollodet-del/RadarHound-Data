@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 46,
+ "items_scanned": 54,
  "items": [
   {
    "topic": "training load",
@@ -50,7 +50,6 @@
    "previous_count": 10,
    "momentum": null,
    "history30": [
-    3,
     2,
     1,
     2,
@@ -77,17 +76,99 @@
     1,
     3,
     1,
+    0,
     0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
   {
+   "topic": "running shoe",
+   "evidence_count": 16,
+   "sources": [
+    {
+     "title": "Your first two weeks of running in the heat",
+     "link": "https://dev.to/heatbot/your-first-two-weeks-of-running-in-the-heat-4ej2",
+     "source": "dev.to",
+     "published": 1798108794
+    },
+    {
+     "title": "The best time of day to run in Ho Chi Minh City, month by month",
+     "link": "https://dev.to/heatbot/the-best-time-of-day-to-run-in-ho-chi-minh-city-month-by-month-33i4",
+     "source": "dev.to",
+     "published": 1798096760
+    },
+    {
+     "title": "How to mute walks and tag commutes on Strava automatically, for free",
+     "link": "https://dev.to/heatbot/how-to-mute-walks-and-tag-commutes-on-strava-automatically-for-free-5ol",
+     "source": "dev.to",
+     "published": 1798067445
+    },
+    {
+     "title": "Why humid runs feel so hard: dew point, WBGT and heat-adjusted pace",
+     "link": "https://dev.to/heatbot/why-humid-runs-feel-so-hard-dew-point-wbgt-and-heat-adjusted-pace-4pba",
+     "source": "dev.to",
+     "published": 1798067441
+    },
+    {
+     "title": "Strava weather apps compared (2026): Klimat, Strautomator, ActivityFix and Solaro HeatBot",
+     "link": "https://dev.to/heatbot/strava-weather-apps-compared-2026-klimat-strautomator-activityfix-and-solaro-heatbot-e9b",
+     "source": "dev.to",
+     "published": 1798067438
+    },
+    {
+     "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
+     "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
+     "source": "dev.to",
+     "published": 1797917648
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 11,
+   "previous_count": 5,
+   "momentum": 38,
+   "history30": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    5,
+    0
+   ],
+   "delta7": 3,
+   "duplicates_removed": 0,
+   "score_status": "ok"
+  },
+  {
    "topic": "wearable",
-   "evidence_count": 13,
+   "evidence_count": 14,
    "sources": [
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
@@ -127,26 +208,13 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 5,
-   "previous_count": 8,
-   "momentum": -23,
+   "recent_count": 4,
+   "previous_count": 10,
+   "momentum": -43,
    "history30": [
-    1,
-    0,
-    0,
-    0,
     0,
     0,
     1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
     0,
     0,
     1,
@@ -155,7 +223,20 @@
     0,
     0,
     0,
+    0,
+    0,
     1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0,
@@ -167,89 +248,8 @@
    "score_status": "ok"
   },
   {
-   "topic": "running shoe",
-   "evidence_count": 10,
-   "sources": [
-    {
-     "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
-     "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
-     "source": "dev.to",
-     "published": 1797917648
-    },
-    {
-     "title": "prakashperam/Norwegian-Singles (32 stelle GitHub)",
-     "link": "https://github.com/prakashperam/Norwegian-Singles",
-     "source": "github",
-     "published": 1797325794
-    },
-    {
-     "title": "HYROX Is a Running Race With Eight Interruptions",
-     "link": "https://dev.to/hyroxraces/hyrox-is-a-running-race-with-eight-interruptions-2jep",
-     "source": "dev.to",
-     "published": 1797003529
-    },
-    {
-     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
-     "link": "https://github.com/tugberkbardak/whoobit",
-     "source": "github",
-     "published": 1796920133
-    },
-    {
-     "title": "How I built a free half marathon pace chart (and a printable race band)",
-     "link": "https://dev.to/chang_liu_5c66886e829829c/how-i-built-a-free-half-marathon-pace-chart-and-a-printable-race-band-19am",
-     "source": "dev.to",
-     "published": 1796830344
-    },
-    {
-     "title": "The day before our baby came home, I got the house ready and then went for a run",
-     "link": "https://dev.to/inwoox/the-day-before-our-baby-came-home-i-got-the-house-ready-and-then-went-for-a-run-567c",
-     "source": "dev.to",
-     "published": 1796569620
-    }
-   ],
-   "independent_source_labels": 2,
-   "recent_count": 5,
-   "previous_count": 5,
-   "momentum": 0,
-   "history30": [
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "delta7": -2,
-   "duplicates_removed": 0,
-   "score_status": "ok"
-  },
-  {
    "topic": "smartwatch",
-   "evidence_count": 8,
+   "evidence_count": 9,
    "sources": [
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
@@ -268,18 +268,23 @@
      "link": "https://github.com/sidevesh/pebble-wear",
      "source": "github",
      "published": 1796047828
+    },
+    {
+     "title": "ibennani/wear-os-watch-builder (4 stelle GitHub)",
+     "link": "https://github.com/ibennani/wear-os-watch-builder",
+     "source": "github",
+     "published": 1795910922
     }
    ],
    "independent_source_labels": 2,
    "recent_count": 3,
-   "previous_count": 5,
-   "momentum": -25,
+   "previous_count": 6,
+   "momentum": -33,
    "history30": [
     0,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     1,
     0,
@@ -299,6 +304,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -306,19 +312,25 @@
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": -2,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "recovery",
-   "evidence_count": 5,
+   "evidence_count": 6,
    "sources": [
     {
      "title": "Aphasia-informed lesions and relearning in large language models",
      "link": "https://arxiv.org/abs/2612.21873v1",
      "source": "arxiv-api",
      "published": 1797242442
+    },
+    {
+     "title": "apogex/corbase (5 stelle GitHub)",
+     "link": "https://github.com/apogex/corbase",
+     "source": "github",
+     "published": 1797177829
     },
     {
      "title": "tugberkbardak/whoobit (5 stelle GitHub)",
@@ -346,11 +358,10 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 2,
+   "recent_count": 3,
    "previous_count": 3,
-   "momentum": -20,
+   "momentum": 0,
    "history30": [
-    0,
     1,
     0,
     0,
@@ -369,7 +380,8 @@
     1,
     0,
     0,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -408,13 +420,13 @@
    "momentum": null,
    "history30": [
     0,
-    0,
     1,
     0,
     0,
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -502,7 +514,7 @@
    "previous_count": 1,
    "momentum": null,
    "history30": [
-    1,
+    0,
     0,
     0,
     0,

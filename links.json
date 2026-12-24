@@ -3,32 +3,32 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 266
+   "count": 275
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 245
+   "count": 255
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 125
+   "count": 130
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 87
+   "count": 91
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 49
+   "count": 51
   },
   {
    "a": "agentic",
    "b": "fine-tuning",
-   "count": 35
+   "count": 37
   },
   {
    "a": "agentic",
@@ -36,29 +36,29 @@
    "count": 32
   },
   {
+   "a": "RAG",
+   "b": "reasoning",
+   "count": 31
+  },
+  {
    "a": "reasoning",
    "b": "robotics",
-   "count": 30
+   "count": 31
   },
   {
    "a": "RAG",
    "b": "agentic",
-   "count": 28
+   "count": 29
   },
   {
-   "a": "RAG",
-   "b": "reasoning",
+   "a": "agentic",
+   "b": "automation",
    "count": 28
   },
   {
    "a": "agentic",
    "b": "humanoid",
    "count": 28
-  },
-  {
-   "a": "agentic",
-   "b": "automation",
-   "count": 27
   },
   {
    "a": "humanoid",
@@ -68,7 +68,7 @@
   {
    "a": "multimodal",
    "b": "robotics",
-   "count": 23
+   "count": 24
   },
   {
    "a": "automation",
@@ -86,14 +86,19 @@
    "count": 18
   },
   {
+   "a": "RAG",
+   "b": "multimodal",
+   "count": 15
+  },
+  {
    "a": "AI agent",
-   "b": "reasoning",
+   "b": "agentic",
    "count": 14
   },
   {
-   "a": "RAG",
-   "b": "multimodal",
-   "count": 13
+   "a": "AI agent",
+   "b": "reasoning",
+   "count": 14
   },
   {
    "a": "automation",
@@ -101,24 +106,19 @@
    "count": 13
   },
   {
-   "a": "AI agent",
-   "b": "agentic",
+   "a": "fine-tuning",
+   "b": "humanoid",
    "count": 12
   },
   {
-   "a": "fine-tuning",
-   "b": "humanoid",
-   "count": 10
+   "a": "RAG",
+   "b": "fine-tuning",
+   "count": 7
   },
   {
    "a": "automation",
    "b": "fine-tuning",
    "count": 7
-  },
-  {
-   "a": "RAG",
-   "b": "fine-tuning",
-   "count": 6
   },
   {
    "a": "AI agent",
@@ -172,7 +172,7 @@
   {
    "a": "recovery",
    "b": "running shoe",
-   "count": 3
+   "count": 4
   },
   {
    "a": "GPS",

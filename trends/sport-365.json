@@ -2,11 +2,11 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 113,
+ "items_scanned": 122,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 155,
+   "evidence_count": 157,
    "sources": [
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
@@ -46,26 +46,13 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 89,
-   "previous_count": 66,
+   "recent_count": 90,
+   "previous_count": 67,
    "momentum": 15,
    "history30": [
-    1,
-    0,
-    0,
-    0,
     0,
     0,
     1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
     0,
     0,
     1,
@@ -74,7 +61,20 @@
     0,
     0,
     0,
+    0,
+    0,
     1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0,
@@ -87,7 +87,7 @@
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 56,
+   "evidence_count": 57,
    "sources": [
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
@@ -108,6 +108,12 @@
      "published": 1796047828
     },
     {
+     "title": "ibennani/wear-os-watch-builder (4 stelle GitHub)",
+     "link": "https://github.com/ibennani/wear-os-watch-builder",
+     "source": "github",
+     "published": 1795910922
+    },
+    {
      "title": "ste1lifex/PROTORIG-ES (4 stelle GitHub)",
      "link": "https://github.com/ste1lifex/PROTORIG-ES",
      "source": "github",
@@ -118,24 +124,17 @@
      "link": "https://github.com/harshtripathi272/tapdrop",
      "source": "github",
      "published": 1795209898
-    },
-    {
-     "title": "lubaretsi/georgian-for-garmin (68 stelle GitHub)",
-     "link": "https://github.com/lubaretsi/georgian-for-garmin",
-     "source": "github",
-     "published": 1795151052
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 33,
+   "recent_count": 34,
    "previous_count": 23,
-   "momentum": 18,
+   "momentum": 19,
    "history30": [
     0,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     1,
     0,
@@ -155,6 +154,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -162,7 +162,7 @@
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": -2,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -219,51 +219,50 @@
   },
   {
    "topic": "running shoe",
-   "evidence_count": 37,
+   "evidence_count": 43,
    "sources": [
+    {
+     "title": "Your first two weeks of running in the heat",
+     "link": "https://dev.to/heatbot/your-first-two-weeks-of-running-in-the-heat-4ej2",
+     "source": "dev.to",
+     "published": 1798108794
+    },
+    {
+     "title": "The best time of day to run in Ho Chi Minh City, month by month",
+     "link": "https://dev.to/heatbot/the-best-time-of-day-to-run-in-ho-chi-minh-city-month-by-month-33i4",
+     "source": "dev.to",
+     "published": 1798096760
+    },
+    {
+     "title": "How to mute walks and tag commutes on Strava automatically, for free",
+     "link": "https://dev.to/heatbot/how-to-mute-walks-and-tag-commutes-on-strava-automatically-for-free-5ol",
+     "source": "dev.to",
+     "published": 1798067445
+    },
+    {
+     "title": "Why humid runs feel so hard: dew point, WBGT and heat-adjusted pace",
+     "link": "https://dev.to/heatbot/why-humid-runs-feel-so-hard-dew-point-wbgt-and-heat-adjusted-pace-4pba",
+     "source": "dev.to",
+     "published": 1798067441
+    },
+    {
+     "title": "Strava weather apps compared (2026): Klimat, Strautomator, ActivityFix and Solaro HeatBot",
+     "link": "https://dev.to/heatbot/strava-weather-apps-compared-2026-klimat-strautomator-activityfix-and-solaro-heatbot-e9b",
+     "source": "dev.to",
+     "published": 1798067438
+    },
     {
      "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
      "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
      "source": "dev.to",
      "published": 1797917648
-    },
-    {
-     "title": "prakashperam/Norwegian-Singles (32 stelle GitHub)",
-     "link": "https://github.com/prakashperam/Norwegian-Singles",
-     "source": "github",
-     "published": 1797325794
-    },
-    {
-     "title": "HYROX Is a Running Race With Eight Interruptions",
-     "link": "https://dev.to/hyroxraces/hyrox-is-a-running-race-with-eight-interruptions-2jep",
-     "source": "dev.to",
-     "published": 1797003529
-    },
-    {
-     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
-     "link": "https://github.com/tugberkbardak/whoobit",
-     "source": "github",
-     "published": 1796920133
-    },
-    {
-     "title": "How I built a free half marathon pace chart (and a printable race band)",
-     "link": "https://dev.to/chang_liu_5c66886e829829c/how-i-built-a-free-half-marathon-pace-chart-and-a-printable-race-band-19am",
-     "source": "dev.to",
-     "published": 1796830344
-    },
-    {
-     "title": "The day before our baby came home, I got the house ready and then went for a run",
-     "link": "https://dev.to/inwoox/the-day-before-our-baby-came-home-i-got-the-house-ready-and-then-went-for-a-run-567c",
-     "source": "dev.to",
-     "published": 1796569620
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 35,
+   "recent_count": 41,
    "previous_count": 2,
-   "momentum": 89,
+   "momentum": 91,
    "history30": [
-    2,
     0,
     0,
     0,
@@ -282,7 +281,7 @@
     1,
     1,
     0,
-    0,
+    1,
     1,
     0,
     0,
@@ -292,9 +291,10 @@
     0,
     1,
     0,
+    5,
     0
    ],
-   "delta7": -2,
+   "delta7": 3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -344,7 +344,6 @@
    "previous_count": 5,
    "momentum": 62,
    "history30": [
-    3,
     2,
     1,
     2,
@@ -371,23 +370,30 @@
     1,
     3,
     1,
+    0,
     0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "recovery",
-   "evidence_count": 11,
+   "evidence_count": 12,
    "sources": [
     {
      "title": "Aphasia-informed lesions and relearning in large language models",
      "link": "https://arxiv.org/abs/2612.21873v1",
      "source": "arxiv-api",
      "published": 1797242442
+    },
+    {
+     "title": "apogex/corbase (5 stelle GitHub)",
+     "link": "https://github.com/apogex/corbase",
+     "source": "github",
+     "published": 1797177829
     },
     {
      "title": "tugberkbardak/whoobit (5 stelle GitHub)",
@@ -412,20 +418,13 @@
      "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
      "source": "sciencedaily-sports",
      "published": 1795655062
-    },
-    {
-     "title": "Too much exercise could leave your brain stuck in overdrive",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
-     "source": "sciencedaily-sports",
-     "published": 1795037309
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 11,
+   "recent_count": 12,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    0,
     1,
     0,
     0,
@@ -444,7 +443,8 @@
     1,
     0,
     0,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -539,13 +539,13 @@
    "momentum": null,
    "history30": [
     0,
-    0,
     1,
     0,
     0,
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -589,7 +589,7 @@
    "previous_count": 0,
    "momentum": null,
    "history30": [
-    1,
+    0,
     0,
     0,
     0,
