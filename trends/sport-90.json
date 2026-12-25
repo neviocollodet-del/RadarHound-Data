@@ -2,11 +2,11 @@
  "sector_id": "sport",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 113,
+ "items_scanned": 111,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 47,
+   "evidence_count": 46,
    "sources": [
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
@@ -46,12 +46,11 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 21,
+   "recent_count": 20,
    "previous_count": 26,
-   "momentum": -11,
+   "momentum": -13,
    "history30": [
     0,
-    0,
     1,
     0,
     0,
@@ -74,6 +73,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -81,7 +81,7 @@
     0,
     0
    ],
-   "delta7": -1,
+   "delta7": -3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -139,7 +139,6 @@
     0,
     0,
     0,
-    0,
     2,
     0,
     1,
@@ -160,15 +159,16 @@
     1,
     0,
     5,
+    0,
     0
    ],
-   "delta7": 3,
+   "delta7": 4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 27,
+   "evidence_count": 26,
    "sources": [
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
@@ -181,6 +181,12 @@
      "link": "https://github.com/geclon/Loxis",
      "source": "github",
      "published": 1797086550
+    },
+    {
+     "title": "adsonlima98/controle-remoto-spotify (4 stelle GitHub)",
+     "link": "https://github.com/adsonlima98/controle-remoto-spotify",
+     "source": "github",
+     "published": 1796590416
     },
     {
      "title": "sidevesh/pebble-wear (5 stelle GitHub)",
@@ -199,31 +205,18 @@
      "link": "https://github.com/ste1lifex/PROTORIG-ES",
      "source": "github",
      "published": 1795249613
-    },
-    {
-     "title": "harshtripathi272/tapdrop (20 stelle GitHub)",
-     "link": "https://github.com/harshtripathi272/tapdrop",
-     "source": "github",
-     "published": 1795209898
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 15,
-   "previous_count": 12,
-   "momentum": 11,
+   "recent_count": 16,
+   "previous_count": 10,
+   "momentum": 23,
    "history30": [
     0,
     0,
-    0,
     1,
     0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -234,7 +227,14 @@
     0,
     0,
     0,
+    0,
     1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0,
@@ -293,7 +293,6 @@
    "previous_count": 1,
    "momentum": 90,
    "history30": [
-    2,
     1,
     2,
     0,
@@ -319,12 +318,13 @@
     1,
     3,
     1,
+    0,
     0,
     0,
     0,
     0
    ],
-   "delta7": 1,
+   "delta7": -1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -374,7 +374,6 @@
    "previous_count": 4,
    "momentum": 33,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -393,6 +392,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -494,13 +494,13 @@
    "previous_count": 1,
    "momentum": null,
    "history30": [
-    0,
     1,
     0,
     0,
     0,
     0,
     1,
+    0,
     0,
     0,
     0,

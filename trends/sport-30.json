@@ -2,11 +2,11 @@
  "sector_id": "sport",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 54,
+ "items_scanned": 48,
  "items": [
   {
    "topic": "training load",
-   "evidence_count": 20,
+   "evidence_count": 17,
    "sources": [
     {
      "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
@@ -47,10 +47,9 @@
    ],
    "independent_source_labels": 1,
    "recent_count": 10,
-   "previous_count": 10,
+   "previous_count": 7,
    "momentum": null,
    "history30": [
-    2,
     1,
     2,
     0,
@@ -76,18 +75,19 @@
     1,
     3,
     1,
+    0,
     0,
     0,
     0,
     0
    ],
-   "delta7": 1,
+   "delta7": -1,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
   {
    "topic": "running shoe",
-   "evidence_count": 16,
+   "evidence_count": 14,
    "sources": [
     {
      "title": "Your first two weeks of running in the heat",
@@ -127,11 +127,10 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 11,
-   "previous_count": 5,
-   "momentum": 38,
+   "recent_count": 10,
+   "previous_count": 4,
+   "momentum": 43,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -160,15 +159,16 @@
     1,
     0,
     5,
+    0,
     0
    ],
-   "delta7": 3,
+   "delta7": 4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "wearable",
-   "evidence_count": 14,
+   "evidence_count": 11,
    "sources": [
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
@@ -209,11 +209,10 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 4,
-   "previous_count": 10,
-   "momentum": -43,
+   "previous_count": 7,
+   "momentum": -27,
    "history30": [
     0,
-    0,
     1,
     0,
     0,
@@ -236,6 +235,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -243,13 +243,13 @@
     0,
     0
    ],
-   "delta7": -1,
+   "delta7": -3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 9,
+   "evidence_count": 10,
    "sources": [
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
@@ -262,6 +262,12 @@
      "link": "https://github.com/geclon/Loxis",
      "source": "github",
      "published": 1797086550
+    },
+    {
+     "title": "adsonlima98/controle-remoto-spotify (4 stelle GitHub)",
+     "link": "https://github.com/adsonlima98/controle-remoto-spotify",
+     "source": "github",
+     "published": 1796590416
     },
     {
      "title": "sidevesh/pebble-wear (5 stelle GitHub)",
@@ -278,21 +284,14 @@
    ],
    "independent_source_labels": 2,
    "recent_count": 3,
-   "previous_count": 6,
-   "momentum": -33,
+   "previous_count": 7,
+   "momentum": -40,
    "history30": [
     0,
     0,
-    0,
     1,
     0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -303,7 +302,14 @@
     0,
     0,
     0,
+    0,
     1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0,
@@ -362,7 +368,6 @@
    "previous_count": 3,
    "momentum": 0,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -381,6 +386,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -419,13 +425,13 @@
    "previous_count": 2,
    "momentum": null,
    "history30": [
-    0,
     1,
     0,
     0,
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -461,57 +467,6 @@
    "independent_source_labels": 1,
    "recent_count": 1,
    "previous_count": 0,
-   "momentum": null,
-   "history30": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "delta7": 0,
-   "duplicates_removed": 0,
-   "score_status": "dati insufficienti"
-  },
-  {
-   "topic": "sensor",
-   "evidence_count": 1,
-   "sources": [
-    {
-     "title": "COROS Vertix 4 In-Depth Review: Flashlight & Satellite Maps!",
-     "link": "https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html",
-     "source": "dcrainmaker",
-     "published": 1795525200
-    }
-   ],
-   "independent_source_labels": 1,
-   "recent_count": 0,
-   "previous_count": 1,
    "momentum": null,
    "history30": [
     0,

@@ -1,24 +1,24 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (1954 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (2007 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 1954 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 1954 recenti, 0 precedenti, 1954 in 90 giorni, 5 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 2007 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 2007 recenti, 0 precedenti, 2007 in 90 giorni, 5 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Safe Automated Research' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 1954 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1368 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 2007 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1405 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1368 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1405 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 1954 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 2007 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 1954 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading; From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models.",
+    "why_now": "Momentum +100 su 2007 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Safe Automated Research; GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-     "link": "https://arxiv.org/abs/2612.37875",
+     "title": "Safe Automated Research",
+     "link": "https://arxiv.org/abs/2612.39815",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-     "link": "https://arxiv.org/abs/2612.37882",
+     "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+     "link": "https://arxiv.org/abs/2612.39907",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-     "link": "https://arxiv.org/abs/2612.37911",
+     "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+     "link": "https://arxiv.org/abs/2612.40075",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-     "link": "https://arxiv.org/abs/2612.37956",
+     "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+     "link": "https://arxiv.org/abs/2612.40152",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
-     "link": "https://arxiv.org/abs/2612.38051",
+     "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+     "link": "https://arxiv.org/abs/2612.40264",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Capabilities of Gemini 4 in Medicine",
-     "link": "https://arxiv.org/abs/2612.38225",
+     "title": "The additive illusion of artificial intelligence in scientific discovery",
+     "link": "https://arxiv.org/abs/2612.40334",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1954,
+    "recent": 2007,
     "previous": 0,
-    "evidence_30": 1457
+    "evidence_30": 1446
    }
   },
   {
-   "headline": "RAG: accelerazione netta (162 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (166 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 162 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 162 recenti, 0 precedenti, 162 in 90 giorni, 3 fonti distinte.",
+    "In parole semplici: 'automation' ha 166 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 166 recenti, 0 precedenti, 166 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Safe Automated Research' (arxiv-cs-ai)."
    ],
    "hypotheses": [
-    "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 162 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~113 nuove evidenze da fonti diverse dalle attuali."
+    "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 166 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~116 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~113 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~116 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -108,62 +108,62 @@
     },
     {
      "label": "Si sgonfia",
-     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'RAG': era un picco, non una direzione."
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'automation': era un picco, non una direzione."
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 162 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 166 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
-    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
+    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'automation': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 162 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation; BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning.",
+    "why_now": "Momentum +100 su 166 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Safe Automated Research; Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
-    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
     "generated_by": "regole"
    },
    "sector_id": "ai-tech",
    "sector_name": "AI e tecnologia",
-   "topic": "RAG",
+   "topic": "automation",
    "sources": [
     {
-     "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
-     "link": "https://arxiv.org/abs/2612.38516",
+     "title": "Safe Automated Research",
+     "link": "https://arxiv.org/abs/2612.39815",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
-     "link": "https://arxiv.org/abs/2612.39217",
+     "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+     "link": "https://arxiv.org/abs/2612.40648",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
-     "link": "https://arxiv.org/abs/2612.39507",
+     "title": "Map-Distribution Mixture-of-Experts for Multi-Agent Pathfinding",
+     "link": "https://arxiv.org/abs/2610.25991",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
-     "link": "https://arxiv.org/abs/2612.38552",
+     "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+     "link": "https://arxiv.org/abs/2612.40286",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
+     "link": "https://arxiv.org/abs/2612.38810",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
-     "link": "https://arxiv.org/abs/2612.39079",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Drift-Proof RAG: Contrastive Hypothesis and Debate for Robust Rare Disease Diagnosis",
-     "link": "https://arxiv.org/abs/2612.39138",
-     "source": "arxiv-cs-ai"
+     "title": "Coordinated Control of Multiple Construction Machines Using LLM-Generated Behavior Trees with Flag-Based Synchronization",
+     "link": "https://arxiv.org/abs/2602.01041",
+     "source": "arxiv-cs-ro"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 162,
+    "recent": 166,
     "previous": 0,
-    "evidence_30": 128
+    "evidence_30": 124
    }
   },
   {
@@ -245,7 +245,7 @@
     "momentum": 100,
     "recent": 11,
     "previous": 0,
-    "evidence_30": 9
+    "evidence_30": 8
    }
   },
   {
@@ -409,7 +409,7 @@
     "momentum": 90,
     "recent": 20,
     "previous": 1,
-    "evidence_30": 20
+    "evidence_30": 17
    }
   },
   {

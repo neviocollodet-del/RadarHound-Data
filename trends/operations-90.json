@@ -2,11 +2,11 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 158,
+ "items_scanned": 164,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 167,
+   "evidence_count": 165,
    "sources": [
     {
      "title": "vestigonhq/vestigonhq (82 stelle GitHub)",
@@ -47,10 +47,9 @@
    ],
    "independent_source_labels": 4,
    "recent_count": 91,
-   "previous_count": 76,
-   "momentum": 9,
+   "previous_count": 74,
+   "momentum": 10,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -79,16 +78,23 @@
     0,
     1,
     1,
+    0,
     0
    ],
-   "delta7": -5,
+   "delta7": -9,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 83,
+   "evidence_count": 87,
    "sources": [
+    {
+     "title": "My account got suspended, because of my own tool 😢",
+     "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+     "source": "dev.to",
+     "published": 1798126737
+    },
     {
      "title": "5 ways to practice a tech talk (or your next standup) before it counts",
      "link": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
@@ -118,20 +124,13 @@
      "link": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
      "source": "dev.to",
      "published": 1797774681
-    },
-    {
-     "title": "5 tools that helped me stop reaching for my phone between builds",
-     "link": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-     "source": "dev.to",
-     "published": 1797758549
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 49,
-   "previous_count": 34,
-   "momentum": 18,
+   "recent_count": 51,
+   "previous_count": 36,
+   "momentum": 17,
    "history30": [
-    1,
     0,
     2,
     0,
@@ -144,7 +143,7 @@
     1,
     0,
     3,
-    2,
+    3,
     1,
     0,
     1,
@@ -160,9 +159,10 @@
     2,
     2,
     0,
+    1,
     0
    ],
-   "delta7": 2,
+   "delta7": 4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -208,11 +208,10 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 18,
-   "previous_count": 23,
-   "momentum": -12,
+   "recent_count": 19,
+   "previous_count": 22,
+   "momentum": -7,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -222,7 +221,7 @@
     0,
     0,
     1,
-    0,
+    1,
     0,
     0,
     0,
@@ -240,16 +239,17 @@
     0,
     0,
     1,
+    0,
     0,
     0
    ],
-   "delta7": -2,
+   "delta7": -4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "predictive maintenance",
-   "evidence_count": 21,
+   "evidence_count": 22,
    "sources": [
     {
      "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
@@ -289,7 +289,7 @@
     }
    ],
    "independent_source_labels": 1,
-   "recent_count": 21,
+   "recent_count": 22,
    "previous_count": 0,
    "momentum": null,
    "history30": [
@@ -298,13 +298,12 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     0,
     1,
     1,
-    0,
+    1,
     2,
     0,
     1,
@@ -322,9 +321,10 @@
     1,
     0,
     1,
+    0,
     0
    ],
-   "delta7": -5,
+   "delta7": -6,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
@@ -380,7 +380,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -403,6 +402,7 @@
     1,
     0,
     1,
+    0,
     0
    ],
    "delta7": 0,
@@ -438,8 +438,8 @@
    "momentum": 0,
    "history30": [
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -525,7 +525,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -547,9 +546,10 @@
     0,
     1,
     1,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
@@ -577,8 +577,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

@@ -2,11 +2,11 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 167,
+ "items_scanned": 173,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 770,
+   "evidence_count": 771,
    "sources": [
     {
      "title": "vestigonhq/vestigonhq (82 stelle GitHub)",
@@ -46,11 +46,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 290,
-   "previous_count": 480,
+   "recent_count": 289,
+   "previous_count": 482,
    "momentum": -25,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -79,16 +78,23 @@
     0,
     1,
     1,
+    0,
     0
    ],
-   "delta7": -5,
+   "delta7": -9,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 187,
+   "evidence_count": 191,
    "sources": [
+    {
+     "title": "My account got suspended, because of my own tool 😢",
+     "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+     "source": "dev.to",
+     "published": 1798126737
+    },
     {
      "title": "5 ways to practice a tech talk (or your next standup) before it counts",
      "link": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
@@ -118,20 +124,13 @@
      "link": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
      "source": "dev.to",
      "published": 1797774681
-    },
-    {
-     "title": "5 tools that helped me stop reaching for my phone between builds",
-     "link": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-     "source": "dev.to",
-     "published": 1797758549
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 109,
+   "recent_count": 113,
    "previous_count": 78,
-   "momentum": 17,
+   "momentum": 18,
    "history30": [
-    1,
     0,
     2,
     0,
@@ -144,7 +143,7 @@
     1,
     0,
     3,
-    2,
+    3,
     1,
     0,
     1,
@@ -160,15 +159,16 @@
     2,
     2,
     0,
+    1,
     0
    ],
-   "delta7": 2,
+   "delta7": 4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 166,
+   "evidence_count": 167,
    "sources": [
     {
      "title": "DHL Supply Chain ramps up robot use during peak season",
@@ -209,10 +209,9 @@
    ],
    "independent_source_labels": 3,
    "recent_count": 77,
-   "previous_count": 89,
-   "momentum": -7,
+   "previous_count": 90,
+   "momentum": -8,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -222,7 +221,7 @@
     0,
     0,
     1,
-    0,
+    1,
     0,
     0,
     0,
@@ -240,10 +239,11 @@
     0,
     0,
     1,
+    0,
     0,
     0
    ],
-   "delta7": -2,
+   "delta7": -4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -276,8 +276,8 @@
    "momentum": -35,
    "history30": [
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -312,7 +312,7 @@
   },
   {
    "topic": "predictive maintenance",
-   "evidence_count": 23,
+   "evidence_count": 24,
    "sources": [
     {
      "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
@@ -352,7 +352,7 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 21,
+   "recent_count": 22,
    "previous_count": 2,
    "momentum": 83,
    "history30": [
@@ -361,13 +361,12 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     0,
     1,
     1,
-    0,
+    1,
     2,
     0,
     1,
@@ -385,9 +384,10 @@
     1,
     0,
     1,
+    0,
     0
    ],
-   "delta7": -5,
+   "delta7": -6,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -443,7 +443,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -466,6 +465,7 @@
     1,
     0,
     1,
+    0,
     0
    ],
    "delta7": 0,
@@ -525,7 +525,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -547,9 +546,10 @@
     0,
     1,
     1,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
@@ -577,8 +577,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
