@@ -2,11 +2,11 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 173,
+ "items_scanned": 176,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 771,
+   "evidence_count": 773,
    "sources": [
     {
      "title": "vestigonhq/vestigonhq (82 stelle GitHub)",
@@ -46,11 +46,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 289,
-   "previous_count": 482,
+   "recent_count": 290,
+   "previous_count": 483,
    "momentum": -25,
    "history30": [
-    0,
     0,
     1,
     1,
@@ -79,6 +78,7 @@
     1,
     1,
     0,
+    0,
     0
    ],
    "delta7": -9,
@@ -87,13 +87,25 @@
   },
   {
    "topic": "warehouse",
-   "evidence_count": 191,
+   "evidence_count": 193,
    "sources": [
+    {
+     "title": "i Was Learning Programming Wrong for 4 Years",
+     "link": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+     "source": "dev.to",
+     "published": 1798206260
+    },
     {
      "title": "My account got suspended, because of my own tool 😢",
      "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
      "source": "dev.to",
      "published": 1798126737
+    },
+    {
+     "title": "nlatsabidze-hw/battery-monitoring-system-public (1 stelle GitHub)",
+     "link": "https://github.com/nlatsabidze-hw/battery-monitoring-system-public",
+     "source": "github",
+     "published": 1798063749
     },
     {
      "title": "5 ways to practice a tech talk (or your next standup) before it counts",
@@ -112,26 +124,13 @@
      "link": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
      "source": "dev.to",
      "published": 1797924890
-    },
-    {
-     "title": "UNFI brings full-case automation online at Illinois site",
-     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
-     "source": "supplychaindive",
-     "published": 1797866131
-    },
-    {
-     "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-     "link": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-     "source": "dev.to",
-     "published": 1797774681
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 113,
+   "recent_count": 115,
    "previous_count": 78,
-   "momentum": 18,
+   "momentum": 19,
    "history30": [
-    0,
     2,
     0,
     0,
@@ -158,17 +157,18 @@
     1,
     2,
     2,
-    0,
+    1,
+    1,
     1,
     0
    ],
-   "delta7": 4,
+   "delta7": 3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 167,
+   "evidence_count": 168,
    "sources": [
     {
      "title": "DHL Supply Chain ramps up robot use during peak season",
@@ -208,14 +208,13 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 77,
+   "recent_count": 78,
    "previous_count": 90,
-   "momentum": -8,
+   "momentum": -7,
    "history30": [
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -239,74 +238,12 @@
     0,
     0,
     1,
-    0,
-    0,
-    0
-   ],
-   "delta7": -4,
-   "duplicates_removed": 0,
-   "score_status": "ok"
-  },
-  {
-   "topic": "digital twin",
-   "evidence_count": 40,
-   "sources": [
-    {
-     "title": "suatalikoch/transportdigital (1 stelle GitHub)",
-     "link": "https://github.com/suatalikoch/transportdigital",
-     "source": "github",
-     "published": 1795797650
-    },
-    {
-     "title": "Kylelau339/nexus-wms-3d (1 stelle GitHub)",
-     "link": "https://github.com/Kylelau339/nexus-wms-3d",
-     "source": "github",
-     "published": 1793785616
-    },
-    {
-     "title": "santiagomoya1d-dotcom/powerbi-almacen-isometrico (9 stelle GitHub)",
-     "link": "https://github.com/santiagomoya1d-dotcom/powerbi-almacen-isometrico",
-     "source": "github",
-     "published": 1792488330
-    }
-   ],
-   "independent_source_labels": 2,
-   "recent_count": 13,
-   "previous_count": 27,
-   "momentum": -35,
-   "history30": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": -3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -360,30 +297,30 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     0,
     1,
+    0,
+    2,
+    2,
+    0,
+    0,
     1,
     1,
+    0,
     2,
     0,
     1,
-    0,
     1,
-    1,
-    1,
-    0,
-    1,
-    2,
-    2,
+    3,
     1,
     0,
     0,
-    1,
     0,
     1,
+    1,
+    0,
     0,
     0
    ],
@@ -442,7 +379,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -465,6 +401,7 @@
     1,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -524,7 +461,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -546,12 +482,76 @@
     0,
     1,
     1,
+    0,
     0,
     0
    ],
    "delta7": 1,
    "duplicates_removed": 1,
    "score_status": "ok"
+  },
+  {
+   "topic": "digital twin",
+   "evidence_count": 3,
+   "sources": [
+    {
+     "title": "suatalikoch/transportdigital (1 stelle GitHub)",
+     "link": "https://github.com/suatalikoch/transportdigital",
+     "source": "github",
+     "published": 1795797650
+    },
+    {
+     "title": "Kylelau339/nexus-wms-3d (1 stelle GitHub)",
+     "link": "https://github.com/Kylelau339/nexus-wms-3d",
+     "source": "github",
+     "published": 1793785616
+    },
+    {
+     "title": "santiagomoya1d-dotcom/powerbi-almacen-isometrico (9 stelle GitHub)",
+     "link": "https://github.com/santiagomoya1d-dotcom/powerbi-almacen-isometrico",
+     "source": "github",
+     "published": 1792488330
+    }
+   ],
+   "independent_source_labels": 1,
+   "recent_count": 3,
+   "previous_count": 0,
+   "momentum": null,
+   "history30": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta7": 0,
+   "duplicates_removed": 0,
+   "score_status": "dati insufficienti"
   },
   {
    "topic": "ERP",
@@ -576,8 +576,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

@@ -86,14 +86,14 @@
    "count": 18
   },
   {
-   "a": "RAG",
-   "b": "multimodal",
+   "a": "AI agent",
+   "b": "agentic",
    "count": 15
   },
   {
-   "a": "AI agent",
-   "b": "agentic",
-   "count": 14
+   "a": "RAG",
+   "b": "multimodal",
+   "count": 15
   },
   {
    "a": "AI agent",

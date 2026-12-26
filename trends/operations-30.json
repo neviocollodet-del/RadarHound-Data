@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 91,
+ "items_scanned": 90,
  "items": [
   {
    "topic": "supply chain",
@@ -51,7 +51,6 @@
    "momentum": 20,
    "history30": [
     0,
-    0,
     1,
     1,
     1,
@@ -79,6 +78,7 @@
     1,
     1,
     0,
+    0,
     0
    ],
    "delta7": -9,
@@ -87,13 +87,25 @@
   },
   {
    "topic": "warehouse",
-   "evidence_count": 36,
+   "evidence_count": 37,
    "sources": [
+    {
+     "title": "i Was Learning Programming Wrong for 4 Years",
+     "link": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+     "source": "dev.to",
+     "published": 1798206260
+    },
     {
      "title": "My account got suspended, because of my own tool 😢",
      "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
      "source": "dev.to",
      "published": 1798126737
+    },
+    {
+     "title": "nlatsabidze-hw/battery-monitoring-system-public (1 stelle GitHub)",
+     "link": "https://github.com/nlatsabidze-hw/battery-monitoring-system-public",
+     "source": "github",
+     "published": 1798063749
     },
     {
      "title": "5 ways to practice a tech talk (or your next standup) before it counts",
@@ -112,26 +124,13 @@
      "link": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
      "source": "dev.to",
      "published": 1797924890
-    },
-    {
-     "title": "UNFI brings full-case automation online at Illinois site",
-     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
-     "source": "supplychaindive",
-     "published": 1797866131
-    },
-    {
-     "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-     "link": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-     "source": "dev.to",
-     "published": 1797774681
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 14,
-   "previous_count": 22,
-   "momentum": -22,
+   "recent_count": 16,
+   "previous_count": 21,
+   "momentum": -14,
    "history30": [
-    0,
     2,
     0,
     0,
@@ -158,11 +157,12 @@
     1,
     2,
     2,
-    0,
+    1,
+    1,
     1,
     0
    ],
-   "delta7": 4,
+   "delta7": 3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -216,30 +216,30 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     0,
     1,
+    0,
+    2,
+    2,
+    0,
+    0,
     1,
     1,
+    0,
     2,
     0,
     1,
-    0,
     1,
-    1,
-    1,
-    0,
-    1,
-    2,
-    2,
+    3,
     1,
     0,
     0,
-    1,
     0,
     1,
+    1,
+    0,
     0,
     0
    ],
@@ -249,7 +249,7 @@
   },
   {
    "topic": "logistics",
-   "evidence_count": 15,
+   "evidence_count": 14,
    "sources": [
     {
      "title": "DHL Supply Chain ramps up robot use during peak season",
@@ -289,14 +289,13 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 10,
+   "recent_count": 9,
    "previous_count": 5,
-   "momentum": 33,
+   "momentum": 29,
    "history30": [
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -320,11 +319,12 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
    ],
-   "delta7": -4,
+   "delta7": -3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -377,7 +377,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -402,6 +401,7 @@
     1,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -455,7 +455,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -477,6 +476,7 @@
     0,
     1,
     1,
+    0,
     0,
     0
    ],
@@ -500,8 +500,8 @@
    "previous_count": 3,
    "momentum": null,
    "history30": [
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -558,8 +558,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

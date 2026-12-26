@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "generated_by": "regole",
  "visions": [
   {
@@ -8,7 +8,7 @@
     "In parole semplici: 'reasoning' ha 2007 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
     "Conteggi esatti: 2007 recenti, 0 precedenti, 2007 in 90 giorni, 5 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Safe Automated Research' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing' (arxiv-cs-ro)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
@@ -36,7 +36,7 @@
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 2007 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Safe Automated Research; GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning.",
+    "why_now": "Momentum +100 su 2007 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing; CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,33 +47,33 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Safe Automated Research",
-     "link": "https://arxiv.org/abs/2612.39815",
+     "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+     "link": "https://arxiv.org/abs/2612.40565",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act",
+     "link": "https://arxiv.org/abs/2611.37495",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-     "link": "https://arxiv.org/abs/2612.39907",
+     "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+     "link": "https://arxiv.org/abs/2612.40532",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+     "link": "https://arxiv.org/abs/2612.40646",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
-     "link": "https://arxiv.org/abs/2612.40075",
+     "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning",
+     "link": "https://arxiv.org/abs/2612.40394",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
-     "link": "https://arxiv.org/abs/2612.40152",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
-     "link": "https://arxiv.org/abs/2612.40264",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "The additive illusion of artificial intelligence in scientific discovery",
-     "link": "https://arxiv.org/abs/2612.40334",
+     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+     "link": "https://arxiv.org/abs/2612.41432",
      "source": "arxiv-cs-ai"
     }
    ],
@@ -81,26 +81,26 @@
     "momentum": 100,
     "recent": 2007,
     "previous": 0,
-    "evidence_30": 1446
+    "evidence_30": 1389
    }
   },
   {
-   "headline": "automation: accelerazione netta (166 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (167 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'automation' ha 166 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 166 recenti, 0 precedenti, 166 in 90 giorni, 4 fonti distinte.",
+    "In parole semplici: 'automation' ha 167 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 167 recenti, 0 precedenti, 167 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Safe Automated Research' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming' (arxiv-cs-ro)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 166 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~116 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 167 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~117 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~116 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~117 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 166 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 167 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'automation': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 166 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Safe Automated Research; Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.",
+    "why_now": "Momentum +100 su 167 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming; Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,9 +129,9 @@
    "topic": "automation",
    "sources": [
     {
-     "title": "Safe Automated Research",
-     "link": "https://arxiv.org/abs/2612.39815",
-     "source": "arxiv-cs-ai"
+     "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+     "link": "https://arxiv.org/abs/2612.40286",
+     "source": "arxiv-cs-ro"
     },
     {
      "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
@@ -144,26 +144,26 @@
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
-     "link": "https://arxiv.org/abs/2612.40286",
-     "source": "arxiv-cs-ro"
+     "title": "Safe Automated Research",
+     "link": "https://arxiv.org/abs/2612.39815",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "ClawFund: An OpenClaw Funding Researcher & Tracker",
+     "link": "https://dev.to/nadinev/clawfund-an-openclaw-funding-researcher-tracker-40j5",
+     "source": "dev.to"
     },
     {
      "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
      "link": "https://arxiv.org/abs/2612.38810",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Coordinated Control of Multiple Construction Machines Using LLM-Generated Behavior Trees with Flag-Based Synchronization",
-     "link": "https://arxiv.org/abs/2602.01041",
-     "source": "arxiv-cs-ro"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 166,
+    "recent": 167,
     "previous": 0,
-    "evidence_30": 124
+    "evidence_30": 117
    }
   },
   {
@@ -409,7 +409,7 @@
     "momentum": 90,
     "recent": 20,
     "previous": 1,
-    "evidence_30": 17
+    "evidence_30": 15
    }
   },
   {
@@ -491,7 +491,7 @@
     "momentum": 33,
     "recent": 8,
     "previous": 4,
-    "evidence_30": 6
+    "evidence_30": 5
    }
   }
  ]
