@@ -5,8 +5,8 @@
    "s": 185882
   },
   {
-   "d": "2026-12-25",
-   "s": 212586
+   "d": "2026-12-26",
+   "s": 214381
   }
  ],
  "NousResearch/hermes-agent": [
@@ -27,8 +27,8 @@
    "s": 17177
   },
   {
-   "d": "2026-12-25",
-   "s": 19324
+   "d": "2026-12-26",
+   "s": 19519
   }
  ],
  "future-agi/omega": [
@@ -37,8 +37,8 @@
    "s": 870
   },
   {
-   "d": "2026-12-25",
-   "s": 5232
+   "d": "2026-12-26",
+   "s": 6116
   }
  ],
  "agentes-chat/agentes-chat": [
@@ -83,8 +83,8 @@
    "s": 163121
   },
   {
-   "d": "2026-12-25",
-   "s": 163698
+   "d": "2026-12-26",
+   "s": 163731
   }
  ],
  "taskdeskdev/taskdesk": [
@@ -109,10 +109,6 @@
   {
    "d": "2026-12-15",
    "s": 163
-  },
-  {
-   "d": "2026-12-25",
-   "s": 163
   }
  ],
  "storytold/pdfcraft": [
@@ -121,8 +117,8 @@
    "s": 23399
   },
   {
-   "d": "2026-12-25",
-   "s": 24413
+   "d": "2026-12-26",
+   "s": 24503
   }
  ],
  "alam00000/bentopdf": [
@@ -135,10 +131,6 @@
   {
    "d": "2026-12-15",
    "s": 98947
-  },
-  {
-   "d": "2026-12-25",
-   "s": 99804
   }
  ],
  "alandavidlopezaa-commits/pdf-studio-config": [
@@ -157,10 +149,6 @@
   {
    "d": "2026-12-15",
    "s": 1074
-  },
-  {
-   "d": "2026-12-25",
-   "s": 1167
   }
  ],
  "angelbot-ai/TeamSync-PDF-Viewer": [
@@ -259,8 +247,8 @@
    "s": 500521
   },
   {
-   "d": "2026-12-25",
-   "s": 510382
+   "d": "2026-12-26",
+   "s": 511224
   }
  ],
  "heygen-com/hyperframes": [
@@ -269,8 +257,8 @@
    "s": 106610
   },
   {
-   "d": "2026-12-25",
-   "s": 113631
+   "d": "2026-12-26",
+   "s": 114132
   }
  ],
  "wangzan101/Mika": [
@@ -297,8 +285,8 @@
    "s": 213
   },
   {
-   "d": "2026-12-25",
-   "s": 233
+   "d": "2026-12-26",
+   "s": 238
   }
  ],
  "Teststar217/Tachyon": [
@@ -311,10 +299,6 @@
   {
    "d": "2026-12-15",
    "s": 2957
-  },
-  {
-   "d": "2026-12-25",
-   "s": 3050
   }
  ],
  "l6t9/Lampcord": [
@@ -365,8 +349,8 @@
    "s": 15882
   },
   {
-   "d": "2026-12-25",
-   "s": 16188
+   "d": "2026-12-26",
+   "s": 16208
   }
  ],
  "DeciTerrapinHex/minibin-recycle-bin-cleaner": [
@@ -411,8 +395,8 @@
    "s": 27373
   },
   {
-   "d": "2026-12-25",
-   "s": 27738
+   "d": "2026-12-26",
+   "s": 27776
   }
  ],
  "run-llama/liteparse": [
@@ -427,18 +411,14 @@
    "s": 85242
   },
   {
-   "d": "2026-12-25",
-   "s": 85700
+   "d": "2026-12-26",
+   "s": 85793
   }
  ],
  "inkeep/openknowledge": [
   {
    "d": "2026-12-15",
    "s": 5008
-  },
-  {
-   "d": "2026-12-25",
-   "s": 5056
   }
  ],
  "eugeniughelbur/obsidian-second-brain": [
@@ -451,10 +431,6 @@
   {
    "d": "2026-12-15",
    "s": 382
-  },
-  {
-   "d": "2026-12-25",
-   "s": 388
   }
  ],
  "lode-notes/lode": [
@@ -467,6 +443,10 @@
   {
    "d": "2026-12-15",
    "s": 475
+  },
+  {
+   "d": "2026-12-26",
+   "s": 605
   }
  ],
  "LearningCircuit/local-deep-research": [
@@ -475,8 +455,8 @@
    "s": 9799
   },
   {
-   "d": "2026-12-25",
-   "s": 9888
+   "d": "2026-12-26",
+   "s": 9894
   }
  ],
  "PapilotAI/papilot": [
@@ -491,232 +471,262 @@
    "s": 3057
   }
  ],
- "CherryHQ/cherry-studio": [
+ "code-yeongyu/oh-my-openagent": [
   {
-   "d": "2026-12-25",
-   "s": 54801
+   "d": "2026-12-26",
+   "s": 71648
+  }
+ ],
+ "tt-a1i/archify": [
+  {
+   "d": "2026-12-26",
+   "s": 114239
+  }
+ ],
+ "zenstory-ai/oh-story": [
+  {
+   "d": "2026-12-26",
+   "s": 9888
   }
  ],
  "ZeeMaicee/project-blueprint": [
   {
-   "d": "2026-12-25",
-   "s": 131
+   "d": "2026-12-26",
+   "s": 132
   }
  ],
- "The-Web-Scraping-Insider/awesome-web-scraping-skills": [
+ "itsthecsguy/ratchet": [
   {
-   "d": "2026-12-25",
-   "s": 279
+   "d": "2026-12-26",
+   "s": 616
   }
  ],
- "melih-unsal/nightskill": [
+ "shifulegend/claude-ready": [
   {
-   "d": "2026-12-25",
-   "s": 85
+   "d": "2026-12-26",
+   "s": 293
   }
  ],
- "ChanMeng666/archlang": [
+ "biplov13b/Skymere": [
   {
-   "d": "2026-12-25",
-   "s": 467
+   "d": "2026-12-26",
+   "s": 31
   }
  ],
- "galleonlabs/hypergrok-trading-desk": [
+ "sunraku-dev7/handset-store": [
   {
-   "d": "2026-12-25",
-   "s": 779
+   "d": "2026-12-26",
+   "s": 183
   }
  ],
- "biolend83/tubehaus": [
+ "komi-store/komi-store": [
   {
-   "d": "2026-12-25",
-   "s": 3659
+   "d": "2026-12-26",
+   "s": 26975
+  }
+ ],
+ "bonfiglioalessio/openLauncher": [
+  {
+   "d": "2026-12-26",
+   "s": 288
+  }
+ ],
+ "arikw/wrappli": [
+  {
+   "d": "2026-12-26",
+   "s": 540
   }
  ],
  "hongfaqiu/rokbot": [
   {
-   "d": "2026-12-25",
-   "s": 344
+   "d": "2026-12-26",
+   "s": 366
   }
  ],
- "the-geeky-couldron/waypoint": [
+ "frankheat/gingersnap": [
   {
-   "d": "2026-12-25",
-   "s": 312
-  }
- ],
- "GHOSTxASR/AETHER": [
-  {
-   "d": "2026-12-25",
-   "s": 184
-  }
- ],
- "krishna3163/OmniShizuku": [
-  {
-   "d": "2026-12-25",
-   "s": 216
-  }
- ],
- "706412584/android-acs": [
-  {
-   "d": "2026-12-25",
-   "s": 34
-  }
- ],
- "sleepyyhctrr/cromaleta": [
-  {
-   "d": "2026-12-25",
-   "s": 284
+   "d": "2026-12-26",
+   "s": 62
   }
  ],
  "t8y2/motty": [
   {
-   "d": "2026-12-25",
-   "s": 5580
-  }
- ],
- "adamzaziz/aoe2de-optimizer-cebelen": [
-  {
-   "d": "2026-12-25",
-   "s": 133
+   "d": "2026-12-26",
+   "s": 5644
   }
  ],
  "dreamshiftdev/dreamshift": [
   {
-   "d": "2026-12-25",
-   "s": 449
+   "d": "2026-12-26",
+   "s": 466
   }
  ],
- "team-spotube/spotube": [
+ "adamzaziz/aoe2de-optimizer-cebelen": [
   {
-   "d": "2026-12-25",
-   "s": 51536
+   "d": "2026-12-26",
+   "s": 133
+  }
+ ],
+ "mengdehong/GiliGili": [
+  {
+   "d": "2026-12-26",
+   "s": 415
   }
  ],
  "Javis603/token-monitor": [
   {
-   "d": "2026-12-25",
-   "s": 4954
+   "d": "2026-12-26",
+   "s": 4976
   }
  ],
  "HaydenXue/puretone": [
   {
-   "d": "2026-12-25",
-   "s": 392
+   "d": "2026-12-26",
+   "s": 395
   }
  ],
- "Mars-CRM-Agent/OpenSkydive": [
+ "itsflownium/mercury-hermes-rust-rewrite": [
   {
-   "d": "2026-12-25",
-   "s": 350
+   "d": "2026-12-26",
+   "s": 244
   }
  ],
- "mingzi206-gh/AetherHub": [
+ "yetone/magpie": [
   {
-   "d": "2026-12-25",
-   "s": 88
+   "d": "2026-12-26",
+   "s": 52460
   }
  ],
- "lexmount/moli": [
+ "microsoft/FreeHand": [
   {
-   "d": "2026-12-25",
-   "s": 25560
+   "d": "2026-12-26",
+   "s": 14739
   }
  ],
- "Tencent/LoopForge": [
+ "koala73/worldmonitor": [
   {
-   "d": "2026-12-25",
-   "s": 7123
+   "d": "2026-12-26",
+   "s": 96220
   }
  ],
- "omnigent-ai/omnigent": [
+ "zhouxiaoka/autoclip": [
   {
-   "d": "2026-12-25",
-   "s": 11935
+   "d": "2026-12-26",
+   "s": 25124
   }
  ],
- "Significant-Gravitas/AutoGPT": [
+ "21stware/bowel": [
   {
-   "d": "2026-12-25",
-   "s": 188723
+   "d": "2026-12-26",
+   "s": 1644
   }
  ],
- "appsmithorg/appsmith": [
+ "context-dot-dev/blood-browser": [
   {
-   "d": "2026-12-25",
-   "s": 41405
+   "d": "2026-12-26",
+   "s": 1111
   }
  ],
- "Lilydalemotors/yimstuff-lua-automation": [
+ "3441293738/creatorhub": [
   {
-   "d": "2026-12-25",
-   "s": 165
+   "d": "2026-12-26",
+   "s": 5549
+  }
+ ],
+ "The-Web-Scraping-Insider/awesome-web-scraping-skills": [
+  {
+   "d": "2026-12-26",
+   "s": 301
   }
  ],
  "viniciusjpa6/sns-automation-tool": [
   {
-   "d": "2026-12-25",
+   "d": "2026-12-26",
    "s": 164
   }
  ],
- "ArteVisualenVivo/fabric-pipeline-express-7": [
+ "Hebbian-Robotics/hflow": [
   {
-   "d": "2026-12-25",
-   "s": 111
+   "d": "2026-12-26",
+   "s": 322
   }
  ],
- "datajuicer/data-juicer": [
+ "ownpilot/OwnPilot": [
   {
-   "d": "2026-12-25",
-   "s": 7361
+   "d": "2026-12-26",
+   "s": 444
   }
  ],
- "Codeleafwolf03/siemens-pads": [
+ "rocky-data/rocky": [
   {
-   "d": "2026-12-25",
-   "s": 413
+   "d": "2026-12-26",
+   "s": 315
   }
  ],
- "TargetZero1/paperbat": [
+ "jeffatanda2/pdf-xchange-ramir": [
   {
-   "d": "2026-12-25",
-   "s": 493
+   "d": "2026-12-26",
+   "s": 133
   }
  ],
- "paperless-ngx/paperless-ngx": [
+ "gabrielaguirrecaviedes32-ops/soda-pdf-ranolor": [
   {
-   "d": "2026-12-25",
-   "s": 49685
+   "d": "2026-12-26",
+   "s": 132
+  }
+ ],
+ "pcescritorio407-crypto/abbyy-ocr-pro": [
+  {
+   "d": "2026-12-26",
+   "s": 133
+  }
+ ],
+ "lamdaomadang-web/vuescan-madelin": [
+  {
+   "d": "2026-12-26",
+   "s": 131
+  }
+ ],
+ "badgujarkunal93-blip/rustpdf": [
+  {
+   "d": "2026-12-26",
+   "s": 110
   }
  ],
  "tianma-if/edgeever": [
   {
-   "d": "2026-12-25",
-   "s": 4647
-  }
- ],
- "zhitongblog/solomd": [
-  {
-   "d": "2026-12-25",
-   "s": 2026
+   "d": "2026-12-26",
+   "s": 4682
   }
  ],
  "xuzhougeng/WispStudy": [
   {
-   "d": "2026-12-25",
-   "s": 121
+   "d": "2026-12-26",
+   "s": 122
   }
  ],
- "Luciole-Studio/Misaka-Agent": [
+ "steven-jianhao-li/zotero-AI-Butler": [
   {
-   "d": "2026-12-25",
-   "s": 257
+   "d": "2026-12-26",
+   "s": 1941
   }
  ],
- "receptron/mulmoclaude": [
+ "Parth-Kinkar/openink": [
   {
-   "d": "2026-12-25",
-   "s": 403
+   "d": "2026-12-26",
+   "s": 20
+  }
+ ],
+ "lpaiu-cs/osk-system": [
+  {
+   "d": "2026-12-26",
+   "s": 165
+  }
+ ],
+ "LifetimeLabsHQ/PrivacyNotes.app": [
+  {
+   "d": "2026-12-26",
+   "s": 821
   }
  ]
 }

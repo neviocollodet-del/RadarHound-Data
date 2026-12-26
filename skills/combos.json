@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "combos": [
     {
-      "title": "Rea + Dify",
-      "hypothesis": "Usa 'Rea' (skills) per la fase di raccolta/preparazione e 'Dify' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Hyperframes + Dify",
+      "hypothesis": "Usa 'Hyperframes' (skills) per la fase di raccolta/preparazione e 'Dify' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 100,
       "skills": [
-        "morluto__rea",
+        "heygen-com__hyperframes",
         "langgenius__dify"
       ],
       "categories": [
@@ -28,11 +28,11 @@
       ]
     },
     {
-      "title": "Rea + Agent Orchestrator",
-      "hypothesis": "Usa 'Rea' (skills) per la fase di raccolta/preparazione e 'Agent Orchestrator' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Hyperframes + Agent Orchestrator",
+      "hypothesis": "Usa 'Hyperframes' (skills) per la fase di raccolta/preparazione e 'Agent Orchestrator' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 100,
       "skills": [
-        "morluto__rea",
+        "heygen-com__hyperframes",
         "orchestratorinc__agent-orchestrator"
       ],
       "categories": [
@@ -67,11 +67,11 @@
       ]
     },
     {
-      "title": "Apps2Samsung + Pdfcraft",
-      "hypothesis": "Usa 'Apps2Samsung' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 89.3,
+      "title": "Once Home + Pdfcraft",
+      "hypothesis": "Usa 'Once Home' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 73.0,
       "skills": [
-        "apps2samsung__apps2samsung",
+        "fk0u__once-home",
         "storytold__pdfcraft"
       ],
       "categories": [
