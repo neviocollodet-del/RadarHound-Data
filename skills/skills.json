@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "generatedBy": "regole",
   "categories": [
     {
@@ -99,6 +99,58 @@
   ],
   "skills": [
     {
+      "id": "paperclipai__paperclip",
+      "name": "paperclip",
+      "originalName": "paperclipai/paperclip",
+      "title": "Paperclip",
+      "summary": "The open-source app everyone uses to manage agents at work",
+      "category": "skills",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 124674,
+        "delta7": 2500,
+        "velocityPerDay": 357.14,
+        "score": 100.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "paperclipai/paperclip",
+        "url": "https://github.com/paperclipai/paperclip",
+        "stars": 124674,
+        "forks": 20811,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "The open-source app everyone uses to manage agents at work",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "paperclip",
+        "description": "The open-source app everyone uses to manage agents at work",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/paperclipai/paperclip\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova paperclip in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "paperclipai/paperclip — README",
+          "link": "https://github.com/paperclipai/paperclip#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
       "id": "heygen-com__hyperframes",
       "name": "hyperframes",
       "originalName": "heygen-com/hyperframes",
@@ -113,19 +165,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 114132,
-        "delta7": 7522,
-        "velocityPerDay": 1074.57,
+        "starsNow": 114709,
+        "delta7": 8099,
+        "velocityPerDay": 1157.0,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
-        "stars": 114132,
-        "forks": 10858,
+        "stars": 114709,
+        "forks": 10970,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "Apache-2.0"
       },
       "analysis": {
@@ -165,19 +217,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 511224,
-        "delta7": 10703,
-        "velocityPerDay": 1529.0,
+        "starsNow": 512198,
+        "delta7": 11677,
+        "velocityPerDay": 1668.14,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "morluto/rea",
         "url": "https://github.com/morluto/rea",
-        "stars": 511224,
-        "forks": 121483,
+        "stars": 512198,
+        "forks": 121589,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -217,19 +269,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 16208,
-        "delta7": 326,
-        "velocityPerDay": 46.57,
+        "starsNow": 16227,
+        "delta7": 345,
+        "velocityPerDay": 49.29,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "OrchestratorInc/agent-orchestrator",
         "url": "https://github.com/OrchestratorInc/agent-orchestrator",
-        "stars": 16208,
-        "forks": 2210,
+        "stars": 16227,
+        "forks": 2212,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "Apache-2.0"
       },
       "analysis": {
@@ -269,19 +321,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 214381,
-        "delta7": 28499,
-        "velocityPerDay": 4071.29,
+        "starsNow": 216135,
+        "delta7": 30253,
+        "velocityPerDay": 4321.86,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "stablyai/orca",
         "url": "https://github.com/stablyai/orca",
-        "stars": 214381,
-        "forks": 13964,
+        "stars": 216135,
+        "forks": 14111,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -309,57 +361,57 @@
       "generatedBy": "regole"
     },
     {
-      "id": "openbot-hub__openbot",
-      "name": "openbot",
-      "originalName": "openbot-hub/openbot",
-      "title": "Openbot",
-      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+      "id": "beenuar__aisoc",
+      "name": "AiSOC",
+      "originalName": "beenuar/AiSOC",
+      "title": "Aisoc",
+      "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "category": "agents",
       "readiness": "watch",
       "risk": {
         "level": "HIGH",
         "flags": [
           "PIPE_SHELL",
-          "SUDO",
-          "HOME_WRITE"
+          "CRED_PATHS",
+          "PKG_INSTALL"
         ]
       },
       "momentum": {
-        "starsNow": 19519,
-        "delta7": 2342,
-        "velocityPerDay": 334.57,
+        "starsNow": 9680,
+        "delta7": 677,
+        "velocityPerDay": 96.71,
         "score": 100.0,
         "faint": false
       },
       "source": {
-        "repo": "openbot-hub/openbot",
-        "url": "https://github.com/openbot-hub/openbot",
-        "stars": 19519,
-        "forks": 1938,
-        "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
+        "repo": "beenuar/AiSOC",
+        "url": "https://github.com/beenuar/AiSOC",
+        "stars": 9680,
+        "forks": 1126,
+        "language": "Python",
+        "updated": "2026-12-27",
+        "license": "AGPL-3.0"
       },
       "analysis": {
-        "what": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-        "how": "Scansione statica locale: PIPE_SHELL, SUDO, HOME_WRITE",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, SUDO, HOME_WRITE",
+        "what": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+        "how": "Scansione statica locale: PIPE_SHELL, CRED_PATHS, PKG_INSTALL",
+        "risks": "Pattern ad alto rischio: PIPE_SHELL, CRED_PATHS, PKG_INSTALL",
         "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "openbot",
-        "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/openbot-hub/openbot\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "aisoc",
+        "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Se",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/beenuar/AiSOC\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "MONITOR",
-        "task": "Prova openbot in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
+        "task": "Prova AiSOC in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "openbot-hub/openbot — README",
-          "link": "https://github.com/openbot-hub/openbot#readme"
+          "title": "beenuar/AiSOC — README",
+          "link": "https://github.com/beenuar/AiSOC#readme"
         }
       ],
       "generatedBy": "regole"
@@ -383,19 +435,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 6116,
-        "delta7": 5246,
-        "velocityPerDay": 749.43,
+        "starsNow": 6458,
+        "delta7": 5588,
+        "velocityPerDay": 798.29,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "future-agi/omega",
         "url": "https://github.com/future-agi/omega",
-        "stars": 6116,
-        "forks": 133,
+        "stars": 6458,
+        "forks": 138,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "Apache-2.0"
       },
       "analysis": {
@@ -423,66 +475,11 @@
       "generatedBy": "regole"
     },
     {
-      "id": "langgenius__dify",
-      "name": "dify",
-      "originalName": "langgenius/dify",
-      "title": "Dify",
-      "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "category": "automation",
-      "readiness": "watch",
-      "risk": {
-        "level": "HIGH",
-        "flags": [
-          "CRED_PATHS",
-          "SECRET_EXFIL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 163731,
-        "delta7": 610,
-        "velocityPerDay": 87.14,
-        "score": 100.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "langgenius/dify",
-        "url": "https://github.com/langgenius/dify",
-        "stars": 163731,
-        "forks": 25988,
-        "language": "Python",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
-      },
-      "analysis": {
-        "what": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "how": "Scansione statica locale: CRED_PATHS, SECRET_EXFIL",
-        "risks": "Pattern ad alto rischio: CRED_PATHS, SECRET_EXFIL",
-        "verdict": "Non installare senza revisione completa"
-      },
-      "skillDraft": {
-        "name": "dify",
-        "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move ",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/langgenius/dify\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "MONITOR",
-        "task": "Prova dify in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "langgenius/dify — README",
-          "link": "https://github.com/langgenius/dify#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "storytold__pdfcraft",
-      "name": "pdfcraft",
-      "originalName": "storytold/pdfcraft",
-      "title": "Pdfcraft",
-      "summary": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+      "id": "stirling-tools__stirling-pdf",
+      "name": "Stirling-PDF",
+      "originalName": "Stirling-Tools/Stirling-PDF",
+      "title": "Stirling Pdf",
+      "summary": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
       "category": "pdf",
       "readiness": "ready",
       "risk": {
@@ -490,41 +487,93 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 24503,
-        "delta7": 1104,
-        "velocityPerDay": 157.71,
+        "starsNow": 99989,
+        "delta7": 1042,
+        "velocityPerDay": 148.86,
         "score": 100.0,
         "faint": false
       },
       "source": {
-        "repo": "storytold/pdfcraft",
-        "url": "https://github.com/storytold/pdfcraft",
-        "stars": 24503,
-        "forks": 8215,
-        "language": "Rust",
-        "updated": "2026-12-26",
-        "license": "Apache-2.0"
+        "repo": "Stirling-Tools/Stirling-PDF",
+        "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+        "stars": 99989,
+        "forks": 8911,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
+        "license": "NOASSERTION"
       },
       "analysis": {
-        "what": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+        "what": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "pdfcraft",
-        "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/storytold/pdfcraft\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "stirling-pdf",
+        "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Stirling-Tools/Stirling-PDF\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova pdfcraft in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
+        "task": "Prova Stirling-PDF in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "storytold/pdfcraft — README",
-          "link": "https://github.com/storytold/pdfcraft#readme"
+          "title": "Stirling-Tools/Stirling-PDF — README",
+          "link": "https://github.com/Stirling-Tools/Stirling-PDF#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "alam00000__bentopdf",
+      "name": "bentopdf",
+      "originalName": "alam00000/bentopdf",
+      "title": "Bentopdf",
+      "summary": "The Privacy First PDF Toolkit",
+      "category": "pdf",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 16851,
+        "delta7": 137,
+        "velocityPerDay": 19.57,
+        "score": 100.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "alam00000/bentopdf",
+        "url": "https://github.com/alam00000/bentopdf",
+        "stars": 16851,
+        "forks": 1555,
+        "language": "JavaScript",
+        "updated": "2026-12-27",
+        "license": "AGPL-3.0"
+      },
+      "analysis": {
+        "what": "The Privacy First PDF Toolkit",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "bentopdf",
+        "description": "The Privacy First PDF Toolkit",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/alam00000/bentopdf\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova bentopdf in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "alam00000/bentopdf — README",
+          "link": "https://github.com/alam00000/bentopdf#readme"
         }
       ],
       "generatedBy": "regole"
@@ -542,19 +591,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 27776,
-        "delta7": 403,
-        "velocityPerDay": 57.57,
+        "starsNow": 27817,
+        "delta7": 444,
+        "velocityPerDay": 63.43,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "readest/readest",
         "url": "https://github.com/readest/readest",
-        "stars": 27776,
-        "forks": 2114,
+        "stars": 27817,
+        "forks": 2122,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "AGPL-3.0"
       },
       "analysis": {
@@ -594,19 +643,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 85793,
-        "delta7": 551,
-        "velocityPerDay": 78.71,
+        "starsNow": 86728,
+        "delta7": 1486,
+        "velocityPerDay": 212.29,
         "score": 100.0,
         "faint": false
       },
       "source": {
         "repo": "opendatalab/MinerU",
         "url": "https://github.com/opendatalab/MinerU",
-        "stars": 85793,
-        "forks": 7040,
+        "stars": 86728,
+        "forks": 7086,
         "language": "Python",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "NOASSERTION"
       },
       "analysis": {
@@ -648,19 +697,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 9894,
-        "delta7": 95,
-        "velocityPerDay": 13.57,
+        "starsNow": 9897,
+        "delta7": 98,
+        "velocityPerDay": 14.0,
         "score": 87.8,
         "faint": false
       },
       "source": {
         "repo": "LearningCircuit/local-deep-research",
         "url": "https://github.com/LearningCircuit/local-deep-research",
-        "stars": 9894,
-        "forks": 1090,
+        "stars": 9897,
+        "forks": 1117,
         "language": "Python",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -688,11 +737,11 @@
       "generatedBy": "regole"
     },
     {
-      "id": "alientechsoftware__notecraft",
-      "name": "notecraft",
-      "originalName": "AlienTechSoftware/notecraft",
-      "title": "Notecraft",
-      "summary": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
+      "id": "inkeep__openknowledge",
+      "name": "openknowledge",
+      "originalName": "inkeep/openknowledge",
+      "title": "Openknowledge",
+      "summary": "Beautiful, AI-native markdown IDE and LLM wiki",
       "category": "research",
       "readiness": "ready",
       "risk": {
@@ -700,41 +749,96 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 605,
-        "delta7": 130,
-        "velocityPerDay": 18.57,
-        "score": 82.8,
+        "starsNow": 5064,
+        "delta7": 56,
+        "velocityPerDay": 8.0,
+        "score": 81.7,
         "faint": false
       },
       "source": {
-        "repo": "AlienTechSoftware/notecraft",
-        "url": "https://github.com/AlienTechSoftware/notecraft",
-        "stars": 605,
-        "forks": 93,
-        "language": "Rust",
-        "updated": "2026-12-26",
-        "license": "Apache-2.0"
+        "repo": "inkeep/openknowledge",
+        "url": "https://github.com/inkeep/openknowledge",
+        "stars": 5064,
+        "forks": 350,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
+        "license": "GPL-3.0"
       },
       "analysis": {
-        "what": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
+        "what": "Beautiful, AI-native markdown IDE and LLM wiki",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "notecraft",
-        "description": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/AlienTechSoftware/notecraft\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "openknowledge",
+        "description": "Beautiful, AI-native markdown IDE and LLM wiki",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/inkeep/openknowledge\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova notecraft in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "task": "Prova openknowledge in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "AlienTechSoftware/notecraft — README",
-          "link": "https://github.com/AlienTechSoftware/notecraft#readme"
+          "title": "inkeep/openknowledge — README",
+          "link": "https://github.com/inkeep/openknowledge#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "papilotai__papilot",
+      "name": "papilot",
+      "originalName": "PapilotAI/papilot",
+      "title": "Papilot",
+      "summary": "Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.",
+      "category": "research",
+      "readiness": "watch",
+      "risk": {
+        "level": "HIGH",
+        "flags": [
+          "SUDO",
+          "PKG_INSTALL"
+        ]
+      },
+      "momentum": {
+        "starsNow": 600,
+        "delta7": 65,
+        "velocityPerDay": 9.29,
+        "score": 75.8,
+        "faint": false
+      },
+      "source": {
+        "repo": "PapilotAI/papilot",
+        "url": "https://github.com/PapilotAI/papilot",
+        "stars": 600,
+        "forks": 43,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.",
+        "how": "Scansione statica locale: SUDO, PKG_INSTALL",
+        "risks": "Pattern ad alto rischio: SUDO, PKG_INSTALL",
+        "verdict": "Non installare senza revisione completa"
+      },
+      "skillDraft": {
+        "name": "papilot",
+        "description": "Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/PapilotAI/papilot\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "MONITOR",
+        "task": "Prova papilot in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "PapilotAI/papilot — README",
+          "link": "https://github.com/PapilotAI/papilot#readme"
         }
       ],
       "generatedBy": "regole"
@@ -755,19 +859,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 238,
-        "delta7": 25,
-        "velocityPerDay": 3.57,
-        "score": 45.9,
+        "starsNow": 239,
+        "delta7": 26,
+        "velocityPerDay": 3.71,
+        "score": 46.5,
         "faint": true
       },
       "source": {
         "repo": "fk0u/once-home",
         "url": "https://github.com/fk0u/once-home",
-        "stars": 238,
+        "stars": 239,
         "forks": 3,
         "language": "Kotlin",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "GPL-3.0"
       },
       "analysis": {
@@ -795,452 +899,389 @@
       "generatedBy": "regole"
     },
     {
-      "id": "code-yeongyu__oh-my-openagent",
-      "name": "oh-my-openagent",
-      "originalName": "code-yeongyu/oh-my-openagent",
-      "title": "Oh My Openagent",
-      "summary": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "id": "thedotmack__claude-mem",
+      "name": "claude-mem",
+      "originalName": "thedotmack/claude-mem",
+      "title": "Claude Mem",
+      "summary": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "category": "skills",
       "readiness": "watch",
       "risk": {
         "level": "HIGH",
         "flags": [
           "PIPE_SHELL",
+          "PKG_INSTALL",
           "HOME_WRITE"
         ]
       },
       "momentum": {
-        "starsNow": 71648,
+        "starsNow": 124279,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
         "faint": false
       },
       "source": {
-        "repo": "code-yeongyu/oh-my-openagent",
-        "url": "https://github.com/code-yeongyu/oh-my-openagent",
-        "stars": 71648,
-        "forks": 5857,
+        "repo": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "stars": 124279,
+        "forks": 10998,
         "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
       },
       "analysis": {
-        "what": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-        "how": "Scansione statica locale: PIPE_SHELL, HOME_WRITE",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, HOME_WRITE",
+        "what": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+        "how": "Scansione statica locale: PIPE_SHELL, PKG_INSTALL, HOME_WRITE",
+        "risks": "Pattern ad alto rischio: PIPE_SHELL, PKG_INSTALL, HOME_WRITE",
         "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "oh-my-openagent",
-        "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/code-yeongyu/oh-my-openagent\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "claude-mem",
+        "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/thedotmack/claude-mem\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "MONITOR",
-        "task": "Prova oh-my-openagent in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
+        "task": "Prova claude-mem in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "code-yeongyu/oh-my-openagent — README",
-          "link": "https://github.com/code-yeongyu/oh-my-openagent#readme"
+          "title": "thedotmack/claude-mem — README",
+          "link": "https://github.com/thedotmack/claude-mem#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "tt-a1i__archify",
-      "name": "archify",
-      "originalName": "tt-a1i/archify",
-      "title": "Archify",
-      "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "id": "career-ops-hq__career-ops",
+      "name": "career-ops",
+      "originalName": "career-ops-hq/career-ops",
+      "title": "Career Ops",
+      "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "category": "skills",
-      "readiness": "evaluate",
-      "risk": {
-        "level": "MEDIUM",
-        "flags": [
-          "HOME_WRITE"
-        ]
-      },
-      "momentum": {
-        "starsNow": 114239,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 35.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "tt-a1i/archify",
-        "url": "https://github.com/tt-a1i/archify",
-        "stars": 114239,
-        "forks": 7846,
-        "language": "JavaScript",
-        "updated": "2026-12-26",
-        "license": "Apache-2.0"
-      },
-      "analysis": {
-        "what": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "how": "Scansione statica locale: HOME_WRITE",
-        "risks": "Da verificare: HOME_WRITE",
-        "verdict": "Da leggere prima a mano"
-      },
-      "skillDraft": {
-        "name": "archify",
-        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/tt-a1i/archify\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "EVALUATE",
-        "task": "Prova archify in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "tt-a1i/archify — README",
-          "link": "https://github.com/tt-a1i/archify#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "zenstory-ai__oh-story",
-      "name": "oh-story",
-      "originalName": "zenstory-ai/oh-story",
-      "title": "Oh Story",
-      "summary": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-      "category": "skills",
-      "readiness": "evaluate",
-      "risk": {
-        "level": "MEDIUM",
-        "flags": [
-          "SUBPROCESS",
-          "PKG_INSTALL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 9888,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 35.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "zenstory-ai/oh-story",
-        "url": "https://github.com/zenstory-ai/oh-story",
-        "stars": 9888,
-        "forks": 1367,
-        "language": "JavaScript",
-        "updated": "2026-12-26",
-        "license": "MIT"
-      },
-      "analysis": {
-        "what": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-        "how": "Scansione statica locale: SUBPROCESS, PKG_INSTALL",
-        "risks": "Da verificare: SUBPROCESS, PKG_INSTALL",
-        "verdict": "Da leggere prima a mano"
-      },
-      "skillDraft": {
-        "name": "oh-story",
-        "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/zenstory-ai/oh-story\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "EVALUATE",
-        "task": "Prova oh-story in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "zenstory-ai/oh-story — README",
-          "link": "https://github.com/zenstory-ai/oh-story#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "komi-store__komi-store",
-      "name": "komi-store",
-      "originalName": "komi-store/komi-store",
-      "title": "Komi Store",
-      "summary": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "category": "android",
-      "readiness": "evaluate",
-      "risk": {
-        "level": "MEDIUM",
-        "flags": [
-          "PKG_INSTALL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 26975,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 35.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "komi-store/komi-store",
-        "url": "https://github.com/komi-store/komi-store",
-        "stars": 26975,
-        "forks": 990,
-        "language": "Kotlin",
-        "updated": "2026-12-26",
-        "license": "Apache-2.0"
-      },
-      "analysis": {
-        "what": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-        "how": "Scansione statica locale: PKG_INSTALL",
-        "risks": "Da verificare: PKG_INSTALL",
-        "verdict": "Da leggere prima a mano"
-      },
-      "skillDraft": {
-        "name": "komi-store",
-        "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Stor",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/komi-store/komi-store\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "EVALUATE",
-        "task": "Prova komi-store in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "komi-store/komi-store — README",
-          "link": "https://github.com/komi-store/komi-store#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "t8y2__motty",
-      "name": "motty",
-      "originalName": "t8y2/motty",
-      "title": "Motty",
-      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "category": "windows",
-      "readiness": "evaluate",
-      "risk": {
-        "level": "MEDIUM",
-        "flags": [
-          "PKG_INSTALL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 5644,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 35.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "t8y2/motty",
-        "url": "https://github.com/t8y2/motty",
-        "stars": 5644,
-        "forks": 532,
-        "language": "Go",
-        "updated": "2026-12-26",
-        "license": "Apache-2.0"
-      },
-      "analysis": {
-        "what": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-        "how": "Scansione statica locale: PKG_INSTALL",
-        "risks": "Da verificare: PKG_INSTALL",
-        "verdict": "Da leggere prima a mano"
-      },
-      "skillDraft": {
-        "name": "motty",
-        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/t8y2/motty\n2. Per un programma Windows: scarica installer/portable solo dalle Releases ufficiali; prova prima in una VM o cartella isolata.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "EVALUATE",
-        "task": "Prova motty in una cartella separata e confronta il risultato con l'obiettivo (Programmi Windows).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "t8y2/motty — README",
-          "link": "https://github.com/t8y2/motty#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "yetone__magpie",
-      "name": "magpie",
-      "originalName": "yetone/magpie",
-      "title": "Magpie",
-      "summary": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "category": "agents",
       "readiness": "watch",
       "risk": {
         "level": "HIGH",
         "flags": [
-          "PIPE_SHELL",
+          "CRED_PATHS"
+        ]
+      },
+      "momentum": {
+        "starsNow": 90928,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "career-ops-hq/career-ops",
+        "url": "https://github.com/career-ops-hq/career-ops",
+        "stars": 90928,
+        "forks": 16415,
+        "language": "JavaScript",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+        "how": "Scansione statica locale: CRED_PATHS",
+        "risks": "Pattern ad alto rischio: CRED_PATHS",
+        "verdict": "Non installare senza revisione completa"
+      },
+      "skillDraft": {
+        "name": "career-ops",
+        "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job ",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/career-ops-hq/career-ops\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "MONITOR",
+        "task": "Prova career-ops in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "career-ops-hq/career-ops — README",
+          "link": "https://github.com/career-ops-hq/career-ops#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "nexu-io__opentv",
+      "name": "opentv",
+      "originalName": "nexu-io/opentv",
+      "title": "Opentv",
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "category": "skills",
+      "readiness": "watch",
+      "risk": {
+        "level": "HIGH",
+        "flags": [
           "CRED_PATHS",
-          "SUDO",
           "IP_URL",
           "PKG_INSTALL",
           "HOME_WRITE"
         ]
       },
       "momentum": {
-        "starsNow": 52460,
+        "starsNow": 2675,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
         "faint": false
       },
       "source": {
-        "repo": "yetone/magpie",
-        "url": "https://github.com/yetone/magpie",
-        "stars": 52460,
-        "forks": 5011,
-        "language": "Go",
-        "updated": "2026-12-26",
-        "license": "MIT"
+        "repo": "nexu-io/opentv",
+        "url": "https://github.com/nexu-io/opentv",
+        "stars": 2675,
+        "forks": 536,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
       },
       "analysis": {
-        "what": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-        "how": "Scansione statica locale: PIPE_SHELL, CRED_PATHS, SUDO, IP_URL, PKG_INSTALL, HOME_WRITE",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, CRED_PATHS, SUDO, IP_URL, PKG_INSTALL, HOME_WRITE",
+        "what": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+        "how": "Scansione statica locale: CRED_PATHS, IP_URL, PKG_INSTALL, HOME_WRITE",
+        "risks": "Pattern ad alto rischio: CRED_PATHS, IP_URL, PKG_INSTALL, HOME_WRITE",
         "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "magpie",
-        "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… Whe",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/yetone/magpie\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "opentv",
+        "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/nexu-io/opentv\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "MONITOR",
-        "task": "Prova magpie in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
+        "task": "Prova opentv in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "yetone/magpie — README",
-          "link": "https://github.com/yetone/magpie#readme"
+          "title": "nexu-io/opentv — README",
+          "link": "https://github.com/nexu-io/opentv#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "microsoft__freehand",
-      "name": "FreeHand",
-      "originalName": "microsoft/FreeHand",
-      "title": "Freehand",
-      "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "id": "plotrealmhollow__delta-executor",
+      "name": "delta-executor",
+      "originalName": "PlotRealmHollow/delta-executor",
+      "title": "Delta Executor",
+      "summary": "Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 27 December 2026.",
+      "category": "android",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 96,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": true
+      },
+      "source": {
+        "repo": "PlotRealmHollow/delta-executor",
+        "url": "https://github.com/PlotRealmHollow/delta-executor",
+        "stars": 96,
+        "forks": 20,
+        "language": "",
+        "updated": "2026-12-27",
+        "license": ""
+      },
+      "analysis": {
+        "what": "Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 27 December 2026.",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "delta-executor",
+        "description": "Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in scrip",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/PlotRealmHollow/delta-executor\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova delta-executor in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "PlotRealmHollow/delta-executor — README",
+          "link": "https://github.com/PlotRealmHollow/delta-executor#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "g-man3207__hemoglobin",
+      "name": "Hemoglobin",
+      "originalName": "G-man3207/Hemoglobin",
+      "title": "Hemoglobin",
+      "summary": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
       "category": "agents",
       "readiness": "watch",
       "risk": {
         "level": "HIGH",
         "flags": [
           "PIPE_SHELL",
-          "PKG_INSTALL"
+          "HOME_WRITE"
         ]
       },
       "momentum": {
-        "starsNow": 14739,
+        "starsNow": 71,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
-        "faint": false
+        "faint": true
       },
       "source": {
-        "repo": "microsoft/FreeHand",
-        "url": "https://github.com/microsoft/FreeHand",
-        "stars": 14739,
-        "forks": 1253,
+        "repo": "G-man3207/Hemoglobin",
+        "url": "https://github.com/G-man3207/Hemoglobin",
+        "stars": 71,
+        "forks": 8,
         "language": "Python",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
+        "license": "GPL-3.0"
+      },
+      "analysis": {
+        "what": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
+        "how": "Scansione statica locale: PIPE_SHELL, HOME_WRITE",
+        "risks": "Pattern ad alto rischio: PIPE_SHELL, HOME_WRITE",
+        "verdict": "Non installare senza revisione completa"
+      },
+      "skillDraft": {
+        "name": "hemoglobin",
+        "description": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/G-man3207/Hemoglobin\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "MONITOR",
+        "task": "Prova Hemoglobin in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "G-man3207/Hemoglobin — README",
+          "link": "https://github.com/G-man3207/Hemoglobin#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "mars-crm-agent__openskydive",
+      "name": "OpenSkydive",
+      "originalName": "Mars-CRM-Agent/OpenSkydive",
+      "title": "Openskydive",
+      "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+      "category": "agents",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 376,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": true
+      },
+      "source": {
+        "repo": "Mars-CRM-Agent/OpenSkydive",
+        "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+        "stars": 376,
+        "forks": 48,
+        "language": "JavaScript",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
-        "what": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-        "how": "Scansione statica locale: PIPE_SHELL, PKG_INSTALL",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, PKG_INSTALL",
-        "verdict": "Non installare senza revisione completa"
+        "what": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "freehand",
-        "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word p",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/microsoft/FreeHand\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "openskydive",
+        "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Mars-CRM-Agent/OpenSkydive\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "MONITOR",
-        "task": "Prova FreeHand in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
+        "type": "INSTALL",
+        "task": "Prova OpenSkydive in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "microsoft/FreeHand — README",
-          "link": "https://github.com/microsoft/FreeHand#readme"
+          "title": "Mars-CRM-Agent/OpenSkydive — README",
+          "link": "https://github.com/Mars-CRM-Agent/OpenSkydive#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "koala73__worldmonitor",
-      "name": "worldmonitor",
-      "originalName": "koala73/worldmonitor",
-      "title": "Worldmonitor",
-      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "id": "expo__exact",
+      "name": "exact",
+      "originalName": "expo/exact",
+      "title": "Exact",
+      "summary": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
       "category": "agents",
-      "readiness": "watch",
+      "readiness": "ready",
       "risk": {
-        "level": "HIGH",
-        "flags": [
-          "PROMPT_INJECTION",
-          "PKG_INSTALL"
-        ]
+        "level": "LOW",
+        "flags": []
       },
       "momentum": {
-        "starsNow": 96220,
+        "starsNow": 6497,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
         "faint": false
       },
       "source": {
-        "repo": "koala73/worldmonitor",
-        "url": "https://github.com/koala73/worldmonitor",
-        "stars": 96220,
-        "forks": 14740,
-        "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "AGPL-3.0"
+        "repo": "expo/exact",
+        "url": "https://github.com/expo/exact",
+        "stars": 6497,
+        "forks": 267,
+        "language": "Rust",
+        "updated": "2026-12-27",
+        "license": "MIT"
       },
       "analysis": {
-        "what": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "how": "Scansione statica locale: PROMPT_INJECTION, PKG_INSTALL",
-        "risks": "Pattern ad alto rischio: PROMPT_INJECTION, PKG_INSTALL",
-        "verdict": "Non installare senza revisione completa"
+        "what": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "worldmonitor",
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/koala73/worldmonitor\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "exact",
+        "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/expo/exact\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "MONITOR",
-        "task": "Prova worldmonitor in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
+        "type": "INSTALL",
+        "task": "Prova exact in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "koala73/worldmonitor — README",
-          "link": "https://github.com/koala73/worldmonitor#readme"
+          "title": "expo/exact — README",
+          "link": "https://github.com/expo/exact#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "zhouxiaoka__autoclip",
-      "name": "autoclip",
-      "originalName": "zhouxiaoka/autoclip",
-      "title": "Autoclip",
-      "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "id": "cheaper-inference__omniroute",
+      "name": "OmniRoute",
+      "originalName": "cheaper-inference/OmniRoute",
+      "title": "Omniroute",
+      "summary": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "agents",
       "readiness": "evaluate",
       "risk": {
@@ -1250,215 +1291,265 @@
         ]
       },
       "momentum": {
-        "starsNow": 25124,
+        "starsNow": 96848,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
         "faint": false
       },
       "source": {
-        "repo": "zhouxiaoka/autoclip",
-        "url": "https://github.com/zhouxiaoka/autoclip",
-        "stars": 25124,
-        "forks": 3095,
-        "language": "Python",
-        "updated": "2026-12-26",
+        "repo": "cheaper-inference/OmniRoute",
+        "url": "https://github.com/cheaper-inference/OmniRoute",
+        "stars": 96848,
+        "forks": 15525,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
-        "what": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "what": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
         "how": "Scansione statica locale: PKG_INSTALL",
         "risks": "Da verificare: PKG_INSTALL",
         "verdict": "Da leggere prima a mano"
       },
       "skillDraft": {
-        "name": "autoclip",
-        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/zhouxiaoka/autoclip\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "omniroute",
+        "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/cheaper-inference/OmniRoute\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "EVALUATE",
-        "task": "Prova autoclip in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
+        "task": "Prova OmniRoute in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "zhouxiaoka/autoclip — README",
-          "link": "https://github.com/zhouxiaoka/autoclip#readme"
+          "title": "cheaper-inference/OmniRoute — README",
+          "link": "https://github.com/cheaper-inference/OmniRoute#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "21stware__bowel",
-      "name": "bowel",
-      "originalName": "21stware/bowel",
-      "title": "Bowel",
-      "summary": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+      "id": "fei-craft__ds-bot",
+      "name": "DS-Bot",
+      "originalName": "Fei-Craft/DS-Bot",
+      "title": "Ds Bot",
+      "summary": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
       "category": "agents",
-      "readiness": "watch",
-      "risk": {
-        "level": "HIGH",
-        "flags": [
-          "PIPE_SHELL",
-          "PKG_INSTALL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 1644,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 35.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "21stware/bowel",
-        "url": "https://github.com/21stware/bowel",
-        "stars": 1644,
-        "forks": 99,
-        "language": "Go",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
-      },
-      "analysis": {
-        "what": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
-        "how": "Scansione statica locale: PIPE_SHELL, PKG_INSTALL",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, PKG_INSTALL",
-        "verdict": "Non installare senza revisione completa"
-      },
-      "skillDraft": {
-        "name": "bowel",
-        "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/21stware/bowel\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "MONITOR",
-        "task": "Prova bowel in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "21stware/bowel — README",
-          "link": "https://github.com/21stware/bowel#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "context-dot-dev__blood-browser",
-      "name": "blood-browser",
-      "originalName": "context-dot-dev/blood-browser",
-      "title": "Blood Browser",
-      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "category": "automation",
-      "readiness": "watch",
-      "risk": {
-        "level": "HIGH",
-        "flags": [
-          "PIPE_SHELL",
-          "SUDO",
-          "IP_URL",
-          "PKG_INSTALL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 1111,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 35.0,
-        "faint": false
-      },
-      "source": {
-        "repo": "context-dot-dev/blood-browser",
-        "url": "https://github.com/context-dot-dev/blood-browser",
-        "stars": 1111,
-        "forks": 63,
-        "language": "JavaScript",
-        "updated": "2026-12-26",
-        "license": "MIT"
-      },
-      "analysis": {
-        "what": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "how": "Scansione statica locale: PIPE_SHELL, SUDO, IP_URL, PKG_INSTALL",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, SUDO, IP_URL, PKG_INSTALL",
-        "verdict": "Non installare senza revisione completa"
-      },
-      "skillDraft": {
-        "name": "blood-browser",
-        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/context-dot-dev/blood-browser\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "MONITOR",
-        "task": "Prova blood-browser in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "context-dot-dev/blood-browser — README",
-          "link": "https://github.com/context-dot-dev/blood-browser#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "jeffatanda2__pdf-xchange-ramir",
-      "name": "pdf-xchange-ramir",
-      "originalName": "jeffatanda2/pdf-xchange-ramir",
-      "title": "Pdf Xchange Ramir",
-      "summary": "Review PDF comments beside pages and verify each note in context.",
-      "category": "pdf",
       "readiness": "ready",
       "risk": {
         "level": "LOW",
         "flags": []
       },
       "momentum": {
-        "starsNow": 133,
+        "starsNow": 11075,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
-        "faint": true
+        "faint": false
       },
       "source": {
-        "repo": "jeffatanda2/pdf-xchange-ramir",
-        "url": "https://github.com/jeffatanda2/pdf-xchange-ramir",
-        "stars": 133,
-        "forks": 0,
-        "language": "HTML",
-        "updated": "2026-12-26",
-        "license": ""
+        "repo": "Fei-Craft/DS-Bot",
+        "url": "https://github.com/Fei-Craft/DS-Bot",
+        "stars": 11075,
+        "forks": 1148,
+        "language": "JavaScript",
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
       },
       "analysis": {
-        "what": "Review PDF comments beside pages and verify each note in context.",
+        "what": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "pdf-xchange-ramir",
-        "description": "Review PDF comments beside pages and verify each note in context.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/jeffatanda2/pdf-xchange-ramir\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "ds-bot",
+        "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Fei-Craft/DS-Bot\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova pdf-xchange-ramir in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
+        "task": "Prova DS-Bot in una cartella separata e confronta il risultato con l'obiettivo (Agenti AI).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "jeffatanda2/pdf-xchange-ramir — README",
-          "link": "https://github.com/jeffatanda2/pdf-xchange-ramir#readme"
+          "title": "Fei-Craft/DS-Bot — README",
+          "link": "https://github.com/Fei-Craft/DS-Bot#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "gabrielaguirrecaviedes32-ops__soda-pdf-ranolor",
-      "name": "soda-pdf-ranolor",
-      "originalName": "gabrielaguirrecaviedes32-ops/soda-pdf-ranolor",
-      "title": "Soda Pdf Ranolor",
-      "summary": "Edit PDF text and images and merge Office files into one PDF",
+      "id": "feder-cr__jobs_applier_ai_agent",
+      "name": "Jobs_Applier_AI_Agent",
+      "originalName": "feder-cr/Jobs_Applier_AI_Agent",
+      "title": "Jobs Applier Ai Agent",
+      "summary": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
+      "category": "automation",
+      "readiness": "watch",
+      "risk": {
+        "level": "HIGH",
+        "flags": [
+          "PIPE_SHELL"
+        ]
+      },
+      "momentum": {
+        "starsNow": 32957,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "feder-cr/Jobs_Applier_AI_Agent",
+        "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "stars": 32957,
+        "forks": 4806,
+        "language": "Python",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
+        "how": "Scansione statica locale: PIPE_SHELL",
+        "risks": "Pattern ad alto rischio: PIPE_SHELL",
+        "verdict": "Non installare senza revisione completa"
+      },
+      "skillDraft": {
+        "name": "jobs_applier_ai_agent",
+        "description": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/feder-cr/Jobs_Applier_AI_Agent\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "MONITOR",
+        "task": "Prova Jobs_Applier_AI_Agent in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "feder-cr/Jobs_Applier_AI_Agent — README",
+          "link": "https://github.com/feder-cr/Jobs_Applier_AI_Agent#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "lexmount__moli",
+      "name": "moli",
+      "originalName": "lexmount/moli",
+      "title": "Moli",
+      "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "category": "automation",
+      "readiness": "watch",
+      "risk": {
+        "level": "HIGH",
+        "flags": [
+          "IP_URL"
+        ]
+      },
+      "momentum": {
+        "starsNow": 25616,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "lexmount/moli",
+        "url": "https://github.com/lexmount/moli",
+        "stars": 25616,
+        "forks": 772,
+        "language": "Rust",
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
+      },
+      "analysis": {
+        "what": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+        "how": "Scansione statica locale: IP_URL",
+        "risks": "Pattern ad alto rischio: IP_URL",
+        "verdict": "Non installare senza revisione completa"
+      },
+      "skillDraft": {
+        "name": "moli",
+        "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/lexmount/moli\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "MONITOR",
+        "task": "Prova moli in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "lexmount/moli — README",
+          "link": "https://github.com/lexmount/moli#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "jlcodes99__cockpit-tools",
+      "name": "cockpit-tools",
+      "originalName": "jlcodes99/cockpit-tools",
+      "title": "Cockpit Tools",
+      "summary": "🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
+      "category": "automation",
+      "readiness": "evaluate",
+      "risk": {
+        "level": "MEDIUM",
+        "flags": [
+          "HOME_WRITE"
+        ]
+      },
+      "momentum": {
+        "starsNow": 22818,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "jlcodes99/cockpit-tools",
+        "url": "https://github.com/jlcodes99/cockpit-tools",
+        "stars": 22818,
+        "forks": 2108,
+        "language": "Rust",
+        "updated": "2026-12-27",
+        "license": ""
+      },
+      "analysis": {
+        "what": "🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
+        "how": "Scansione statica locale: HOME_WRITE",
+        "risks": "Da verificare: HOME_WRITE",
+        "verdict": "Da leggere prima a mano"
+      },
+      "skillDraft": {
+        "name": "cockpit-tools",
+        "description": "🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE accoun",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/jlcodes99/cockpit-tools\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "EVALUATE",
+        "task": "Prova cockpit-tools in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "jlcodes99/cockpit-tools — README",
+          "link": "https://github.com/jlcodes99/cockpit-tools#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "xxgosraderxx__ilovepdf-prem-balerin",
+      "name": "ilovepdf-prem-balerin",
+      "originalName": "XxGosRaderxX/ilovepdf-prem-balerin",
+      "title": "Ilovepdf Prem Balerin",
+      "summary": "Merge, split, and reorder PDF pages locally without uploading documents.",
       "category": "pdf",
       "readiness": "ready",
       "risk": {
@@ -1473,34 +1564,34 @@
         "faint": true
       },
       "source": {
-        "repo": "gabrielaguirrecaviedes32-ops/soda-pdf-ranolor",
-        "url": "https://github.com/gabrielaguirrecaviedes32-ops/soda-pdf-ranolor",
+        "repo": "XxGosRaderxX/ilovepdf-prem-balerin",
+        "url": "https://github.com/XxGosRaderxX/ilovepdf-prem-balerin",
         "stars": 132,
         "forks": 0,
         "language": "HTML",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": ""
       },
       "analysis": {
-        "what": "Edit PDF text and images and merge Office files into one PDF",
+        "what": "Merge, split, and reorder PDF pages locally without uploading documents.",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "soda-pdf-ranolor",
-        "description": "Edit PDF text and images and merge Office files into one PDF",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/gabrielaguirrecaviedes32-ops/soda-pdf-ranolor\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "ilovepdf-prem-balerin",
+        "description": "Merge, split, and reorder PDF pages locally without uploading documents.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/XxGosRaderxX/ilovepdf-prem-balerin\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova soda-pdf-ranolor in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
+        "task": "Prova ilovepdf-prem-balerin in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "gabrielaguirrecaviedes32-ops/soda-pdf-ranolor — README",
-          "link": "https://github.com/gabrielaguirrecaviedes32-ops/soda-pdf-ranolor#readme"
+          "title": "XxGosRaderxX/ilovepdf-prem-balerin — README",
+          "link": "https://github.com/XxGosRaderxX/ilovepdf-prem-balerin#readme"
         }
       ],
       "generatedBy": "regole"
@@ -1530,7 +1621,7 @@
         "stars": 133,
         "forks": 0,
         "language": "HTML",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": ""
       },
       "analysis": {
@@ -1558,159 +1649,163 @@
       "generatedBy": "regole"
     },
     {
-      "id": "lamdaomadang-web__vuescan-madelin",
-      "name": "vuescan-madelin",
-      "originalName": "lamdaomadang-web/vuescan-madelin",
-      "title": "Vuescan Madelin",
-      "summary": "Scan photos and film, auto-crop multiple images, and OCR documents to searchable PDFs.",
+      "id": "targetzero1__paperbat",
+      "name": "paperbat",
+      "originalName": "TargetZero1/paperbat",
+      "title": "Paperbat",
+      "summary": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
       "category": "pdf",
-      "readiness": "ready",
+      "readiness": "evaluate",
       "risk": {
-        "level": "LOW",
-        "flags": []
+        "level": "MEDIUM",
+        "flags": [
+          "PKG_INSTALL"
+        ]
       },
       "momentum": {
-        "starsNow": 131,
+        "starsNow": 871,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 35.0,
-        "faint": true
+        "faint": false
       },
       "source": {
-        "repo": "lamdaomadang-web/vuescan-madelin",
-        "url": "https://github.com/lamdaomadang-web/vuescan-madelin",
-        "stars": 131,
-        "forks": 0,
-        "language": "HTML",
-        "updated": "2026-12-26",
-        "license": ""
+        "repo": "TargetZero1/paperbat",
+        "url": "https://github.com/TargetZero1/paperbat",
+        "stars": 871,
+        "forks": 66,
+        "language": "Rust",
+        "updated": "2026-12-27",
+        "license": "MIT"
       },
       "analysis": {
-        "what": "Scan photos and film, auto-crop multiple images, and OCR documents to searchable PDFs.",
-        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
-        "risks": "nessun rischio evidente dagli scanner statici",
-        "verdict": "Provabile con cautela"
+        "what": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+        "how": "Scansione statica locale: PKG_INSTALL",
+        "risks": "Da verificare: PKG_INSTALL",
+        "verdict": "Da leggere prima a mano"
       },
       "skillDraft": {
-        "name": "vuescan-madelin",
-        "description": "Scan photos and film, auto-crop multiple images, and OCR documents to searchable PDFs.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/lamdaomadang-web/vuescan-madelin\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "paperbat",
+        "description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/TargetZero1/paperbat\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "INSTALL",
-        "task": "Prova vuescan-madelin in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
+        "type": "EVALUATE",
+        "task": "Prova paperbat in una cartella separata e confronta il risultato con l'obiettivo (PDF & Documenti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "lamdaomadang-web/vuescan-madelin — README",
-          "link": "https://github.com/lamdaomadang-web/vuescan-madelin#readme"
+          "title": "TargetZero1/paperbat — README",
+          "link": "https://github.com/TargetZero1/paperbat#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "3441293738__creatorhub",
-      "name": "creatorhub",
-      "originalName": "3441293738/creatorhub",
-      "title": "Creatorhub",
-      "summary": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first Social Monitoring & Matrix Workbench",
+      "id": "ciao1019__arcmd",
+      "name": "ArcMD",
+      "originalName": "Ciao1019/ArcMD",
+      "title": "Arcmd",
+      "summary": "Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing.",
+      "category": "research",
+      "readiness": "evaluate",
+      "risk": {
+        "level": "MEDIUM",
+        "flags": [
+          "PKG_INSTALL"
+        ]
+      },
+      "momentum": {
+        "starsNow": 2193,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 35.0,
+        "faint": false
+      },
+      "source": {
+        "repo": "Ciao1019/ArcMD",
+        "url": "https://github.com/Ciao1019/ArcMD",
+        "stars": 2193,
+        "forks": 158,
+        "language": "Go",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing.",
+        "how": "Scansione statica locale: PKG_INSTALL",
+        "risks": "Da verificare: PKG_INSTALL",
+        "verdict": "Da leggere prima a mano"
+      },
+      "skillDraft": {
+        "name": "arcmd",
+        "description": "Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance an",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Ciao1019/ArcMD\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "EVALUATE",
+        "task": "Prova ArcMD in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "Ciao1019/ArcMD — README",
+          "link": "https://github.com/Ciao1019/ArcMD#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "apify__apify-mcp-server",
+      "name": "apify-mcp-server",
+      "originalName": "apify/apify-mcp-server",
+      "title": "Apify Mcp Server",
+      "summary": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
       "category": "automation",
       "readiness": "watch",
       "risk": {
         "level": "HIGH",
         "flags": [
-          "IP_URL"
+          "SECRET_EXFIL"
         ]
       },
       "momentum": {
-        "starsNow": 5549,
+        "starsNow": 22688,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 33.7,
+        "score": 33.6,
         "faint": false
       },
       "source": {
-        "repo": "3441293738/creatorhub",
-        "url": "https://github.com/3441293738/creatorhub",
-        "stars": 5549,
-        "forks": 1140,
-        "language": "Python",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
+        "repo": "apify/apify-mcp-server",
+        "url": "https://github.com/apify/apify-mcp-server",
+        "stars": 22688,
+        "forks": 580,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
+        "license": "MIT"
       },
       "analysis": {
-        "what": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first Social Monitoring & Matrix Workbench",
-        "how": "Scansione statica locale: IP_URL",
-        "risks": "Pattern ad alto rischio: IP_URL",
+        "what": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+        "how": "Scansione statica locale: SECRET_EXFIL",
+        "risks": "Pattern ad alto rischio: SECRET_EXFIL",
         "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "creatorhub",
-        "description": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/3441293738/creatorhub\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "apify-mcp-server",
+        "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of r",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/apify/apify-mcp-server\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "MONITOR",
-        "task": "Prova creatorhub in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
+        "task": "Prova apify-mcp-server in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "3441293738/creatorhub — README",
-          "link": "https://github.com/3441293738/creatorhub#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "biplov13b__skymere",
-      "name": "Skymere",
-      "originalName": "biplov13b/Skymere",
-      "title": "Skymere",
-      "summary": "Android weather app with a pixel-art scene that changes with your city, the weather and the hour. Drag across the day to see it move. Two home screen widgets, 7-day forecast, air quality, black and white mode. Free, no ads, no sign-ups, no tracking.",
-      "category": "android",
-      "readiness": "evaluate",
-      "risk": {
-        "level": "LOW",
-        "flags": []
-      },
-      "momentum": {
-        "starsNow": 31,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 33.4,
-        "faint": true
-      },
-      "source": {
-        "repo": "biplov13b/Skymere",
-        "url": "https://github.com/biplov13b/Skymere",
-        "stars": 31,
-        "forks": 1,
-        "language": "Kotlin",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
-      },
-      "analysis": {
-        "what": "Android weather app with a pixel-art scene that changes with your city, the weather and the hour. Drag across the day to see it move. Two home screen widgets, 7-day forecast, air quality, black and white mode. Free, no ads, no sign-ups, no tracking.",
-        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
-        "risks": "nessun rischio evidente dagli scanner statici",
-        "verdict": "Provabile con cautela"
-      },
-      "skillDraft": {
-        "name": "skymere",
-        "description": "Android weather app with a pixel-art scene that changes with your city, the weather and the hour. Drag across the day to see it move. Two home screen widgets, 7",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/biplov13b/Skymere\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "EVALUATE",
-        "task": "Prova Skymere in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "biplov13b/Skymere — README",
-          "link": "https://github.com/biplov13b/Skymere#readme"
+          "title": "apify/apify-mcp-server — README",
+          "link": "https://github.com/apify/apify-mcp-server#readme"
         }
       ],
       "generatedBy": "regole"
@@ -1731,19 +1826,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 110,
+        "starsNow": 135,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 31.5,
+        "score": 31.2,
         "faint": true
       },
       "source": {
         "repo": "badgujarkunal93-blip/rustpdf",
         "url": "https://github.com/badgujarkunal93-blip/rustpdf",
-        "stars": 110,
-        "forks": 7,
+        "stars": 135,
+        "forks": 10,
         "language": "Rust",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -1771,105 +1866,55 @@
       "generatedBy": "regole"
     },
     {
-      "id": "sunraku-dev7__handset-store",
-      "name": "handset-store",
-      "originalName": "sunraku-dev7/handset-store",
-      "title": "Handset Store",
-      "summary": "Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)",
+      "id": "team-spotube__spotube",
+      "name": "spotube",
+      "originalName": "team-spotube/spotube",
+      "title": "Spotube",
+      "summary": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "category": "android",
-      "readiness": "ready",
+      "readiness": "watch",
       "risk": {
-        "level": "LOW",
-        "flags": []
+        "level": "HIGH",
+        "flags": [
+          "SUDO"
+        ]
       },
       "momentum": {
-        "starsNow": 183,
+        "starsNow": 51589,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 30.7,
-        "faint": true
-      },
-      "source": {
-        "repo": "sunraku-dev7/handset-store",
-        "url": "https://github.com/sunraku-dev7/handset-store",
-        "stars": 183,
-        "forks": 9,
-        "language": "Kotlin",
-        "updated": "2026-12-26",
-        "license": "NOASSERTION"
-      },
-      "analysis": {
-        "what": "Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)",
-        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
-        "risks": "nessun rischio evidente dagli scanner statici",
-        "verdict": "Provabile con cautela"
-      },
-      "skillDraft": {
-        "name": "handset-store",
-        "description": "Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/sunraku-dev7/handset-store\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "INSTALL",
-        "task": "Prova handset-store in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "sunraku-dev7/handset-store — README",
-          "link": "https://github.com/sunraku-dev7/handset-store#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "tianma-if__edgeever",
-      "name": "edgeever",
-      "originalName": "tianma-if/edgeever",
-      "title": "Edgeever",
-      "summary": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-      "category": "research",
-      "readiness": "ready",
-      "risk": {
-        "level": "LOW",
-        "flags": []
-      },
-      "momentum": {
-        "starsNow": 4682,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 30.3,
+        "score": 29.4,
         "faint": false
       },
       "source": {
-        "repo": "tianma-if/edgeever",
-        "url": "https://github.com/tianma-if/edgeever",
-        "stars": 4682,
-        "forks": 2499,
-        "language": "TypeScript",
-        "updated": "2026-12-26",
+        "repo": "team-spotube/spotube",
+        "url": "https://github.com/team-spotube/spotube",
+        "stars": 51589,
+        "forks": 2491,
+        "language": "Kotlin",
+        "updated": "2026-12-27",
         "license": "AGPL-3.0"
       },
       "analysis": {
-        "what": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
-        "risks": "nessun rischio evidente dagli scanner statici",
-        "verdict": "Provabile con cautela"
+        "what": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+        "how": "Scansione statica locale: SUDO",
+        "risks": "Pattern ad alto rischio: SUDO",
+        "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "edgeever",
-        "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/tianma-if/edgeever\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "spotube",
+        "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/team-spotube/spotube\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "INSTALL",
-        "task": "Prova edgeever in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "type": "MONITOR",
+        "task": "Prova spotube in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "tianma-if/edgeever — README",
-          "link": "https://github.com/tianma-if/edgeever#readme"
+          "title": "team-spotube/spotube — README",
+          "link": "https://github.com/team-spotube/spotube#readme"
         }
       ],
       "generatedBy": "regole"
@@ -1887,7 +1932,7 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 4976,
+        "starsNow": 5024,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 28.5,
@@ -1896,10 +1941,10 @@
       "source": {
         "repo": "Javis603/token-monitor",
         "url": "https://github.com/Javis603/token-monitor",
-        "stars": 4976,
-        "forks": 481,
+        "stars": 5024,
+        "forks": 482,
         "language": "JavaScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -1943,19 +1988,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 616,
+        "starsNow": 617,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 28.1,
+        "score": 27.7,
         "faint": false
       },
       "source": {
         "repo": "itsthecsguy/ratchet",
         "url": "https://github.com/itsthecsguy/ratchet",
-        "stars": 616,
+        "stars": 617,
         "forks": 40,
         "language": "Rust",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -1999,19 +2044,19 @@
         ]
       },
       "momentum": {
-        "starsNow": 466,
+        "starsNow": 490,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 27.6,
+        "score": 27.7,
         "faint": true
       },
       "source": {
         "repo": "dreamshiftdev/dreamshift",
         "url": "https://github.com/dreamshiftdev/dreamshift",
-        "stars": 466,
-        "forks": 745,
+        "stars": 490,
+        "forks": 784,
         "language": "TypeScript",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -2039,66 +2084,65 @@
       "generatedBy": "regole"
     },
     {
-      "id": "arikw__wrappli",
-      "name": "wrappli",
-      "originalName": "arikw/wrappli",
-      "title": "Wrappli",
-      "summary": "Turn websites into standalone Android apps, each with its own storage, sign-ins and network route. Built right on the phone.",
-      "category": "android",
+      "id": "logseq__logseq",
+      "name": "logseq",
+      "originalName": "logseq/logseq",
+      "title": "Logseq",
+      "summary": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
+      "category": "research",
       "readiness": "watch",
       "risk": {
         "level": "HIGH",
         "flags": [
-          "PROMPT_INJECTION",
-          "SECRET_EXFIL"
+          "PIPE_SHELL"
         ]
       },
       "momentum": {
-        "starsNow": 540,
+        "starsNow": 46095,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 26.8,
+        "score": 26.2,
         "faint": false
       },
       "source": {
-        "repo": "arikw/wrappli",
-        "url": "https://github.com/arikw/wrappli",
-        "stars": 540,
-        "forks": 42,
-        "language": "Kotlin",
-        "updated": "2026-12-26",
-        "license": "GPL-3.0"
+        "repo": "logseq/logseq",
+        "url": "https://github.com/logseq/logseq",
+        "stars": 46095,
+        "forks": 2936,
+        "language": "Clojure",
+        "updated": "2026-12-27",
+        "license": "AGPL-3.0"
       },
       "analysis": {
-        "what": "Turn websites into standalone Android apps, each with its own storage, sign-ins and network route. Built right on the phone.",
-        "how": "Scansione statica locale: PROMPT_INJECTION, SECRET_EXFIL",
-        "risks": "Pattern ad alto rischio: PROMPT_INJECTION, SECRET_EXFIL",
+        "what": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
+        "how": "Scansione statica locale: PIPE_SHELL",
+        "risks": "Pattern ad alto rischio: PIPE_SHELL",
         "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "wrappli",
-        "description": "Turn websites into standalone Android apps, each with its own storage, sign-ins and network route. Built right on the phone.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/arikw/wrappli\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "logseq",
+        "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://log",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/logseq/logseq\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "MONITOR",
-        "task": "Prova wrappli in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
+        "task": "Prova logseq in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "arikw/wrappli — README",
-          "link": "https://github.com/arikw/wrappli#readme"
+          "title": "logseq/logseq — README",
+          "link": "https://github.com/logseq/logseq#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "adamzaziz__aoe2de-optimizer-cebelen",
-      "name": "aoe2de-optimizer-cebelen",
-      "originalName": "adamzaziz/aoe2de-optimizer-cebelen",
-      "title": "Aoe2De Optimizer Cebelen",
-      "summary": "Adjust resolution scaling and GPU preference with Aoe2De Optimizer Cebelen",
+      "id": "yourkaikai__melos",
+      "name": "Melos",
+      "originalName": "Yourkaikai/Melos",
+      "title": "Melos",
+      "summary": "Windows 10/11 原生任务栏音乐胶囊、独立桌面卡片与 3D 逐字歌词伴侣（水波纹调音 · 28 款动态光影专注模式 · 零注入）| Native Windows taskbar lyrics & floating music companion",
       "category": "windows",
       "readiness": "ready",
       "risk": {
@@ -2106,41 +2150,41 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 133,
+        "starsNow": 412,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 26.2,
+        "score": 25.4,
         "faint": true
       },
       "source": {
-        "repo": "adamzaziz/aoe2de-optimizer-cebelen",
-        "url": "https://github.com/adamzaziz/aoe2de-optimizer-cebelen",
-        "stars": 133,
-        "forks": 0,
-        "language": "HTML",
-        "updated": "2026-12-26",
-        "license": ""
+        "repo": "Yourkaikai/Melos",
+        "url": "https://github.com/Yourkaikai/Melos",
+        "stars": 412,
+        "forks": 11,
+        "language": "C#",
+        "updated": "2026-12-27",
+        "license": "MIT"
       },
       "analysis": {
-        "what": "Adjust resolution scaling and GPU preference with Aoe2De Optimizer Cebelen",
+        "what": "Windows 10/11 原生任务栏音乐胶囊、独立桌面卡片与 3D 逐字歌词伴侣（水波纹调音 · 28 款动态光影专注模式 · 零注入）| Native Windows taskbar lyrics & floating music companion",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "aoe2de-optimizer-cebelen",
-        "description": "Adjust resolution scaling and GPU preference with Aoe2De Optimizer Cebelen",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/adamzaziz/aoe2de-optimizer-cebelen\n2. Per un programma Windows: scarica installer/portable solo dalle Releases ufficiali; prova prima in una VM o cartella isolata.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "melos",
+        "description": "Windows 10/11 原生任务栏音乐胶囊、独立桌面卡片与 3D 逐字歌词伴侣（水波纹调音 · 28 款动态光影专注模式 · 零注入）| Native Windows taskbar lyrics & floating music companion",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Yourkaikai/Melos\n2. Per un programma Windows: scarica installer/portable solo dalle Releases ufficiali; prova prima in una VM o cartella isolata.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova aoe2de-optimizer-cebelen in una cartella separata e confronta il risultato con l'obiettivo (Programmi Windows).",
+        "task": "Prova Melos in una cartella separata e confronta il risultato con l'obiettivo (Programmi Windows).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "adamzaziz/aoe2de-optimizer-cebelen — README",
-          "link": "https://github.com/adamzaziz/aoe2de-optimizer-cebelen#readme"
+          "title": "Yourkaikai/Melos — README",
+          "link": "https://github.com/Yourkaikai/Melos#readme"
         }
       ],
       "generatedBy": "regole"
@@ -2158,19 +2202,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 415,
+        "starsNow": 420,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 24.9,
+        "score": 24.6,
         "faint": true
       },
       "source": {
         "repo": "mengdehong/GiliGili",
         "url": "https://github.com/mengdehong/GiliGili",
-        "stars": 415,
-        "forks": 17,
+        "stars": 420,
+        "forks": 19,
         "language": "Rust",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -2198,55 +2242,53 @@
       "generatedBy": "regole"
     },
     {
-      "id": "zeemaicee__project-blueprint",
-      "name": "project-blueprint",
-      "originalName": "ZeeMaicee/project-blueprint",
-      "title": "Project Blueprint",
-      "summary": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
-      "category": "skills",
-      "readiness": "watch",
+      "id": "adamzaziz__aoe2de-optimizer-cebelen",
+      "name": "aoe2de-optimizer-cebelen",
+      "originalName": "adamzaziz/aoe2de-optimizer-cebelen",
+      "title": "Aoe2De Optimizer Cebelen",
+      "summary": "Adjust resolution scaling and GPU preference with Aoe2De Optimizer Cebelen",
+      "category": "windows",
+      "readiness": "ready",
       "risk": {
-        "level": "HIGH",
-        "flags": [
-          "CRED_PATHS"
-        ]
+        "level": "LOW",
+        "flags": []
       },
       "momentum": {
-        "starsNow": 132,
+        "starsNow": 133,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 23.0,
+        "score": 24.5,
         "faint": true
       },
       "source": {
-        "repo": "ZeeMaicee/project-blueprint",
-        "url": "https://github.com/ZeeMaicee/project-blueprint",
-        "stars": 132,
-        "forks": 16,
-        "language": "Perl",
-        "updated": "2026-12-26",
-        "license": "MIT"
+        "repo": "adamzaziz/aoe2de-optimizer-cebelen",
+        "url": "https://github.com/adamzaziz/aoe2de-optimizer-cebelen",
+        "stars": 133,
+        "forks": 0,
+        "language": "HTML",
+        "updated": "2026-12-27",
+        "license": ""
       },
       "analysis": {
-        "what": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
-        "how": "Scansione statica locale: CRED_PATHS",
-        "risks": "Pattern ad alto rischio: CRED_PATHS",
-        "verdict": "Non installare senza revisione completa"
+        "what": "Adjust resolution scaling and GPU preference with Aoe2De Optimizer Cebelen",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "project-blueprint",
-        "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe codi",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/ZeeMaicee/project-blueprint\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "aoe2de-optimizer-cebelen",
+        "description": "Adjust resolution scaling and GPU preference with Aoe2De Optimizer Cebelen",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/adamzaziz/aoe2de-optimizer-cebelen\n2. Per un programma Windows: scarica installer/portable solo dalle Releases ufficiali; prova prima in una VM o cartella isolata.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "MONITOR",
-        "task": "Prova project-blueprint in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
+        "type": "INSTALL",
+        "task": "Prova aoe2de-optimizer-cebelen in una cartella separata e confronta il risultato con l'obiettivo (Programmi Windows).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "ZeeMaicee/project-blueprint — README",
-          "link": "https://github.com/ZeeMaicee/project-blueprint#readme"
+          "title": "adamzaziz/aoe2de-optimizer-cebelen — README",
+          "link": "https://github.com/adamzaziz/aoe2de-optimizer-cebelen#readme"
         }
       ],
       "generatedBy": "regole"
@@ -2264,19 +2306,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 395,
+        "starsNow": 411,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 22.1,
+        "score": 22.2,
         "faint": true
       },
       "source": {
         "repo": "HaydenXue/puretone",
         "url": "https://github.com/HaydenXue/puretone",
-        "stars": 395,
-        "forks": 33,
+        "stars": 411,
+        "forks": 34,
         "language": "Vue",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "GPL-3.0"
       },
       "analysis": {
@@ -2304,111 +2346,107 @@
       "generatedBy": "regole"
     },
     {
-      "id": "bonfiglioalessio__openlauncher",
-      "name": "openLauncher",
-      "originalName": "bonfiglioalessio/openLauncher",
-      "title": "Openlauncher",
-      "summary": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
-      "category": "android",
+      "id": "metrolistgroup__metrolist",
+      "name": "Metrolist",
+      "originalName": "MetrolistGroup/Metrolist",
+      "title": "Metrolist",
+      "summary": "Material Design YouTube Music client for Android, iOS and desktop",
+      "category": "windows",
       "readiness": "evaluate",
       "risk": {
         "level": "MEDIUM",
         "flags": [
-          "HOME_WRITE"
+          "PKG_INSTALL"
         ]
       },
       "momentum": {
-        "starsNow": 288,
+        "starsNow": 16756,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 21.2,
-        "faint": true
+        "score": 22.1,
+        "faint": false
       },
       "source": {
-        "repo": "bonfiglioalessio/openLauncher",
-        "url": "https://github.com/bonfiglioalessio/openLauncher",
-        "stars": 288,
-        "forks": 19,
+        "repo": "MetrolistGroup/Metrolist",
+        "url": "https://github.com/MetrolistGroup/Metrolist",
+        "stars": 16756,
+        "forks": 1770,
         "language": "Kotlin",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "GPL-3.0"
       },
       "analysis": {
-        "what": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
-        "how": "Scansione statica locale: HOME_WRITE",
-        "risks": "Da verificare: HOME_WRITE",
+        "what": "Material Design YouTube Music client for Android, iOS and desktop",
+        "how": "Scansione statica locale: PKG_INSTALL",
+        "risks": "Da verificare: PKG_INSTALL",
         "verdict": "Da leggere prima a mano"
       },
       "skillDraft": {
-        "name": "openlauncher",
-        "description": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/bonfiglioalessio/openLauncher\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "metrolist",
+        "description": "Material Design YouTube Music client for Android, iOS and desktop",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/MetrolistGroup/Metrolist\n2. Per un programma Windows: scarica installer/portable solo dalle Releases ufficiali; prova prima in una VM o cartella isolata.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "EVALUATE",
-        "task": "Prova openLauncher in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
+        "task": "Prova Metrolist in una cartella separata e confronta il risultato con l'obiettivo (Programmi Windows).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "bonfiglioalessio/openLauncher — README",
-          "link": "https://github.com/bonfiglioalessio/openLauncher#readme"
+          "title": "MetrolistGroup/Metrolist — README",
+          "link": "https://github.com/MetrolistGroup/Metrolist#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "shifulegend__claude-ready",
-      "name": "claude-ready",
-      "originalName": "shifulegend/claude-ready",
-      "title": "Claude Ready",
-      "summary": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-      "category": "skills",
-      "readiness": "watch",
+      "id": "sameerasw__essentials",
+      "name": "essentials",
+      "originalName": "sameerasw/essentials",
+      "title": "Essentials",
+      "summary": "Essential tools and mods for Android nerds",
+      "category": "android",
+      "readiness": "ready",
       "risk": {
-        "level": "HIGH",
-        "flags": [
-          "CRED_PATHS",
-          "SUDO",
-          "HOME_WRITE"
-        ]
+        "level": "LOW",
+        "flags": []
       },
       "momentum": {
-        "starsNow": 293,
+        "starsNow": 4367,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 19.8,
-        "faint": true
+        "score": 20.1,
+        "faint": false
       },
       "source": {
-        "repo": "shifulegend/claude-ready",
-        "url": "https://github.com/shifulegend/claude-ready",
-        "stars": 293,
-        "forks": 27,
-        "language": "Shell",
-        "updated": "2026-12-26",
+        "repo": "sameerasw/essentials",
+        "url": "https://github.com/sameerasw/essentials",
+        "stars": 4367,
+        "forks": 141,
+        "language": "Kotlin",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
-        "what": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-        "how": "Scansione statica locale: CRED_PATHS, SUDO, HOME_WRITE",
-        "risks": "Pattern ad alto rischio: CRED_PATHS, SUDO, HOME_WRITE",
-        "verdict": "Non installare senza revisione completa"
+        "what": "Essential tools and mods for Android nerds",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "claude-ready",
-        "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/shifulegend/claude-ready\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "essentials",
+        "description": "Essential tools and mods for Android nerds",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/sameerasw/essentials\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "MONITOR",
-        "task": "Prova claude-ready in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
+        "type": "INSTALL",
+        "task": "Prova essentials in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "shifulegend/claude-ready — README",
-          "link": "https://github.com/shifulegend/claude-ready#readme"
+          "title": "sameerasw/essentials — README",
+          "link": "https://github.com/sameerasw/essentials#readme"
         }
       ],
       "generatedBy": "regole"
@@ -2426,19 +2464,19 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 301,
+        "starsNow": 314,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 19.3,
+        "score": 19.4,
         "faint": true
       },
       "source": {
         "repo": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
         "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
-        "stars": 301,
-        "forks": 66,
+        "stars": 314,
+        "forks": 67,
         "language": "Python",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": ""
       },
       "analysis": {
@@ -2466,171 +2504,11 @@
       "generatedBy": "regole"
     },
     {
-      "id": "hongfaqiu__rokbot",
-      "name": "rokbot",
-      "originalName": "hongfaqiu/rokbot",
-      "title": "Rokbot",
-      "summary": "The complete self-hosted local clone of GrokBot — a multi-bot AI workspace with native macOS, Windows, Linux, iOS, Android & Web apps, sandboxed cloud computers, realtime voice, interactive Canvas, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间，六端原生客户端，支持沙箱云电脑、实时语音、交互画布与插件工作台。",
-      "category": "android",
-      "readiness": "watch",
-      "risk": {
-        "level": "HIGH",
-        "flags": [
-          "IP_URL"
-        ]
-      },
-      "momentum": {
-        "starsNow": 366,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 19.1,
-        "faint": true
-      },
-      "source": {
-        "repo": "hongfaqiu/rokbot",
-        "url": "https://github.com/hongfaqiu/rokbot",
-        "stars": 366,
-        "forks": 89,
-        "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "AGPL-3.0"
-      },
-      "analysis": {
-        "what": "The complete self-hosted local clone of GrokBot — a multi-bot AI workspace with native macOS, Windows, Linux, iOS, Android & Web apps, sandboxed cloud computers, realtime voice, interactive Canvas, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间，六端原生客户端，支持沙箱云电脑、实时语音、交互画布与插件工作台。",
-        "how": "Scansione statica locale: IP_URL",
-        "risks": "Pattern ad alto rischio: IP_URL",
-        "verdict": "Non installare senza revisione completa"
-      },
-      "skillDraft": {
-        "name": "rokbot",
-        "description": "The complete self-hosted local clone of GrokBot — a multi-bot AI workspace with native macOS, Windows, Linux, iOS, Android & Web apps, sandboxed cloud computers",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/hongfaqiu/rokbot\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "MONITOR",
-        "task": "Prova rokbot in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "hongfaqiu/rokbot — README",
-          "link": "https://github.com/hongfaqiu/rokbot#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "itsflownium__mercury-hermes-rust-rewrite",
-      "name": "mercury-hermes-rust-rewrite",
-      "originalName": "itsflownium/mercury-hermes-rust-rewrite",
-      "title": "Mercury Hermes Rust Rewrite",
-      "summary": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
-      "category": "windows",
-      "readiness": "ready",
-      "risk": {
-        "level": "LOW",
-        "flags": []
-      },
-      "momentum": {
-        "starsNow": 244,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 16.3,
-        "faint": true
-      },
-      "source": {
-        "repo": "itsflownium/mercury-hermes-rust-rewrite",
-        "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
-        "stars": 244,
-        "forks": 32,
-        "language": "Rust",
-        "updated": "2026-12-26",
-        "license": "MIT"
-      },
-      "analysis": {
-        "what": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
-        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
-        "risks": "nessun rischio evidente dagli scanner statici",
-        "verdict": "Provabile con cautela"
-      },
-      "skillDraft": {
-        "name": "mercury-hermes-rust-rewrite",
-        "description": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewab",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/itsflownium/mercury-hermes-rust-rewrite\n2. Per un programma Windows: scarica installer/portable solo dalle Releases ufficiali; prova prima in una VM o cartella isolata.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "INSTALL",
-        "task": "Prova mercury-hermes-rust-rewrite in una cartella separata e confronta il risultato con l'obiettivo (Programmi Windows).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "itsflownium/mercury-hermes-rust-rewrite — README",
-          "link": "https://github.com/itsflownium/mercury-hermes-rust-rewrite#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "viniciusjpa6__sns-automation-tool",
-      "name": "sns-automation-tool",
-      "originalName": "viniciusjpa6/sns-automation-tool",
-      "title": "Sns Automation Tool",
-      "summary": "Community-driven automation for beauty posts: generate, schedule, analyze, monetize with multi-a",
-      "category": "automation",
-      "readiness": "watch",
-      "risk": {
-        "level": "HIGH",
-        "flags": [
-          "CRED_PATHS"
-        ]
-      },
-      "momentum": {
-        "starsNow": 164,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 14.3,
-        "faint": true
-      },
-      "source": {
-        "repo": "viniciusjpa6/sns-automation-tool",
-        "url": "https://github.com/viniciusjpa6/sns-automation-tool",
-        "stars": 164,
-        "forks": 0,
-        "language": "HTML",
-        "updated": "2026-12-26",
-        "license": ""
-      },
-      "analysis": {
-        "what": "Community-driven automation for beauty posts: generate, schedule, analyze, monetize with multi-a",
-        "how": "Scansione statica locale: CRED_PATHS",
-        "risks": "Pattern ad alto rischio: CRED_PATHS",
-        "verdict": "Non installare senza revisione completa"
-      },
-      "skillDraft": {
-        "name": "sns-automation-tool",
-        "description": "Community-driven automation for beauty posts: generate, schedule, analyze, monetize with multi-a",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/viniciusjpa6/sns-automation-tool\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "MONITOR",
-        "task": "Prova sns-automation-tool in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "viniciusjpa6/sns-automation-tool — README",
-          "link": "https://github.com/viniciusjpa6/sns-automation-tool#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "frankheat__gingersnap",
-      "name": "gingersnap",
-      "originalName": "frankheat/gingersnap",
-      "title": "Gingersnap",
-      "summary": "Android HTTP(S) intercepting proxy, fully on-device",
+      "id": "t8rin__imagetoolbox",
+      "name": "ImageToolbox",
+      "originalName": "T8RIN/ImageToolbox",
+      "title": "Imagetoolbox",
+      "summary": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
       "category": "android",
       "readiness": "ready",
       "risk": {
@@ -2638,147 +2516,359 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 62,
+        "starsNow": 16299,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 14.2,
-        "faint": true
-      },
-      "source": {
-        "repo": "frankheat/gingersnap",
-        "url": "https://github.com/frankheat/gingersnap",
-        "stars": 62,
-        "forks": 8,
-        "language": "Java",
-        "updated": "2026-12-26",
-        "license": "GPL-3.0"
-      },
-      "analysis": {
-        "what": "Android HTTP(S) intercepting proxy, fully on-device",
-        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
-        "risks": "nessun rischio evidente dagli scanner statici",
-        "verdict": "Provabile con cautela"
-      },
-      "skillDraft": {
-        "name": "gingersnap",
-        "description": "Android HTTP(S) intercepting proxy, fully on-device",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/frankheat/gingersnap\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "INSTALL",
-        "task": "Prova gingersnap in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "frankheat/gingersnap — README",
-          "link": "https://github.com/frankheat/gingersnap#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "steven-jianhao-li__zotero-ai-butler",
-      "name": "zotero-AI-Butler",
-      "originalName": "steven-jianhao-li/zotero-AI-Butler",
-      "title": "Zotero Ai Butler",
-      "summary": "【Zotero AI 管家】调用大模型，自动精读论文库里的论文，总结为Zotero笔记。支持主流大模型平台！您只需像往常一样把文献丢进 Zotero， 管家会自动帮您精读论文，将文章揉碎了总结为笔记，让您“十分钟完全了解”这篇论文！",
-      "category": "research",
-      "readiness": "ready",
-      "risk": {
-        "level": "LOW",
-        "flags": []
-      },
-      "momentum": {
-        "starsNow": 1941,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 12.9,
+        "score": 18.4,
         "faint": false
       },
       "source": {
-        "repo": "steven-jianhao-li/zotero-AI-Butler",
-        "url": "https://github.com/steven-jianhao-li/zotero-AI-Butler",
-        "stars": 1941,
-        "forks": 108,
-        "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "AGPL-3.0"
+        "repo": "T8RIN/ImageToolbox",
+        "url": "https://github.com/T8RIN/ImageToolbox",
+        "stars": 16299,
+        "forks": 724,
+        "language": "Kotlin",
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
       },
       "analysis": {
-        "what": "【Zotero AI 管家】调用大模型，自动精读论文库里的论文，总结为Zotero笔记。支持主流大模型平台！您只需像往常一样把文献丢进 Zotero， 管家会自动帮您精读论文，将文章揉碎了总结为笔记，让您“十分钟完全了解”这篇论文！",
+        "what": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "zotero-ai-butler",
-        "description": "【Zotero AI 管家】调用大模型，自动精读论文库里的论文，总结为Zotero笔记。支持主流大模型平台！您只需像往常一样把文献丢进 Zotero， 管家会自动帮您精读论文，将文章揉碎了总结为笔记，让您“十分钟完全了解”这篇论文！",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/steven-jianhao-li/zotero-AI-Butler\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "imagetoolbox",
+        "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wid",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/T8RIN/ImageToolbox\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova zotero-AI-Butler in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "task": "Prova ImageToolbox in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "steven-jianhao-li/zotero-AI-Butler — README",
-          "link": "https://github.com/steven-jianhao-li/zotero-AI-Butler#readme"
+          "title": "T8RIN/ImageToolbox — README",
+          "link": "https://github.com/T8RIN/ImageToolbox#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "lifetimelabshq__privacynotes.app",
-      "name": "PrivacyNotes.app",
-      "originalName": "LifetimeLabsHQ/PrivacyNotes.app",
-      "title": "Privacynotes.App",
-      "summary": "End-to-end encrypted notes, tasks, files, passwords, journal and bookmarks. Keyed by a 12-word BIP-39 phrase: no email, no password, no account to leak. The full client source for web, desktop and mobile is published, along with the encryption (XChaCha20-Poly1305, HKDF-SHA256, Ed25519) and the threat model, so the privacy claims are falsifiable.",
+      "id": "zhitongblog__solomd",
+      "name": "solomd",
+      "originalName": "zhitongblog/solomd",
+      "title": "Solomd",
+      "summary": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
       "category": "research",
-      "readiness": "evaluate",
+      "readiness": "watch",
       "risk": {
-        "level": "MEDIUM",
+        "level": "HIGH",
         "flags": [
+          "PIPE_SHELL",
           "PKG_INSTALL"
         ]
       },
       "momentum": {
-        "starsNow": 821,
+        "starsNow": 2036,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 11.2,
+        "score": 16.7,
         "faint": false
       },
       "source": {
-        "repo": "LifetimeLabsHQ/PrivacyNotes.app",
-        "url": "https://github.com/LifetimeLabsHQ/PrivacyNotes.app",
-        "stars": 821,
-        "forks": 59,
+        "repo": "zhitongblog/solomd",
+        "url": "https://github.com/zhitongblog/solomd",
+        "stars": 2036,
+        "forks": 160,
         "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "AGPL-3.0"
+        "updated": "2026-12-27",
+        "license": "MIT"
       },
       "analysis": {
-        "what": "End-to-end encrypted notes, tasks, files, passwords, journal and bookmarks. Keyed by a 12-word BIP-39 phrase: no email, no password, no account to leak. The full client source for web, desktop and mobile is published, along with the encryption (XChaCha20-Poly1305, HKDF-SHA256, Ed25519) and the threat model, so the privacy claims are falsifiable.",
-        "how": "Scansione statica locale: PKG_INSTALL",
-        "risks": "Da verificare: PKG_INSTALL",
-        "verdict": "Da leggere prima a mano"
+        "what": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
+        "how": "Scansione statica locale: PIPE_SHELL, PKG_INSTALL",
+        "risks": "Pattern ad alto rischio: PIPE_SHELL, PKG_INSTALL",
+        "verdict": "Non installare senza revisione completa"
       },
       "skillDraft": {
-        "name": "privacynotes.app",
-        "description": "End-to-end encrypted notes, tasks, files, passwords, journal and bookmarks. Keyed by a 12-word BIP-39 phrase: no email, no password, no account to leak. The ful",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/LifetimeLabsHQ/PrivacyNotes.app\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "solomd",
+        "description": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-fo",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/zhitongblog/solomd\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
-        "type": "EVALUATE",
-        "task": "Prova PrivacyNotes.app in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "type": "MONITOR",
+        "task": "Prova solomd in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "LifetimeLabsHQ/PrivacyNotes.app — README",
-          "link": "https://github.com/LifetimeLabsHQ/PrivacyNotes.app#readme"
+          "title": "zhitongblog/solomd — README",
+          "link": "https://github.com/zhitongblog/solomd#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "clarklevis1995__dsh-mobile",
+      "name": "dsh-mobile",
+      "originalName": "Clarklevis1995/dsh-mobile",
+      "title": "Dsh Mobile",
+      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
+      "category": "android",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 907,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 15.8,
+        "faint": false
+      },
+      "source": {
+        "repo": "Clarklevis1995/dsh-mobile",
+        "url": "https://github.com/Clarklevis1995/dsh-mobile",
+        "stars": 907,
+        "forks": 101,
+        "language": "Kotlin",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "dsh-mobile",
+        "description": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Clarklevis1995/dsh-mobile\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova dsh-mobile in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "Clarklevis1995/dsh-mobile — README",
+          "link": "https://github.com/Clarklevis1995/dsh-mobile#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "the-geeky-couldron__waypoint",
+      "name": "waypoint",
+      "originalName": "the-geeky-couldron/waypoint",
+      "title": "Waypoint",
+      "summary": "Real streets. Game worlds. Native Android navigation with 38 game-inspired maps, sensor-assisted guidance and verified in-app updates.",
+      "category": "android",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 316,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 14.1,
+        "faint": true
+      },
+      "source": {
+        "repo": "the-geeky-couldron/waypoint",
+        "url": "https://github.com/the-geeky-couldron/waypoint",
+        "stars": 316,
+        "forks": 15,
+        "language": "Kotlin",
+        "updated": "2026-12-27",
+        "license": "GPL-3.0"
+      },
+      "analysis": {
+        "what": "Real streets. Game worlds. Native Android navigation with 38 game-inspired maps, sensor-assisted guidance and verified in-app updates.",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "waypoint",
+        "description": "Real streets. Game worlds. Native Android navigation with 38 game-inspired maps, sensor-assisted guidance and verified in-app updates.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/the-geeky-couldron/waypoint\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova waypoint in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "the-geeky-couldron/waypoint — README",
+          "link": "https://github.com/the-geeky-couldron/waypoint#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "clickhouse__loom",
+      "name": "loom",
+      "originalName": "ClickHouse/loom",
+      "title": "Loom",
+      "summary": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+      "category": "skills",
+      "readiness": "watch",
+      "risk": {
+        "level": "HIGH",
+        "flags": [
+          "IP_URL",
+          "HOME_WRITE"
+        ]
+      },
+      "momentum": {
+        "starsNow": 402,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 13.5,
+        "faint": true
+      },
+      "source": {
+        "repo": "ClickHouse/loom",
+        "url": "https://github.com/ClickHouse/loom",
+        "stars": 402,
+        "forks": 100,
+        "language": "Python",
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
+      },
+      "analysis": {
+        "what": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+        "how": "Scansione statica locale: IP_URL, HOME_WRITE",
+        "risks": "Pattern ad alto rischio: IP_URL, HOME_WRITE",
+        "verdict": "Non installare senza revisione completa"
+      },
+      "skillDraft": {
+        "name": "loom",
+        "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/ClickHouse/loom\n2. Se è una skill: copia la cartella (con il suo SKILL.md) nella cartella skills del tuo agente e riavvia l'agente.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "MONITOR",
+        "task": "Prova loom in una cartella separata e confronta il risultato con l'obiettivo (Skills).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "ClickHouse/loom — README",
+          "link": "https://github.com/ClickHouse/loom#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "alexanderwagner-star__bricscad-v24-platinum",
+      "name": "bricscad-v24-platinum",
+      "originalName": "alexanderwagner-star/bricscad-v24-platinum",
+      "title": "Bricscad V24 Platinum",
+      "summary": "Bricscad V24 Platinum: DWG and 3D Modeling with Direct Tools, Sheet Sets, LISP Automation for Window",
+      "category": "automation",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 118,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 12.8,
+        "faint": true
+      },
+      "source": {
+        "repo": "alexanderwagner-star/bricscad-v24-platinum",
+        "url": "https://github.com/alexanderwagner-star/bricscad-v24-platinum",
+        "stars": 118,
+        "forks": 0,
+        "language": "HTML",
+        "updated": "2026-12-27",
+        "license": "MIT"
+      },
+      "analysis": {
+        "what": "Bricscad V24 Platinum: DWG and 3D Modeling with Direct Tools, Sheet Sets, LISP Automation for Window",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "bricscad-v24-platinum",
+        "description": "Bricscad V24 Platinum: DWG and 3D Modeling with Direct Tools, Sheet Sets, LISP Automation for Window",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/alexanderwagner-star/bricscad-v24-platinum\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova bricscad-v24-platinum in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "alexanderwagner-star/bricscad-v24-platinum — README",
+          "link": "https://github.com/alexanderwagner-star/bricscad-v24-platinum#readme"
+        }
+      ],
+      "generatedBy": "regole"
+    },
+    {
+      "id": "cr1437__shizako",
+      "name": "Shizako",
+      "originalName": "cr1437/Shizako",
+      "title": "Shizako",
+      "summary": "猫耳看板娘的系统权限助手：不 Root 也能用特权 API，兼容 Shizuku-API 生态（官方 SDK 应用零改动直连）| A catgirl-mascot privileged-API assistant for Android. Shizuku-API compatible — apps built on the official SDK connect unchanged. Apache-2.0",
+      "category": "android",
+      "readiness": "ready",
+      "risk": {
+        "level": "LOW",
+        "flags": []
+      },
+      "momentum": {
+        "starsNow": 382,
+        "delta7": 0,
+        "velocityPerDay": 0.0,
+        "score": 10.2,
+        "faint": true
+      },
+      "source": {
+        "repo": "cr1437/Shizako",
+        "url": "https://github.com/cr1437/Shizako",
+        "stars": 382,
+        "forks": 14,
+        "language": "Kotlin",
+        "updated": "2026-12-27",
+        "license": "Apache-2.0"
+      },
+      "analysis": {
+        "what": "猫耳看板娘的系统权限助手：不 Root 也能用特权 API，兼容 Shizuku-API 生态（官方 SDK 应用零改动直连）| A catgirl-mascot privileged-API assistant for Android. Shizuku-API compatible — apps built on the official SDK connect unchanged. Apache-2.0",
+        "how": "Scansione statica locale: nessun pattern rischioso rilevato",
+        "risks": "nessun rischio evidente dagli scanner statici",
+        "verdict": "Provabile con cautela"
+      },
+      "skillDraft": {
+        "name": "shizako",
+        "description": "猫耳看板娘的系统权限助手：不 Root 也能用特权 API，兼容 Shizuku-API 生态（官方 SDK 应用零改动直连）| A catgirl-mascot privileged-API assistant for Android. Shizuku-API compatible — apps built on t",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/cr1437/Shizako\n2. Per un APK: scarica solo build dalla pagina Releases ufficiale e verifica la firma prima di installare.\n3. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n4. Prova in una cartella temporanea, mai direttamente nel progetto.\n5. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+      },
+      "action": {
+        "type": "INSTALL",
+        "task": "Prova Shizako in una cartella separata e confronta il risultato con l'obiettivo (APK Android).",
+        "estimatedTime": "30-60 minuti"
+      },
+      "sources": [
+        {
+          "title": "cr1437/Shizako — README",
+          "link": "https://github.com/cr1437/Shizako#readme"
         }
       ],
       "generatedBy": "regole"
@@ -2798,7 +2888,7 @@
         ]
       },
       "momentum": {
-        "starsNow": 122,
+        "starsNow": 125,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 9.9,
@@ -2807,10 +2897,10 @@
       "source": {
         "repo": "xuzhougeng/WispStudy",
         "url": "https://github.com/xuzhougeng/WispStudy",
-        "stars": 122,
+        "stars": 125,
         "forks": 15,
         "language": "Rust",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
@@ -2850,7 +2940,7 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 322,
+        "starsNow": 323,
         "delta7": 0,
         "velocityPerDay": 0.0,
         "score": 9.5,
@@ -2859,10 +2949,10 @@
       "source": {
         "repo": "Hebbian-Robotics/hflow",
         "url": "https://github.com/Hebbian-Robotics/hflow",
-        "stars": 322,
-        "forks": 180,
+        "stars": 323,
+        "forks": 183,
         "language": "Python",
-        "updated": "2026-12-26",
+        "updated": "2026-12-27",
         "license": "Apache-2.0"
       },
       "analysis": {
@@ -2890,121 +2980,11 @@
       "generatedBy": "regole"
     },
     {
-      "id": "ownpilot__ownpilot",
-      "name": "OwnPilot",
-      "originalName": "ownpilot/OwnPilot",
-      "title": "Ownpilot",
-      "summary": "Privacy-first personal AI assistant platform with autonomous agents, tool orchestration, and multi-provider support.",
-      "category": "automation",
-      "readiness": "evaluate",
-      "risk": {
-        "level": "MEDIUM",
-        "flags": [
-          "SUBPROCESS"
-        ]
-      },
-      "momentum": {
-        "starsNow": 444,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 6.9,
-        "faint": true
-      },
-      "source": {
-        "repo": "ownpilot/OwnPilot",
-        "url": "https://github.com/ownpilot/OwnPilot",
-        "stars": 444,
-        "forks": 68,
-        "language": "TypeScript",
-        "updated": "2026-12-26",
-        "license": "MIT"
-      },
-      "analysis": {
-        "what": "Privacy-first personal AI assistant platform with autonomous agents, tool orchestration, and multi-provider support.",
-        "how": "Scansione statica locale: SUBPROCESS",
-        "risks": "Da verificare: SUBPROCESS",
-        "verdict": "Da leggere prima a mano"
-      },
-      "skillDraft": {
-        "name": "ownpilot",
-        "description": "Privacy-first personal AI assistant platform with autonomous agents, tool orchestration, and multi-provider support.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/ownpilot/OwnPilot\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "EVALUATE",
-        "task": "Prova OwnPilot in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "ownpilot/OwnPilot — README",
-          "link": "https://github.com/ownpilot/OwnPilot#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "rocky-data__rocky",
-      "name": "rocky",
-      "originalName": "rocky-data/rocky",
-      "title": "Rocky",
-      "summary": "A SQL transformation engine that type-checks your whole pipeline and catches breaking changes before they run — branches, replay, column-level lineage, compile-time contracts, per-model cost. Adapters: Databricks, Snowflake, BigQuery, DuckDB. Single static Rust binary. Apache 2.0.",
-      "category": "automation",
-      "readiness": "watch",
-      "risk": {
-        "level": "HIGH",
-        "flags": [
-          "PIPE_SHELL",
-          "SECRET_EXFIL",
-          "HOME_WRITE"
-        ]
-      },
-      "momentum": {
-        "starsNow": 315,
-        "delta7": 0,
-        "velocityPerDay": 0.0,
-        "score": 6.7,
-        "faint": true
-      },
-      "source": {
-        "repo": "rocky-data/rocky",
-        "url": "https://github.com/rocky-data/rocky",
-        "stars": 315,
-        "forks": 21,
-        "language": "Rust",
-        "updated": "2026-12-26",
-        "license": "Apache-2.0"
-      },
-      "analysis": {
-        "what": "A SQL transformation engine that type-checks your whole pipeline and catches breaking changes before they run — branches, replay, column-level lineage, compile-time contracts, per-model cost. Adapters: Databricks, Snowflake, BigQuery, DuckDB. Single static Rust binary. Apache 2.0.",
-        "how": "Scansione statica locale: PIPE_SHELL, SECRET_EXFIL, HOME_WRITE",
-        "risks": "Pattern ad alto rischio: PIPE_SHELL, SECRET_EXFIL, HOME_WRITE",
-        "verdict": "Non installare senza revisione completa"
-      },
-      "skillDraft": {
-        "name": "rocky",
-        "description": "A SQL transformation engine that type-checks your whole pipeline and catches breaking changes before they run — branches, replay, column-level lineage, compile-",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/rocky-data/rocky\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
-      },
-      "action": {
-        "type": "MONITOR",
-        "task": "Prova rocky in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
-        "estimatedTime": "30-60 minuti"
-      },
-      "sources": [
-        {
-          "title": "rocky-data/rocky — README",
-          "link": "https://github.com/rocky-data/rocky#readme"
-        }
-      ],
-      "generatedBy": "regole"
-    },
-    {
-      "id": "parth-kinkar__openink",
-      "name": "openink",
-      "originalName": "Parth-Kinkar/openink",
-      "title": "Openink",
-      "summary": "Free, open-source handwriting and PDF annotation app for Android tablets: low-latency pressure ink, pages or an infinite canvas, no account needed.",
+      "id": "congee55__inkstone",
+      "name": "Inkstone",
+      "originalName": "Congee55/Inkstone",
+      "title": "Inkstone",
+      "summary": "砚记 Inkstone · Windows 本地笔记。离线可写，按需让 AI 智能体读资料、整理成文，授权写回。",
       "category": "research",
       "readiness": "evaluate",
       "risk": {
@@ -3012,93 +2992,93 @@
         "flags": []
       },
       "momentum": {
-        "starsNow": 20,
+        "starsNow": 18,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 5.6,
+        "score": 9.0,
         "faint": true
       },
       "source": {
-        "repo": "Parth-Kinkar/openink",
-        "url": "https://github.com/Parth-Kinkar/openink",
-        "stars": 20,
-        "forks": 4,
-        "language": "Kotlin",
-        "updated": "2026-12-26",
+        "repo": "Congee55/Inkstone",
+        "url": "https://github.com/Congee55/Inkstone",
+        "stars": 18,
+        "forks": 2,
+        "language": "JavaScript",
+        "updated": "2026-12-27",
         "license": "GPL-3.0"
       },
       "analysis": {
-        "what": "Free, open-source handwriting and PDF annotation app for Android tablets: low-latency pressure ink, pages or an infinite canvas, no account needed.",
+        "what": "砚记 Inkstone · Windows 本地笔记。离线可写，按需让 AI 智能体读资料、整理成文，授权写回。",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "openink",
-        "description": "Free, open-source handwriting and PDF annotation app for Android tablets: low-latency pressure ink, pages or an infinite canvas, no account needed.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/Parth-Kinkar/openink\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "inkstone",
+        "description": "砚记 Inkstone · Windows 本地笔记。离线可写，按需让 AI 智能体读资料、整理成文，授权写回。",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/Congee55/Inkstone\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "EVALUATE",
-        "task": "Prova openink in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "task": "Prova Inkstone in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "Parth-Kinkar/openink — README",
-          "link": "https://github.com/Parth-Kinkar/openink#readme"
+          "title": "Congee55/Inkstone — README",
+          "link": "https://github.com/Congee55/Inkstone#readme"
         }
       ],
       "generatedBy": "regole"
     },
     {
-      "id": "lpaiu-cs__osk-system",
-      "name": "osk-system",
-      "originalName": "lpaiu-cs/osk-system",
-      "title": "Osk System",
-      "summary": "Source-grounded MCP memory for AI agents. Local Markdown files compatible with Obsidian and Git.",
-      "category": "research",
+      "id": "artevisualenvivo__fabric-pipeline-express-7",
+      "name": "fabric-pipeline-express-7",
+      "originalName": "ArteVisualenVivo/fabric-pipeline-express-7",
+      "title": "Fabric Pipeline Express 7",
+      "summary": "Event-driven OneLake pipeline with automated Upsert merge and Python reporting",
+      "category": "automation",
       "readiness": "ready",
       "risk": {
         "level": "LOW",
         "flags": []
       },
       "momentum": {
-        "starsNow": 165,
+        "starsNow": 111,
         "delta7": 0,
         "velocityPerDay": 0.0,
-        "score": 5.3,
+        "score": 8.9,
         "faint": true
       },
       "source": {
-        "repo": "lpaiu-cs/osk-system",
-        "url": "https://github.com/lpaiu-cs/osk-system",
-        "stars": 165,
-        "forks": 21,
-        "language": "Python",
-        "updated": "2026-12-26",
+        "repo": "ArteVisualenVivo/fabric-pipeline-express-7",
+        "url": "https://github.com/ArteVisualenVivo/fabric-pipeline-express-7",
+        "stars": 111,
+        "forks": 0,
+        "language": "TypeScript",
+        "updated": "2026-12-27",
         "license": "MIT"
       },
       "analysis": {
-        "what": "Source-grounded MCP memory for AI agents. Local Markdown files compatible with Obsidian and Git.",
+        "what": "Event-driven OneLake pipeline with automated Upsert merge and Python reporting",
         "how": "Scansione statica locale: nessun pattern rischioso rilevato",
         "risks": "nessun rischio evidente dagli scanner statici",
         "verdict": "Provabile con cautela"
       },
       "skillDraft": {
-        "name": "osk-system",
-        "description": "Source-grounded MCP memory for AI agents. Local Markdown files compatible with Obsidian and Git.",
-        "body": "1. Apri la repo e leggi README e codice: https://github.com/lpaiu-cs/osk-system\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
+        "name": "fabric-pipeline-express-7",
+        "description": "Event-driven OneLake pipeline with automated Upsert merge and Python reporting",
+        "body": "1. Apri la repo e leggi README e codice: https://github.com/ArteVisualenVivo/fabric-pipeline-express-7\n2. Verifica licenza, ultimo aggiornamento e attività (issue/PR recenti).\n3. Prova in una cartella temporanea, mai direttamente nel progetto.\n4. Confronta la bozza SKILL.md qui sotto con le istruzioni originali della repo."
       },
       "action": {
         "type": "INSTALL",
-        "task": "Prova osk-system in una cartella separata e confronta il risultato con l'obiettivo (Ricerca & Contenuti).",
+        "task": "Prova fabric-pipeline-express-7 in una cartella separata e confronta il risultato con l'obiettivo (Automazione & Dati).",
         "estimatedTime": "30-60 minuti"
       },
       "sources": [
         {
-          "title": "lpaiu-cs/osk-system — README",
-          "link": "https://github.com/lpaiu-cs/osk-system#readme"
+          "title": "ArteVisualenVivo/fabric-pipeline-express-7 — README",
+          "link": "https://github.com/ArteVisualenVivo/fabric-pipeline-express-7#readme"
         }
       ],
       "generatedBy": "regole"
