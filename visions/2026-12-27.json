@@ -1,0 +1,498 @@
+{
+ "date": "2026-12-27",
+ "generated_by": "regole",
+ "visions": [
+  {
+   "headline": "reasoning: accelerazione netta (2007 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'reasoning' ha 2007 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 2007 recenti, 0 precedenti, 2007 in 90 giorni, 5 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing' (arxiv-cs-ro)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 2007 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1405 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~1405 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'reasoning': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 2007 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
+    "kind": "programma",
+    "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
+    "why_now": "Momentum +100 su 2007 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing; CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "reasoning",
+   "sources": [
+    {
+     "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+     "link": "https://arxiv.org/abs/2612.40565",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act",
+     "link": "https://arxiv.org/abs/2611.37495",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+     "link": "https://arxiv.org/abs/2612.40532",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+     "link": "https://arxiv.org/abs/2612.40646",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning",
+     "link": "https://arxiv.org/abs/2612.40394",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+     "link": "https://arxiv.org/abs/2612.41432",
+     "source": "arxiv-cs-ai"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 2007,
+    "previous": 0,
+    "evidence_30": 1389
+   }
+  },
+  {
+   "headline": "automation: accelerazione netta (169 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'automation' ha 169 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 169 recenti, 0 precedenti, 169 in 90 giorni, 4 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming' (arxiv-cs-ro)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 169 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~118 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~118 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'automation': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 169 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'automation': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
+    "kind": "programma",
+    "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
+    "why_now": "Momentum +100 su 169 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming; Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "automation",
+   "sources": [
+    {
+     "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+     "link": "https://arxiv.org/abs/2612.40286",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+     "link": "https://arxiv.org/abs/2612.40648",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Map-Distribution Mixture-of-Experts for Multi-Agent Pathfinding",
+     "link": "https://arxiv.org/abs/2610.25991",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Safe Automated Research",
+     "link": "https://arxiv.org/abs/2612.39815",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "ClawFund: An OpenClaw Funding Researcher & Tracker",
+     "link": "https://dev.to/nadinev/clawfund-an-openclaw-funding-researcher-tracker-40j5",
+     "source": "dev.to"
+    },
+    {
+     "title": "Automating WooCommerce Lead Alerts with n8n, Webhooks & WhatsApp",
+     "link": "https://dev.to/iamitgandhi/automating-woocommerce-lead-alerts-with-n8n-webhooks-whatsapp-15p3",
+     "source": "dev.to"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 169,
+    "previous": 0,
+    "evidence_30": 117
+   }
+  },
+  {
+   "headline": "automation: accelerazione netta (11 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'automation' ha 11 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 11 recenti, 0 precedenti, 11 in 90 giorni, 3 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Tariffs, war and automation: A visual look at 2026 supply chains' (supplychaindive)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 11 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~8 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~8 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'automation': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 11 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per gestire 'automation' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
+    "kind": "programma",
+    "target": "PMI manifatturiere/logistiche con processi ancora manuali",
+    "why_now": "Momentum +100 su 11 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Tariffs, war and automation: A visual look at 2026 supply chains; UNFI brings full-case automation online at Illinois site.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "automation",
+   "sources": [
+    {
+     "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+     "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "UNFI brings full-case automation online at Illinois site",
+     "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness",
+     "link": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "FabianoSeara/yard-control-system-agent-QA (10 stelle GitHub)",
+     "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
+     "source": "github"
+    },
+    {
+     "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+     "link": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How goods-to-person automation helps distributors increase throughput without adding space",
+     "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+     "source": "supplychaindive"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 11,
+    "previous": 0,
+    "evidence_30": 8
+   }
+  },
+  {
+   "headline": "tariff: accelerazione netta (6 ora, 0 prima)",
+   "facts": [
+    "In parole semplici: 'tariff' ha 6 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 6 recenti, 0 precedenti, 6 in 90 giorni, 2 fonti distinte.",
+    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Tariffs, war and automation: A visual look at 2026 supply chains' (supplychaindive)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'tariff' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 0 a 6 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~4 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~4 nuove evidenze su 'tariff' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'tariff': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 6 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "Programma Windows per gestire 'tariff' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
+    "kind": "programma",
+    "target": "PMI manifatturiere/logistiche con processi ancora manuali",
+    "why_now": "Momentum +100 su 6 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Tariffs, war and automation: A visual look at 2026 supply chains; Court paves path for $30B of additional tariff refunds.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
+    "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'tariff' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
+    "generated_by": "regole"
+   },
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "tariff",
+   "sources": [
+    {
+     "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+     "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Court paves path for $30B of additional tariff refunds",
+     "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+     "link": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "US concludes tariff agreement talks with Vietnam, India",
+     "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "BMW to pay almost $24M for tariff evasion allegations",
+     "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Paper, plastic groups respond to new tariff proposal",
+     "link": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+     "source": "supplychaindive"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 6,
+    "previous": 0,
+    "evidence_30": 5
+   }
+  },
+  {
+   "headline": "training load: accelerazione netta (26 ora, 1 prima)",
+   "facts": [
+    "In parole semplici: 'training load' ha 26 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 26 recenti, 1 precedenti, 27 in 90 giorni, 2 fonti distinte.",
+    "Momentum +93 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages' (dev.to)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'training load' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 1 a 26 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~18 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~18 nuove evidenze su 'training load' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'training load': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 27 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "App per chi segue 'training load' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "kind": "app",
+    "target": "runner e sportivi amatoriali attenti ai dati",
+    "why_now": "Momentum +93 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages; Building Halley Fit: an AI strength coach that only changes what you allow.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'training load'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "generated_by": "regole"
+   },
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "training load",
+   "sources": [
+    {
+     "title": "Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages",
+     "link": "https://dev.to/overloadlab/building-a-zero-backend-1rm-tdee-and-weekly-sets-calculator-on-cloudflare-pages-3dnp",
+     "source": "dev.to"
+    },
+    {
+     "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
+     "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
+     "source": "dev.to"
+    },
+    {
+     "title": "A round timer that does not drift: end times, not setInterval counting",
+     "link": "https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e",
+     "source": "dev.to"
+    },
+    {
+     "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
+     "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
+     "source": "dev.to"
+    },
+    {
+     "title": "Exact Barbell Plate Loading in JavaScript: Why Greedy Fails and Dynamic Programming Works",
+     "link": "https://dev.to/yimubuilder/exact-barbell-plate-loading-in-javascript-why-greedy-fails-and-dynamic-programming-works-1ei8",
+     "source": "dev.to"
+    },
+    {
+     "title": "Stuck at the same weight for three weeks? A deload week you can run from one spreadsheet",
+     "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
+     "source": "dev.to"
+    }
+   ],
+   "baseline": {
+    "momentum": 93,
+    "recent": 26,
+    "previous": 1,
+    "evidence_30": 20
+   }
+  },
+  {
+   "headline": "running shoe: crescita moderata (26 ora, 12 prima)",
+   "facts": [
+    "In parole semplici: 'running shoe' ha 26 evidenze negli ultimi 45 giorni contro 12 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 26 recenti, 12 precedenti, 38 in 90 giorni, 2 fonti distinte.",
+    "Momentum +37 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Your first two weeks of running in the heat' (dev.to)."
+   ],
+   "hypotheses": [
+    "PRO: se il ritmo attuale regge, 'running shoe' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 12 a 26 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~18 nuove evidenze da fonti diverse dalle attuali."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Entro 14 giorni arrivano almeno ~18 nuove evidenze su 'running shoe' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+    },
+    {
+     "label": "Cresce piano",
+     "text": "Le evidenze continuano ma senza accelerare: resta un tema di nicchia, da prototipo a basso costo."
+    },
+    {
+     "label": "Si sgonfia",
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'running shoe': era un picco, non una direzione."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Limiti: conteggi su 38 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "generated_by": "regole",
+   "opportunity": {
+    "idea": "App per chi segue 'running shoe' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "kind": "app",
+    "target": "runner e sportivi amatoriali attenti ai dati",
+    "why_now": "Momentum +37 su 38 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Your first two weeks of running in the heat; The best time of day to run in Ho Chi Minh City, month by month.",
+    "difficulty": 3,
+    "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'running shoe'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "generated_by": "regole"
+   },
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "running shoe",
+   "sources": [
+    {
+     "title": "Your first two weeks of running in the heat",
+     "link": "https://dev.to/heatbot/your-first-two-weeks-of-running-in-the-heat-4ej2",
+     "source": "dev.to"
+    },
+    {
+     "title": "The best time of day to run in Ho Chi Minh City, month by month",
+     "link": "https://dev.to/heatbot/the-best-time-of-day-to-run-in-ho-chi-minh-city-month-by-month-33i4",
+     "source": "dev.to"
+    },
+    {
+     "title": "How to mute walks and tag commutes on Strava automatically, for free",
+     "link": "https://dev.to/heatbot/how-to-mute-walks-and-tag-commutes-on-strava-automatically-for-free-5ol",
+     "source": "dev.to"
+    },
+    {
+     "title": "Why humid runs feel so hard: dew point, WBGT and heat-adjusted pace",
+     "link": "https://dev.to/heatbot/why-humid-runs-feel-so-hard-dew-point-wbgt-and-heat-adjusted-pace-4pba",
+     "source": "dev.to"
+    },
+    {
+     "title": "Strava weather apps compared (2026): Klimat, Strautomator, ActivityFix and Solaro HeatBot",
+     "link": "https://dev.to/heatbot/strava-weather-apps-compared-2026-klimat-strautomator-activityfix-and-solaro-heatbot-e9b",
+     "source": "dev.to"
+    },
+    {
+     "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
+     "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
+     "source": "dev.to"
+    }
+   ],
+   "baseline": {
+    "momentum": 37,
+    "recent": 26,
+    "previous": 12,
+    "evidence_30": 15
+   }
+  }
+ ]
+}

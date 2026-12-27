@@ -2,7 +2,7 @@
  "sector_id": "ai-tech",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 3919,
+ "items_scanned": 3921,
  "items": [
   {
    "topic": "reasoning",
@@ -46,11 +46,10 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 732,
-   "previous_count": 657,
-   "momentum": 5,
+   "recent_count": 719,
+   "previous_count": 670,
+   "momentum": 4,
    "history30": [
-    0,
     0,
     96,
     127,
@@ -68,8 +67,8 @@
     0,
     26,
     130,
-    59,
-    49,
+    60,
+    48,
     57,
     11,
     0,
@@ -79,15 +78,16 @@
     62,
     50,
     0,
+    0,
     0
    ],
-   "delta7": 55,
+   "delta7": -23,
    "duplicates_removed": 180,
    "score_status": "ok"
   },
   {
    "topic": "agentic",
-   "evidence_count": 975,
+   "evidence_count": 970,
    "sources": [
     {
      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
@@ -127,11 +127,10 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 524,
-   "previous_count": 451,
-   "momentum": 7,
+   "recent_count": 509,
+   "previous_count": 461,
+   "momentum": 5,
    "history30": [
-    1,
     0,
     47,
     73,
@@ -144,12 +143,12 @@
     61,
     29,
     25,
-    28,
-    8,
+    29,
+    7,
     0,
     17,
-    58,
-    33,
+    59,
+    32,
     41,
     27,
     7,
@@ -157,12 +156,13 @@
     23,
     68,
     38,
-    40,
-    34,
+    41,
+    33,
+    0,
     0,
     0
    ],
-   "delta7": 20,
+   "delta7": -9,
    "duplicates_removed": 110,
    "score_status": "ok"
   },
@@ -208,11 +208,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 365,
-   "previous_count": 382,
-   "momentum": -2,
+   "recent_count": 361,
+   "previous_count": 386,
+   "momentum": -3,
    "history30": [
-    0,
     0,
     57,
     70,
@@ -241,9 +240,10 @@
     25,
     32,
     0,
+    0,
     0
    ],
-   "delta7": 13,
+   "delta7": -9,
    "duplicates_removed": 104,
    "score_status": "ok"
   },
@@ -289,11 +289,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 283,
-   "previous_count": 233,
-   "momentum": 10,
+   "recent_count": 279,
+   "previous_count": 237,
+   "momentum": 8,
    "history30": [
-    0,
     0,
     27,
     53,
@@ -322,15 +321,16 @@
     22,
     17,
     0,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": -15,
    "duplicates_removed": 58,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 325,
+   "evidence_count": 331,
    "sources": [
     {
      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
@@ -370,11 +370,10 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 148,
-   "previous_count": 177,
-   "momentum": -9,
+   "recent_count": 156,
+   "previous_count": 175,
+   "momentum": -6,
    "history30": [
-    2,
     0,
     6,
     7,
@@ -393,7 +392,7 @@
     1,
     12,
     7,
-    4,
+    5,
     2,
     3,
     1,
@@ -403,15 +402,16 @@
     7,
     1,
     0,
+    0,
     0
    ],
-   "delta7": -13,
+   "delta7": -15,
    "duplicates_removed": 9,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 260,
+   "evidence_count": 259,
    "sources": [
     {
      "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
@@ -451,11 +451,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 122,
-   "previous_count": 138,
-   "momentum": -6,
+   "recent_count": 114,
+   "previous_count": 145,
+   "momentum": -12,
    "history30": [
-    0,
     0,
     19,
     27,
@@ -481,18 +480,19 @@
     4,
     25,
     13,
-    6,
-    8,
+    7,
+    7,
+    0,
     0,
     0
    ],
-   "delta7": 8,
+   "delta7": 4,
    "duplicates_removed": 82,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 241,
+   "evidence_count": 245,
    "sources": [
     {
      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
@@ -532,11 +532,10 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 119,
-   "previous_count": 122,
-   "momentum": -1,
+   "recent_count": 120,
+   "previous_count": 125,
+   "momentum": -2,
    "history30": [
-    0,
     0,
     13,
     20,
@@ -553,7 +552,7 @@
     2,
     0,
     12,
-    16,
+    17,
     11,
     10,
     9,
@@ -565,9 +564,10 @@
     4,
     7,
     0,
+    0,
     0
    ],
-   "delta7": -20,
+   "delta7": -21,
    "duplicates_removed": 61,
    "score_status": "ok"
   },
@@ -618,7 +618,6 @@
    "momentum": -17,
    "history30": [
     0,
-    0,
     11,
     14,
     10,
@@ -645,6 +644,7 @@
     6,
     8,
     2,
+    0,
     0,
     0
    ],
@@ -687,18 +687,17 @@
      "published": 1798152514
     },
     {
-     "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
-     "link": "https://arxiv.org/abs/2612.38810",
-     "source": "arxiv-cs-ai",
-     "published": 1798088400
+     "title": "Automating WooCommerce Lead Alerts with n8n, Webhooks & WhatsApp",
+     "link": "https://dev.to/iamitgandhi/automating-woocommerce-lead-alerts-with-n8n-webhooks-whatsapp-15p3",
+     "source": "dev.to",
+     "published": 1798095808
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 69,
-   "previous_count": 48,
-   "momentum": 18,
+   "recent_count": 71,
+   "previous_count": 46,
+   "momentum": 21,
    "history30": [
-    0,
     0,
     5,
     6,
@@ -718,18 +717,19 @@
     12,
     7,
     3,
-    5,
+    6,
     0,
     1,
     5,
     15,
     5,
-    4,
     5,
+    5,
+    0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": -4,
    "duplicates_removed": 11,
    "score_status": "ok"
   },
@@ -775,13 +775,12 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 13,
-   "previous_count": 15,
-   "momentum": -7,
+   "recent_count": 11,
+   "previous_count": 17,
+   "momentum": -21,
    "history30": [
     1,
     1,
-    0,
     1,
     0,
     3,
@@ -808,6 +807,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "delta7": 1,

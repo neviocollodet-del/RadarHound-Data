@@ -2,7 +2,7 @@
  "sector_id": "ai-tech",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 5497,
+ "items_scanned": 5502,
  "items": [
   {
    "topic": "reasoning",
@@ -51,7 +51,6 @@
    "momentum": 100,
    "history30": [
     0,
-    0,
     96,
     127,
     76,
@@ -68,8 +67,8 @@
     0,
     26,
     130,
-    59,
-    49,
+    60,
+    48,
     57,
     11,
     0,
@@ -79,15 +78,16 @@
     62,
     50,
     0,
+    0,
     0
    ],
-   "delta7": 55,
+   "delta7": -23,
    "duplicates_removed": 205,
    "score_status": "ok"
   },
   {
    "topic": "agentic",
-   "evidence_count": 1834,
+   "evidence_count": 1830,
    "sources": [
     {
      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
@@ -127,11 +127,10 @@
     }
    ],
    "independent_source_labels": 7,
-   "recent_count": 1411,
-   "previous_count": 423,
+   "recent_count": 1408,
+   "previous_count": 422,
    "momentum": 54,
    "history30": [
-    1,
     0,
     47,
     73,
@@ -144,12 +143,12 @@
     61,
     29,
     25,
-    28,
-    8,
+    29,
+    7,
     0,
     17,
-    58,
-    33,
+    59,
+    32,
     41,
     27,
     7,
@@ -157,12 +156,13 @@
     23,
     68,
     38,
-    40,
-    34,
+    41,
+    33,
+    0,
     0,
     0
    ],
-   "delta7": 20,
+   "delta7": -9,
    "duplicates_removed": 123,
    "score_status": "ok"
   },
@@ -213,7 +213,6 @@
    "momentum": 93,
    "history30": [
     0,
-    0,
     57,
     70,
     48,
@@ -241,15 +240,16 @@
     25,
     32,
     0,
+    0,
     0
    ],
-   "delta7": 13,
+   "delta7": -9,
    "duplicates_removed": 123,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 903,
+   "evidence_count": 906,
    "sources": [
     {
      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
@@ -290,10 +290,9 @@
    ],
    "independent_source_labels": 6,
    "recent_count": 493,
-   "previous_count": 410,
+   "previous_count": 413,
    "momentum": 9,
    "history30": [
-    2,
     0,
     6,
     7,
@@ -312,7 +311,7 @@
     1,
     12,
     7,
-    4,
+    5,
     2,
     3,
     1,
@@ -322,9 +321,10 @@
     7,
     1,
     0,
+    0,
     0
    ],
-   "delta7": -13,
+   "delta7": -15,
    "duplicates_removed": 9,
    "score_status": "ok"
   },
@@ -370,11 +370,10 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 778,
-   "previous_count": 25,
-   "momentum": 94,
+   "recent_count": 775,
+   "previous_count": 28,
+   "momentum": 93,
    "history30": [
-    0,
     0,
     27,
     53,
@@ -403,15 +402,16 @@
     22,
     17,
     0,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": -15,
    "duplicates_removed": 72,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 443,
+   "evidence_count": 446,
    "sources": [
     {
      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
@@ -451,11 +451,10 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 359,
-   "previous_count": 84,
+   "recent_count": 361,
+   "previous_count": 85,
    "momentum": 62,
    "history30": [
-    0,
     0,
     13,
     20,
@@ -472,7 +471,7 @@
     2,
     0,
     12,
-    16,
+    17,
     11,
     10,
     9,
@@ -484,15 +483,16 @@
     4,
     7,
     0,
+    0,
     0
    ],
-   "delta7": -20,
+   "delta7": -21,
    "duplicates_removed": 76,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 363,
+   "evidence_count": 362,
    "sources": [
     {
      "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
@@ -532,11 +532,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 332,
+   "recent_count": 331,
    "previous_count": 31,
    "momentum": 83,
    "history30": [
-    0,
     0,
     19,
     27,
@@ -562,18 +561,19 @@
     4,
     25,
     13,
-    6,
-    8,
+    7,
+    7,
+    0,
     0,
     0
    ],
-   "delta7": 8,
+   "delta7": 4,
    "duplicates_removed": 90,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 167,
+   "evidence_count": 169,
    "sources": [
     {
      "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
@@ -606,18 +606,17 @@
      "published": 1798152514
     },
     {
-     "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
-     "link": "https://arxiv.org/abs/2612.38810",
-     "source": "arxiv-cs-ai",
-     "published": 1798088400
+     "title": "Automating WooCommerce Lead Alerts with n8n, Webhooks & WhatsApp",
+     "link": "https://dev.to/iamitgandhi/automating-woocommerce-lead-alerts-with-n8n-webhooks-whatsapp-15p3",
+     "source": "dev.to",
+     "published": 1798095808
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 167,
+   "recent_count": 169,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    0,
     0,
     5,
     6,
@@ -637,18 +636,19 @@
     12,
     7,
     3,
-    5,
+    6,
     0,
     1,
     5,
     15,
     5,
-    4,
     5,
+    5,
+    0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": -4,
    "duplicates_removed": 13,
    "score_status": "ok"
   },
@@ -699,7 +699,6 @@
    "momentum": 100,
    "history30": [
     0,
-    0,
     11,
     14,
     10,
@@ -727,6 +726,7 @@
     8,
     2,
     0,
+    0,
     0
    ],
    "delta7": 0,
@@ -735,7 +735,7 @@
   },
   {
    "topic": "open-source model",
-   "evidence_count": 50,
+   "evidence_count": 52,
    "sources": [
     {
      "title": "Replying to a comment is much harder now 😖",
@@ -775,13 +775,12 @@
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 33,
-   "previous_count": 17,
-   "momentum": 32,
+   "recent_count": 34,
+   "previous_count": 18,
+   "momentum": 31,
    "history30": [
     1,
     1,
-    0,
     1,
     0,
     3,
@@ -808,6 +807,7 @@
     0,
     1,
     1,
+    0,
     0
    ],
    "delta7": 1,

@@ -1,5 +1,5 @@
 {
- "updated": 1798282800,
+ "updated": 1798369887,
  "sources": {
   "arxiv-cs-ai": {
    "nuovi": 0,
@@ -45,24 +45,33 @@
    "letti": 20
   },
   "github:robotics": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
   "github:supply-chain": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
   "github:logistics": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:warehouse": {
+   "nuovi": 0,
+   "letti": 20
+  },
+  "github:wearable": {
+   "nuovi": 3,
+   "letti": 20
+  },
+  "github:smartwatch": {
+   "nuovi": 2,
+   "letti": 20
+  },
+  "github:running": {
    "nuovi": 1,
    "letti": 20
   },
-  "github:wearable": "errore: HTTP Error 403: rate limit exceeded",
-  "github:smartwatch": "errore: HTTP Error 403: rate limit exceeded",
-  "github:running": "errore: HTTP Error 403: rate limit exceeded",
   "arxiv-api:cs.AI": {
    "nuovi": 0,
    "letti": 50
@@ -80,7 +89,7 @@
    "letti": 50
   },
   "devto:ai": {
-   "nuovi": 3,
+   "nuovi": 0,
    "letti": 20
   },
   "devto:llm": {
@@ -100,7 +109,7 @@
    "letti": 20
   },
   "devto:fitness": {
-   "nuovi": 0,
+   "nuovi": 6,
    "letti": 20
   },
   "devto:running": {
@@ -112,8 +121,8 @@
    "letti": 1
   },
   "hackernews": {
-   "ok": 51,
-   "errori": 9
+   "ok": 60,
+   "errori": 0
   },
   "visioni": {
    "gemini": 0,

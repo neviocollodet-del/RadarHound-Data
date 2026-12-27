@@ -2,12 +2,18 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 123,
+ "items_scanned": 135,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 156,
+   "evidence_count": 159,
    "sources": [
+    {
+     "title": "Het-Bhavsar/loop0 (506 stelle GitHub)",
+     "link": "https://github.com/Het-Bhavsar/loop0",
+     "source": "github",
+     "published": 1798146114
+    },
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
      "link": "https://dev.to/pudir/ray-ban-meta-gen-3-vs-ray-ban-meta-audio-vs-oura-ring-5-ai-wearables-compared-for-2027-460a",
@@ -21,6 +27,12 @@
      "published": 1797235920
     },
     {
+     "title": "hyeok-yoo/openlens-glasses (6 stelle GitHub)",
+     "link": "https://github.com/hyeok-yoo/openlens-glasses",
+     "source": "github",
+     "published": 1797172605
+    },
+    {
      "title": "Decoding of visual image categories with time-domain fNIRS",
      "link": "https://arxiv.org/abs/2612.20661v1",
      "source": "arxiv-api",
@@ -31,26 +43,13 @@
      "link": "https://github.com/leemingynng-create/yuyin",
      "source": "github",
      "published": 1796800703
-    },
-    {
-     "title": "G4bri3lYang/watch-bridge (4 stelle GitHub)",
-     "link": "https://github.com/G4bri3lYang/watch-bridge",
-     "source": "github",
-     "published": 1796184845
-    },
-    {
-     "title": "MuseAiBot/MuseAi-Glasses (19 stelle GitHub)",
-     "link": "https://github.com/MuseAiBot/MuseAi-Glasses",
-     "source": "github",
-     "published": 1796100397
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 90,
+   "recent_count": 93,
    "previous_count": 66,
-   "momentum": 15,
+   "momentum": 17,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -66,7 +65,7 @@
     0,
     0,
     0,
-    2,
+    3,
     0,
     0,
     0,
@@ -77,18 +76,25 @@
     0,
     0,
     0,
+    1,
     0,
     0,
     0
    ],
-   "delta7": -3,
+   "delta7": 0,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 58,
+   "evidence_count": 60,
    "sources": [
+    {
+     "title": "ArtBombs/GBW-Emulator (6 stelle GitHub)",
+     "link": "https://github.com/ArtBombs/GBW-Emulator",
+     "source": "github",
+     "published": 1798137673
+    },
     {
      "title": "avilabss/bitty.cool (24 stelle GitHub)",
      "link": "https://github.com/avilabss/bitty.cool",
@@ -118,20 +124,13 @@
      "link": "https://github.com/ibennani/wear-os-watch-builder",
      "source": "github",
      "published": 1795910922
-    },
-    {
-     "title": "ste1lifex/PROTORIG-ES (4 stelle GitHub)",
-     "link": "https://github.com/ste1lifex/PROTORIG-ES",
-     "source": "github",
-     "published": 1795249613
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 35,
+   "recent_count": 37,
    "previous_count": 23,
-   "momentum": 21,
+   "momentum": 23,
    "history30": [
-    0,
     1,
     0,
     1,
@@ -158,11 +157,12 @@
     0,
     0,
     0,
+    1,
     0,
     0,
     0
    ],
-   "delta7": -1,
+   "delta7": 0,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -219,7 +219,7 @@
   },
   {
    "topic": "running shoe",
-   "evidence_count": 41,
+   "evidence_count": 44,
    "sources": [
     {
      "title": "Your first two weeks of running in the heat",
@@ -258,12 +258,11 @@
      "published": 1797917648
     }
    ],
-   "independent_source_labels": 2,
-   "recent_count": 41,
-   "previous_count": 0,
-   "momentum": 100,
+   "independent_source_labels": 3,
+   "recent_count": 42,
+   "previous_count": 2,
+   "momentum": 91,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -275,7 +274,7 @@
     1,
     0,
     0,
-    1,
+    2,
     1,
     1,
     0,
@@ -292,16 +291,23 @@
     5,
     0,
     0,
+    0,
     0
    ],
-   "delta7": 4,
+   "delta7": 5,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "training load",
-   "evidence_count": 26,
+   "evidence_count": 32,
    "sources": [
+    {
+     "title": "Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages",
+     "link": "https://dev.to/overloadlab/building-a-zero-backend-1rm-tdee-and-weekly-sets-calculator-on-cloudflare-pages-3dnp",
+     "source": "dev.to",
+     "published": 1798299635
+    },
     {
      "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
      "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
@@ -331,26 +337,19 @@
      "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
      "source": "dev.to",
      "published": 1797626672
-    },
-    {
-     "title": "I built a free offline interval timer that needs no account (Tabata, HIIT, EMOM)",
-     "link": "https://dev.to/li_luo_27d57e013b52e2cc4e/i-built-a-free-offline-interval-timer-that-needs-no-account-tabata-hiit-emom-1ff9",
-     "source": "dev.to",
-     "published": 1797433403
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 21,
+   "recent_count": 27,
    "previous_count": 5,
-   "momentum": 62,
+   "momentum": 69,
    "history30": [
+    0,
+    1,
+    0,
     2,
     0,
     0,
-    1,
-    1,
-    0,
-    0,
     0,
     0,
     0,
@@ -359,12 +358,12 @@
     0,
     1,
     0,
-    3,
-    0,
+    4,
     0,
     0,
     1,
-    0,
+    2,
+    1,
     1,
     3,
     1,
@@ -373,9 +372,10 @@
     0,
     0,
     0,
+    1,
     0
    ],
-   "delta7": -4,
+   "delta7": -8,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -425,7 +425,6 @@
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    0,
     1,
     0,
     0,
@@ -454,9 +453,10 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "delta7": -2,
+   "delta7": 0,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -541,8 +541,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
