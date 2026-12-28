@@ -2,17 +2,29 @@
  "sector_id": "sport",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 53,
+ "items_scanned": 54,
  "items": [
   {
    "topic": "training load",
    "evidence_count": 20,
    "sources": [
     {
+     "title": "How the DOTS powerlifting score actually works (with the maths)",
+     "link": "https://dev.to/sagheer_muhammad/how-the-dots-powerlifting-score-actually-works-with-the-maths-hb2",
+     "source": "dev.to",
+     "published": 1798461732
+    },
+    {
      "title": "Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages",
      "link": "https://dev.to/overloadlab/building-a-zero-backend-1rm-tdee-and-weekly-sets-calculator-on-cloudflare-pages-3dnp",
      "source": "dev.to",
      "published": 1798299635
+    },
+    {
+     "title": "Your Biggest Muscle Is Asleep in Your Office Chair",
+     "link": "https://dev.to/sergheipogor/your-biggest-muscle-is-asleep-in-your-office-chair-2dkn",
+     "source": "dev.to",
+     "published": 1798098477
     },
     {
      "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
@@ -31,26 +43,13 @@
      "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
      "source": "dev.to",
      "published": 1797681638
-    },
-    {
-     "title": "Exact Barbell Plate Loading in JavaScript: Why Greedy Fails and Dynamic Programming Works",
-     "link": "https://dev.to/yimubuilder/exact-barbell-plate-loading-in-javascript-why-greedy-fails-and-dynamic-programming-works-1ei8",
-     "source": "dev.to",
-     "published": 1797680646
-    },
-    {
-     "title": "Stuck at the same weight for three weeks? A deload week you can run from one spreadsheet",
-     "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
-     "source": "dev.to",
-     "published": 1797626672
     }
    ],
    "independent_source_labels": 1,
-   "recent_count": 14,
-   "previous_count": 6,
+   "recent_count": 12,
+   "previous_count": 8,
    "momentum": null,
    "history30": [
-    0,
     1,
     0,
     2,
@@ -63,25 +62,26 @@
     0,
     0,
     1,
-    0,
     4,
     0,
     0,
+    0,
     1,
     2,
     1,
-    1,
     3,
     1,
+    1,
     0,
     0,
+    1,
     0,
     0,
-    0,
+    1,
     1,
     0
    ],
-   "delta7": -8,
+   "delta7": -6,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
@@ -135,9 +135,8 @@
     0,
     0,
     0,
-    0,
-    0,
-    2,
+    1,
+    1,
     0,
     1,
     0,
@@ -160,9 +159,10 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "delta7": 5,
+   "delta7": 4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -208,26 +208,15 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 6,
-   "previous_count": 7,
-   "momentum": -8,
+   "recent_count": 5,
+   "previous_count": 8,
+   "momentum": -23,
    "history30": [
     0,
-    0,
     1,
-    1,
+    2,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    3,
     0,
     0,
     0,
@@ -236,9 +225,20 @@
     0,
     0,
     0,
+    1,
+    2,
+    0,
+    0,
     0,
     0,
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0
@@ -249,7 +249,7 @@
   },
   {
    "topic": "smartwatch",
-   "evidence_count": 11,
+   "evidence_count": 12,
    "sources": [
     {
      "title": "ArtBombs/GBW-Emulator (6 stelle GitHub)",
@@ -270,6 +270,12 @@
      "published": 1797086550
     },
     {
+     "title": "kazikate/K-Share (6 stelle GitHub)",
+     "link": "https://github.com/kazikate/K-Share",
+     "source": "github",
+     "published": 1796797158
+    },
+    {
      "title": "adsonlima98/controle-remoto-spotify (4 stelle GitHub)",
      "link": "https://github.com/adsonlima98/controle-remoto-spotify",
      "source": "github",
@@ -280,20 +286,13 @@
      "link": "https://github.com/sidevesh/pebble-wear",
      "source": "github",
      "published": 1796047828
-    },
-    {
-     "title": "ibennani/wear-os-watch-builder (4 stelle GitHub)",
-     "link": "https://github.com/ibennani/wear-os-watch-builder",
-     "source": "github",
-     "published": 1795910922
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 4,
-   "previous_count": 7,
-   "momentum": -27,
+   "recent_count": 3,
+   "previous_count": 9,
+   "momentum": -50,
    "history30": [
-    1,
     0,
     1,
     0,
@@ -303,7 +302,7 @@
     0,
     1,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -320,6 +319,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -368,7 +368,6 @@
    "previous_count": 3,
    "momentum": -20,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -384,6 +383,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -421,8 +421,8 @@
    "history30": [
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

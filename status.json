@@ -1,5 +1,5 @@
 {
- "updated": 1798369887,
+ "updated": 1798463543,
  "sources": {
   "arxiv-cs-ai": {
    "nuovi": 0,
@@ -41,15 +41,15 @@
    "letti": 20
   },
   "github:llm": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:robotics": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:supply-chain": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:logistics": {
@@ -57,15 +57,15 @@
    "letti": 20
   },
   "github:warehouse": {
-   "nuovi": 0,
+   "nuovi": 2,
    "letti": 20
   },
   "github:wearable": {
-   "nuovi": 3,
+   "nuovi": 1,
    "letti": 20
   },
   "github:smartwatch": {
-   "nuovi": 2,
+   "nuovi": 1,
    "letti": 20
   },
   "github:running": {
@@ -89,7 +89,7 @@
    "letti": 50
   },
   "devto:ai": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
   "devto:llm": {
@@ -105,11 +105,11 @@
    "letti": 20
   },
   "devto:productivity": {
-   "nuovi": 1,
+   "nuovi": 2,
    "letti": 20
   },
   "devto:fitness": {
-   "nuovi": 6,
+   "nuovi": 2,
    "letti": 20
   },
   "devto:running": {

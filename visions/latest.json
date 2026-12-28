@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "generated_by": "regole",
  "visions": [
   {
@@ -85,22 +85,22 @@
    }
   },
   {
-   "headline": "automation: accelerazione netta (169 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (171 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'automation' ha 169 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 169 recenti, 0 precedenti, 169 in 90 giorni, 4 fonti distinte.",
+    "In parole semplici: 'automation' ha 171 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 171 recenti, 0 precedenti, 171 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming' (arxiv-cs-ro)."
+    "Un segnale concreto tra le fonti: 'Reply to Every New Lead in 60 Seconds: Instant Email Auto-Replies with n8n (No Code)' (dev.to)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 169 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~118 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 171 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~120 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~118 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~120 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 169 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 171 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'automation': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 169 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming; Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth.",
+    "why_now": "Momentum +100 su 171 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Reply to Every New Lead in 60 Seconds: Instant Email Auto-Replies with n8n (No Code); Zapier to n8n Migration Cost: 2026 Self-Hosted Setup Guide.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -128,6 +128,16 @@
    "sector_name": "AI e tecnologia",
    "topic": "automation",
    "sources": [
+    {
+     "title": "Reply to Every New Lead in 60 Seconds: Instant Email Auto-Replies with n8n (No Code)",
+     "link": "https://dev.to/caelum7/reply-to-every-new-lead-in-60-seconds-instant-email-auto-replies-with-n8n-no-code-1k31",
+     "source": "dev.to"
+    },
+    {
+     "title": "Zapier to n8n Migration Cost: 2026 Self-Hosted Setup Guide",
+     "link": "https://dev.to/deshu/zapier-to-n8n-migration-cost-2026-self-hosted-setup-guide-3c02",
+     "source": "dev.to"
+    },
     {
      "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
      "link": "https://arxiv.org/abs/2612.40286",
@@ -147,23 +157,13 @@
      "title": "Safe Automated Research",
      "link": "https://arxiv.org/abs/2612.39815",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "ClawFund: An OpenClaw Funding Researcher & Tracker",
-     "link": "https://dev.to/nadinev/clawfund-an-openclaw-funding-researcher-tracker-40j5",
-     "source": "dev.to"
-    },
-    {
-     "title": "Automating WooCommerce Lead Alerts with n8n, Webhooks & WhatsApp",
-     "link": "https://dev.to/iamitgandhi/automating-woocommerce-lead-alerts-with-n8n-webhooks-whatsapp-15p3",
-     "source": "dev.to"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 169,
+    "recent": 171,
     "previous": 0,
-    "evidence_30": 117
+    "evidence_30": 119
    }
   },
   {
@@ -249,16 +249,16 @@
    }
   },
   {
-   "headline": "tariff: accelerazione netta (6 ora, 0 prima)",
+   "headline": "tariff: accelerazione netta (5 ora, 1 prima)",
    "facts": [
-    "In parole semplici: 'tariff' ha 6 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 6 recenti, 0 precedenti, 6 in 90 giorni, 2 fonti distinte.",
-    "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "In parole semplici: 'tariff' ha 5 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 5 recenti, 1 precedenti, 6 in 90 giorni, 2 fonti distinte.",
+    "Momentum +67 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'Tariffs, war and automation: A visual look at 2026 supply chains' (supplychaindive)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'tariff' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 6 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "CONTRO: il salto da 1 a 5 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
     "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~4 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
@@ -282,7 +282,7 @@
     "idea": "Programma Windows per gestire 'tariff' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
     "kind": "programma",
     "target": "PMI manifatturiere/logistiche con processi ancora manuali",
-    "why_now": "Momentum +100 su 6 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Tariffs, war and automation: A visual look at 2026 supply chains; Court paves path for $30B of additional tariff refunds.",
+    "why_now": "Momentum +67 su 6 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Tariffs, war and automation: A visual look at 2026 supply chains; Court paves path for $30B of additional tariff refunds.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'tariff' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -324,29 +324,29 @@
     }
    ],
    "baseline": {
-    "momentum": 100,
-    "recent": 6,
-    "previous": 0,
+    "momentum": 67,
+    "recent": 5,
+    "previous": 1,
     "evidence_30": 5
    }
   },
   {
-   "headline": "training load: accelerazione netta (26 ora, 1 prima)",
+   "headline": "training load: accelerazione netta (28 ora, 1 prima)",
    "facts": [
-    "In parole semplici: 'training load' ha 26 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 26 recenti, 1 precedenti, 27 in 90 giorni, 2 fonti distinte.",
+    "In parole semplici: 'training load' ha 28 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 28 recenti, 1 precedenti, 29 in 90 giorni, 2 fonti distinte.",
     "Momentum +93 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages' (dev.to)."
+    "Un segnale concreto tra le fonti: 'How the DOTS powerlifting score actually works (with the maths)' (dev.to)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'training load' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 1 a 26 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~18 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 1 a 28 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~20 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~18 nuove evidenze su 'training load' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~20 nuove evidenze su 'training load' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -358,13 +358,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 27 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 29 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "App per chi segue 'training load' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +93 su 27 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages; Building Halley Fit: an AI strength coach that only changes what you allow.",
+    "why_now": "Momentum +93 su 29 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: How the DOTS powerlifting score actually works (with the maths); Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
     "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'training load'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
@@ -375,8 +375,18 @@
    "topic": "training load",
    "sources": [
     {
+     "title": "How the DOTS powerlifting score actually works (with the maths)",
+     "link": "https://dev.to/sagheer_muhammad/how-the-dots-powerlifting-score-actually-works-with-the-maths-hb2",
+     "source": "dev.to"
+    },
+    {
      "title": "Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages",
      "link": "https://dev.to/overloadlab/building-a-zero-backend-1rm-tdee-and-weekly-sets-calculator-on-cloudflare-pages-3dnp",
+     "source": "dev.to"
+    },
+    {
+     "title": "Your Biggest Muscle Is Asleep in Your Office Chair",
+     "link": "https://dev.to/sergheipogor/your-biggest-muscle-is-asleep-in-your-office-chair-2dkn",
      "source": "dev.to"
     },
     {
@@ -393,42 +403,32 @@
      "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
      "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
      "source": "dev.to"
-    },
-    {
-     "title": "Exact Barbell Plate Loading in JavaScript: Why Greedy Fails and Dynamic Programming Works",
-     "link": "https://dev.to/yimubuilder/exact-barbell-plate-loading-in-javascript-why-greedy-fails-and-dynamic-programming-works-1ei8",
-     "source": "dev.to"
-    },
-    {
-     "title": "Stuck at the same weight for three weeks? A deload week you can run from one spreadsheet",
-     "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
-     "source": "dev.to"
     }
    ],
    "baseline": {
     "momentum": 93,
-    "recent": 26,
+    "recent": 28,
     "previous": 1,
     "evidence_30": 20
    }
   },
   {
-   "headline": "running shoe: crescita moderata (26 ora, 12 prima)",
+   "headline": "recovery: crescita moderata (8 ora, 4 prima)",
    "facts": [
-    "In parole semplici: 'running shoe' ha 26 evidenze negli ultimi 45 giorni contro 12 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 26 recenti, 12 precedenti, 38 in 90 giorni, 2 fonti distinte.",
-    "Momentum +37 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Your first two weeks of running in the heat' (dev.to)."
+    "In parole semplici: 'recovery' ha 8 evidenze negli ultimi 45 giorni contro 4 nei 45 precedenti, da 3 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 8 recenti, 4 precedenti, 12 in 90 giorni, 3 fonti distinte.",
+    "Momentum +33 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Aphasia-informed lesions and relearning in large language models' (arxiv-api)."
    ],
    "hypotheses": [
-    "PRO: se il ritmo attuale regge, 'running shoe' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 12 a 26 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~18 nuove evidenze da fonti diverse dalle attuali."
+    "PRO: se il ritmo attuale regge, 'recovery' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 4 a 8 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~6 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~18 nuove evidenze su 'running shoe' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~6 nuove evidenze su 'recovery' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -436,62 +436,62 @@
     },
     {
      "label": "Si sgonfia",
-     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'running shoe': era un picco, non una direzione."
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'recovery': era un picco, non una direzione."
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 38 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 12 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
-    "idea": "App per chi segue 'running shoe' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "idea": "App per chi segue 'recovery' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +37 su 38 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Your first two weeks of running in the heat; The best time of day to run in Ho Chi Minh City, month by month.",
+    "why_now": "Momentum +33 su 12 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Aphasia-informed lesions and relearning in large language models; apogex/corbase (5 stelle GitHub).",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
-    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'running shoe'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'recovery'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
     "generated_by": "regole"
    },
    "sector_id": "sport",
    "sector_name": "Sport e innovazione",
-   "topic": "running shoe",
+   "topic": "recovery",
    "sources": [
     {
-     "title": "Your first two weeks of running in the heat",
-     "link": "https://dev.to/heatbot/your-first-two-weeks-of-running-in-the-heat-4ej2",
-     "source": "dev.to"
+     "title": "Aphasia-informed lesions and relearning in large language models",
+     "link": "https://arxiv.org/abs/2612.21873v1",
+     "source": "arxiv-api"
     },
     {
-     "title": "The best time of day to run in Ho Chi Minh City, month by month",
-     "link": "https://dev.to/heatbot/the-best-time-of-day-to-run-in-ho-chi-minh-city-month-by-month-33i4",
-     "source": "dev.to"
+     "title": "apogex/corbase (5 stelle GitHub)",
+     "link": "https://github.com/apogex/corbase",
+     "source": "github"
     },
     {
-     "title": "How to mute walks and tag commutes on Strava automatically, for free",
-     "link": "https://dev.to/heatbot/how-to-mute-walks-and-tag-commutes-on-strava-automatically-for-free-5ol",
-     "source": "dev.to"
+     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
+     "link": "https://github.com/tugberkbardak/whoobit",
+     "source": "github"
     },
     {
-     "title": "Why humid runs feel so hard: dew point, WBGT and heat-adjusted pace",
-     "link": "https://dev.to/heatbot/why-humid-runs-feel-so-hard-dew-point-wbgt-and-heat-adjusted-pace-4pba",
-     "source": "dev.to"
+     "title": "Learning interpretable Schur forms of recurrent weight matrices",
+     "link": "https://arxiv.org/abs/2612.02840v1",
+     "source": "arxiv-api"
     },
     {
-     "title": "Strava weather apps compared (2026): Klimat, Strautomator, ActivityFix and Solaro HeatBot",
-     "link": "https://dev.to/heatbot/strava-weather-apps-compared-2026-klimat-strautomator-activityfix-and-solaro-heatbot-e9b",
-     "source": "dev.to"
+     "title": "Why damaged nerves struggle to heal may come down to a single protein",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+     "source": "sciencedaily-sports"
     },
     {
-     "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
-     "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
-     "source": "dev.to"
+     "title": "World’s largest trial of robotic knee replacement reveals surprising results",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+     "source": "sciencedaily-sports"
     }
    ],
    "baseline": {
-    "momentum": 37,
-    "recent": 26,
-    "previous": 12,
-    "evidence_30": 15
+    "momentum": 33,
+    "recent": 8,
+    "previous": 4,
+    "evidence_30": 5
    }
   }
  ]

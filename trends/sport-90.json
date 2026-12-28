@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 122,
+ "items_scanned": 125,
  "items": [
   {
    "topic": "wearable",
@@ -46,26 +46,15 @@
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 22,
-   "previous_count": 27,
-   "momentum": -10,
+   "recent_count": 23,
+   "previous_count": 26,
+   "momentum": -6,
    "history30": [
     0,
-    0,
     1,
-    1,
+    2,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    3,
     0,
     0,
     0,
@@ -74,9 +63,20 @@
     0,
     0,
     0,
+    1,
+    2,
+    0,
+    0,
     0,
     0,
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0
@@ -87,7 +87,7 @@
   },
   {
    "topic": "running shoe",
-   "evidence_count": 38,
+   "evidence_count": 39,
    "sources": [
     {
      "title": "Your first two weeks of running in the heat",
@@ -127,17 +127,16 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 26,
-   "previous_count": 12,
-   "momentum": 37,
+   "recent_count": 25,
+   "previous_count": 14,
+   "momentum": 28,
    "history30": [
     0,
     0,
     0,
     0,
-    0,
-    0,
-    2,
+    1,
+    1,
     0,
     1,
     0,
@@ -160,9 +159,91 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "delta7": 5,
+   "delta7": 4,
+   "duplicates_removed": 0,
+   "score_status": "ok"
+  },
+  {
+   "topic": "training load",
+   "evidence_count": 29,
+   "sources": [
+    {
+     "title": "How the DOTS powerlifting score actually works (with the maths)",
+     "link": "https://dev.to/sagheer_muhammad/how-the-dots-powerlifting-score-actually-works-with-the-maths-hb2",
+     "source": "dev.to",
+     "published": 1798461732
+    },
+    {
+     "title": "Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages",
+     "link": "https://dev.to/overloadlab/building-a-zero-backend-1rm-tdee-and-weekly-sets-calculator-on-cloudflare-pages-3dnp",
+     "source": "dev.to",
+     "published": 1798299635
+    },
+    {
+     "title": "Your Biggest Muscle Is Asleep in Your Office Chair",
+     "link": "https://dev.to/sergheipogor/your-biggest-muscle-is-asleep-in-your-office-chair-2dkn",
+     "source": "dev.to",
+     "published": 1798098477
+    },
+    {
+     "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
+     "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
+     "source": "dev.to",
+     "published": 1797807881
+    },
+    {
+     "title": "A round timer that does not drift: end times, not setInterval counting",
+     "link": "https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e",
+     "source": "dev.to",
+     "published": 1797757200
+    },
+    {
+     "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
+     "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
+     "source": "dev.to",
+     "published": 1797681638
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 28,
+   "previous_count": 1,
+   "momentum": 93,
+   "history30": [
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    3,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "delta7": -6,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -189,6 +270,12 @@
      "published": 1797086550
     },
     {
+     "title": "kazikate/K-Share (6 stelle GitHub)",
+     "link": "https://github.com/kazikate/K-Share",
+     "source": "github",
+     "published": 1796797158
+    },
+    {
      "title": "adsonlima98/controle-remoto-spotify (4 stelle GitHub)",
      "link": "https://github.com/adsonlima98/controle-remoto-spotify",
      "source": "github",
@@ -199,20 +286,13 @@
      "link": "https://github.com/sidevesh/pebble-wear",
      "source": "github",
      "published": 1796047828
-    },
-    {
-     "title": "ibennani/wear-os-watch-builder (4 stelle GitHub)",
-     "link": "https://github.com/ibennani/wear-os-watch-builder",
-     "source": "github",
-     "published": 1795910922
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 17,
-   "previous_count": 11,
-   "momentum": 21,
+   "recent_count": 18,
+   "previous_count": 10,
+   "momentum": 29,
    "history30": [
-    1,
     0,
     1,
     0,
@@ -222,7 +302,7 @@
     0,
     1,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -239,92 +319,12 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
    ],
    "delta7": 0,
-   "duplicates_removed": 0,
-   "score_status": "ok"
-  },
-  {
-   "topic": "training load",
-   "evidence_count": 27,
-   "sources": [
-    {
-     "title": "Building a Zero-Backend 1RM, TDEE, and Weekly Sets Calculator on Cloudflare Pages",
-     "link": "https://dev.to/overloadlab/building-a-zero-backend-1rm-tdee-and-weekly-sets-calculator-on-cloudflare-pages-3dnp",
-     "source": "dev.to",
-     "published": 1798299635
-    },
-    {
-     "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
-     "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
-     "source": "dev.to",
-     "published": 1797807881
-    },
-    {
-     "title": "A round timer that does not drift: end times, not setInterval counting",
-     "link": "https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e",
-     "source": "dev.to",
-     "published": 1797757200
-    },
-    {
-     "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
-     "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
-     "source": "dev.to",
-     "published": 1797681638
-    },
-    {
-     "title": "Exact Barbell Plate Loading in JavaScript: Why Greedy Fails and Dynamic Programming Works",
-     "link": "https://dev.to/yimubuilder/exact-barbell-plate-loading-in-javascript-why-greedy-fails-and-dynamic-programming-works-1ei8",
-     "source": "dev.to",
-     "published": 1797680646
-    },
-    {
-     "title": "Stuck at the same weight for three weeks? A deload week you can run from one spreadsheet",
-     "link": "https://dev.to/cleverassets/stuck-at-the-same-weight-for-three-weeks-a-deload-week-you-can-run-from-one-spreadsheet-cb3",
-     "source": "dev.to",
-     "published": 1797626672
-    }
-   ],
-   "independent_source_labels": 2,
-   "recent_count": 26,
-   "previous_count": 1,
-   "momentum": 93,
-   "history30": [
-    0,
-    1,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    4,
-    0,
-    0,
-    1,
-    2,
-    1,
-    1,
-    3,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "delta7": -8,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -374,7 +374,6 @@
    "previous_count": 4,
    "momentum": 33,
    "history30": [
-    1,
     0,
     0,
     1,
@@ -390,6 +389,82 @@
     0,
     0,
     2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta7": 0,
+   "duplicates_removed": 0,
+   "score_status": "ok"
+  },
+  {
+   "topic": "GPS",
+   "evidence_count": 5,
+   "sources": [
+    {
+     "title": "G4bri3lYang/watch-bridge (4 stelle GitHub)",
+     "link": "https://github.com/G4bri3lYang/watch-bridge",
+     "source": "github",
+     "published": 1796184845
+    },
+    {
+     "title": "The Best GPS Sport Watches (2026 Recommendations Guide)",
+     "link": "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html",
+     "source": "dcrainmaker",
+     "published": 1795714746
+    },
+    {
+     "title": "Ayushxxy/Corvo (25 stelle GitHub)",
+     "link": "https://github.com/Ayushxxy/Corvo",
+     "source": "github",
+     "published": 1795177424
+    },
+    {
+     "title": "BraveBanana420/avidididadi (5 stelle GitHub)",
+     "link": "https://github.com/BraveBanana420/avidididadi",
+     "source": "github",
+     "published": 1792868905
+    },
+    {
+     "title": "NxT-Solutions/Traceway (14 stelle GitHub)",
+     "link": "https://github.com/NxT-Solutions/Traceway",
+     "source": "github",
+     "published": 1791198874
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 3,
+   "previous_count": 2,
+   "momentum": 20,
+   "history30": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -459,75 +534,6 @@
    "delta7": 0,
    "duplicates_removed": 0,
    "score_status": "ok"
-  },
-  {
-   "topic": "GPS",
-   "evidence_count": 4,
-   "sources": [
-    {
-     "title": "G4bri3lYang/watch-bridge (4 stelle GitHub)",
-     "link": "https://github.com/G4bri3lYang/watch-bridge",
-     "source": "github",
-     "published": 1796184845
-    },
-    {
-     "title": "The Best GPS Sport Watches (2026 Recommendations Guide)",
-     "link": "https://www.dcrainmaker.com/2026/11/best-gps-watches-sports-running-guide.html",
-     "source": "dcrainmaker",
-     "published": 1795714746
-    },
-    {
-     "title": "Ayushxxy/Corvo (25 stelle GitHub)",
-     "link": "https://github.com/Ayushxxy/Corvo",
-     "source": "github",
-     "published": 1795177424
-    },
-    {
-     "title": "NxT-Solutions/Traceway (14 stelle GitHub)",
-     "link": "https://github.com/NxT-Solutions/Traceway",
-     "source": "github",
-     "published": 1791198874
-    }
-   ],
-   "independent_source_labels": 2,
-   "recent_count": 3,
-   "previous_count": 1,
-   "momentum": null,
-   "history30": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "delta7": 0,
-   "duplicates_removed": 0,
-   "score_status": "dati insufficienti"
   },
   {
    "topic": "biomechanics",
