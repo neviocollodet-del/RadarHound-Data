@@ -2,17 +2,35 @@
  "sector_id": "sport",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 125,
+ "items_scanned": 129,
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 49,
+   "evidence_count": 52,
    "sources": [
+    {
+     "title": "Decoding image categories with low-density EEG and fNIRS",
+     "link": "https://arxiv.org/abs/2612.43525v1",
+     "source": "arxiv-api",
+     "published": 1798376866
+    },
     {
      "title": "Het-Bhavsar/loop0 (506 stelle GitHub)",
      "link": "https://github.com/Het-Bhavsar/loop0",
      "source": "github",
      "published": 1798146114
+    },
+    {
+     "title": "rayl15/OpenListen (7 stelle GitHub)",
+     "link": "https://github.com/rayl15/OpenListen",
+     "source": "github",
+     "published": 1798133808
+    },
+    {
+     "title": "adityaaravind/meridian (6 stelle GitHub)",
+     "link": "https://github.com/adityaaravind/meridian",
+     "source": "github",
+     "published": 1798104279
     },
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
@@ -25,32 +43,13 @@
      "link": "https://github.com/GAMX-28/onix-open",
      "source": "github",
      "published": 1797235920
-    },
-    {
-     "title": "hyeok-yoo/openlens-glasses (6 stelle GitHub)",
-     "link": "https://github.com/hyeok-yoo/openlens-glasses",
-     "source": "github",
-     "published": 1797172605
-    },
-    {
-     "title": "Decoding of visual image categories with time-domain fNIRS",
-     "link": "https://arxiv.org/abs/2612.20661v1",
-     "source": "arxiv-api",
-     "published": 1797160510
-    },
-    {
-     "title": "leemingynng-create/yuyin (5 stelle GitHub)",
-     "link": "https://github.com/leemingynng-create/yuyin",
-     "source": "github",
-     "published": 1796800703
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 23,
+   "recent_count": 26,
    "previous_count": 26,
-   "momentum": -6,
+   "momentum": 0,
    "history30": [
-    0,
     1,
     2,
     0,
@@ -74,14 +73,15 @@
     0,
     0,
     0,
+    1,
+    2,
+    0,
     0,
     1,
-    0,
-    0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": 3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -135,8 +135,7 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
     0,
     1,
     0,
@@ -160,9 +159,91 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "delta7": 4,
+   "duplicates_removed": 0,
+   "score_status": "ok"
+  },
+  {
+   "topic": "smartwatch",
+   "evidence_count": 29,
+   "sources": [
+    {
+     "title": "ArtBombs/GBW-Emulator (6 stelle GitHub)",
+     "link": "https://github.com/ArtBombs/GBW-Emulator",
+     "source": "github",
+     "published": 1798137673
+    },
+    {
+     "title": "avilabss/bitty.cool (24 stelle GitHub)",
+     "link": "https://github.com/avilabss/bitty.cool",
+     "source": "github",
+     "published": 1797529426
+    },
+    {
+     "title": "geclon/Loxis (5 stelle GitHub)",
+     "link": "https://github.com/geclon/Loxis",
+     "source": "github",
+     "published": 1797086550
+    },
+    {
+     "title": "kazikate/K-Share (6 stelle GitHub)",
+     "link": "https://github.com/kazikate/K-Share",
+     "source": "github",
+     "published": 1796797158
+    },
+    {
+     "title": "adsonlima98/controle-remoto-spotify (4 stelle GitHub)",
+     "link": "https://github.com/adsonlima98/controle-remoto-spotify",
+     "source": "github",
+     "published": 1796590416
+    },
+    {
+     "title": "mcsdodo/zepp-ha-menu (6 stelle GitHub)",
+     "link": "https://github.com/mcsdodo/zepp-ha-menu",
+     "source": "github",
+     "published": 1796575874
+    }
+   ],
+   "independent_source_labels": 2,
+   "recent_count": 18,
+   "previous_count": 11,
+   "momentum": 24,
+   "history30": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta7": 0,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -212,7 +293,6 @@
    "previous_count": 1,
    "momentum": 93,
    "history30": [
-    1,
     0,
     2,
     0,
@@ -224,8 +304,8 @@
     0,
     0,
     1,
-    4,
-    0,
+    3,
+    1,
     0,
     0,
     1,
@@ -240,98 +320,24 @@
     0,
     0,
     1,
+    0,
     1,
     0
    ],
-   "delta7": -6,
-   "duplicates_removed": 0,
-   "score_status": "ok"
-  },
-  {
-   "topic": "smartwatch",
-   "evidence_count": 28,
-   "sources": [
-    {
-     "title": "ArtBombs/GBW-Emulator (6 stelle GitHub)",
-     "link": "https://github.com/ArtBombs/GBW-Emulator",
-     "source": "github",
-     "published": 1798137673
-    },
-    {
-     "title": "avilabss/bitty.cool (24 stelle GitHub)",
-     "link": "https://github.com/avilabss/bitty.cool",
-     "source": "github",
-     "published": 1797529426
-    },
-    {
-     "title": "geclon/Loxis (5 stelle GitHub)",
-     "link": "https://github.com/geclon/Loxis",
-     "source": "github",
-     "published": 1797086550
-    },
-    {
-     "title": "kazikate/K-Share (6 stelle GitHub)",
-     "link": "https://github.com/kazikate/K-Share",
-     "source": "github",
-     "published": 1796797158
-    },
-    {
-     "title": "adsonlima98/controle-remoto-spotify (4 stelle GitHub)",
-     "link": "https://github.com/adsonlima98/controle-remoto-spotify",
-     "source": "github",
-     "published": 1796590416
-    },
-    {
-     "title": "sidevesh/pebble-wear (5 stelle GitHub)",
-     "link": "https://github.com/sidevesh/pebble-wear",
-     "source": "github",
-     "published": 1796047828
-    }
-   ],
-   "independent_source_labels": 2,
-   "recent_count": 18,
-   "previous_count": 10,
-   "momentum": 29,
-   "history30": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "delta7": 0,
+   "delta7": -5,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "recovery",
-   "evidence_count": 12,
+   "evidence_count": 13,
    "sources": [
+    {
+     "title": "adityaaravind/meridian (6 stelle GitHub)",
+     "link": "https://github.com/adityaaravind/meridian",
+     "source": "github",
+     "published": 1798104279
+    },
     {
      "title": "Aphasia-informed lesions and relearning in large language models",
      "link": "https://arxiv.org/abs/2612.21873v1",
@@ -361,20 +367,13 @@
      "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
      "source": "sciencedaily-sports",
      "published": 1795913899
-    },
-    {
-     "title": "World’s largest trial of robotic knee replacement reveals surprising results",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
-     "source": "sciencedaily-sports",
-     "published": 1795655062
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 8,
+   "recent_count": 9,
    "previous_count": 4,
-   "momentum": 33,
+   "momentum": 38,
    "history30": [
-    0,
     0,
     1,
     0,
@@ -398,6 +397,7 @@
     0,
     0,
     0,
+    1,
     0,
     0,
     0,
@@ -405,7 +405,7 @@
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -450,8 +450,8 @@
    "momentum": 20,
    "history30": [
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

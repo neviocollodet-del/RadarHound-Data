@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 30,
  "data_status": "ok",
- "items_scanned": 54,
+ "items_scanned": 56,
  "items": [
   {
    "topic": "training load",
@@ -50,7 +50,6 @@
    "previous_count": 8,
    "momentum": null,
    "history30": [
-    1,
     0,
     2,
     0,
@@ -62,8 +61,8 @@
     0,
     0,
     1,
-    4,
-    0,
+    3,
+    1,
     0,
     0,
     1,
@@ -78,10 +77,11 @@
     0,
     0,
     1,
+    0,
     1,
     0
    ],
-   "delta7": -6,
+   "delta7": -5,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
@@ -127,16 +127,15 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 8,
-   "previous_count": 7,
-   "momentum": 7,
+   "recent_count": 7,
+   "previous_count": 8,
+   "momentum": -7,
    "history30": [
     0,
     0,
     0,
     0,
-    1,
-    1,
+    2,
     0,
     1,
     0,
@@ -160,6 +159,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "delta7": 4,
@@ -168,13 +168,31 @@
   },
   {
    "topic": "wearable",
-   "evidence_count": 13,
+   "evidence_count": 15,
    "sources": [
+    {
+     "title": "Decoding image categories with low-density EEG and fNIRS",
+     "link": "https://arxiv.org/abs/2612.43525v1",
+     "source": "arxiv-api",
+     "published": 1798376866
+    },
     {
      "title": "Het-Bhavsar/loop0 (506 stelle GitHub)",
      "link": "https://github.com/Het-Bhavsar/loop0",
      "source": "github",
      "published": 1798146114
+    },
+    {
+     "title": "rayl15/OpenListen (7 stelle GitHub)",
+     "link": "https://github.com/rayl15/OpenListen",
+     "source": "github",
+     "published": 1798133808
+    },
+    {
+     "title": "adityaaravind/meridian (6 stelle GitHub)",
+     "link": "https://github.com/adityaaravind/meridian",
+     "source": "github",
+     "published": 1798104279
     },
     {
      "title": "Ray-Ban Meta Gen 3 vs Ray-Ban Meta Audio vs Oura Ring 5: AI Wearables Compared for 2027",
@@ -187,32 +205,13 @@
      "link": "https://github.com/GAMX-28/onix-open",
      "source": "github",
      "published": 1797235920
-    },
-    {
-     "title": "hyeok-yoo/openlens-glasses (6 stelle GitHub)",
-     "link": "https://github.com/hyeok-yoo/openlens-glasses",
-     "source": "github",
-     "published": 1797172605
-    },
-    {
-     "title": "Decoding of visual image categories with time-domain fNIRS",
-     "link": "https://arxiv.org/abs/2612.20661v1",
-     "source": "arxiv-api",
-     "published": 1797160510
-    },
-    {
-     "title": "leemingynng-create/yuyin (5 stelle GitHub)",
-     "link": "https://github.com/leemingynng-create/yuyin",
-     "source": "github",
-     "published": 1796800703
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 5,
-   "previous_count": 8,
-   "momentum": -23,
+   "recent_count": 6,
+   "previous_count": 9,
+   "momentum": -20,
    "history30": [
-    0,
     1,
     2,
     0,
@@ -236,14 +235,15 @@
     0,
     0,
     0,
+    1,
+    2,
+    0,
     0,
     1,
-    0,
-    0,
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": 3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -282,10 +282,10 @@
      "published": 1796590416
     },
     {
-     "title": "sidevesh/pebble-wear (5 stelle GitHub)",
-     "link": "https://github.com/sidevesh/pebble-wear",
+     "title": "mcsdodo/zepp-ha-menu (6 stelle GitHub)",
+     "link": "https://github.com/mcsdodo/zepp-ha-menu",
      "source": "github",
-     "published": 1796047828
+     "published": 1796575874
     }
    ],
    "independent_source_labels": 2,
@@ -293,21 +293,15 @@
    "previous_count": 9,
    "momentum": -50,
    "history30": [
-    0,
     1,
     0,
     0,
     0,
     0,
     0,
-    1,
+    2,
     0,
     1,
-    0,
-    0,
-    0,
-    1,
-    0,
     0,
     0,
     0,
@@ -316,9 +310,15 @@
     0,
     0,
     0,
+    1,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -332,6 +332,12 @@
    "topic": "recovery",
    "evidence_count": 5,
    "sources": [
+    {
+     "title": "adityaaravind/meridian (6 stelle GitHub)",
+     "link": "https://github.com/adityaaravind/meridian",
+     "source": "github",
+     "published": 1798104279
+    },
     {
      "title": "Aphasia-informed lesions and relearning in large language models",
      "link": "https://arxiv.org/abs/2612.21873v1",
@@ -355,20 +361,13 @@
      "link": "https://arxiv.org/abs/2612.02840v1",
      "source": "arxiv-api",
      "published": 1796163260
-    },
-    {
-     "title": "Why damaged nerves struggle to heal may come down to a single protein",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-     "source": "sciencedaily-sports",
-     "published": 1795913899
     }
    ],
-   "independent_source_labels": 3,
-   "recent_count": 2,
-   "previous_count": 3,
-   "momentum": -20,
+   "independent_source_labels": 2,
+   "recent_count": 1,
+   "previous_count": 4,
+   "momentum": -60,
    "history30": [
-    0,
     0,
     1,
     0,
@@ -392,6 +391,7 @@
     0,
     0,
     0,
+    1,
     0,
     0,
     0,
@@ -399,7 +399,7 @@
     0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -420,8 +420,8 @@
    "momentum": null,
    "history30": [
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

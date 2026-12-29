@@ -3,57 +3,57 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 289
+   "count": 314
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 264
+   "count": 273
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 134
+   "count": 144
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 97
+   "count": 102
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 53
+   "count": 58
   },
   {
    "a": "agentic",
    "b": "fine-tuning",
-   "count": 38
-  },
-  {
-   "a": "agentic",
-   "b": "robotics",
-   "count": 32
-  },
-  {
-   "a": "reasoning",
-   "b": "robotics",
-   "count": 32
+   "count": 42
   },
   {
    "a": "RAG",
    "b": "reasoning",
-   "count": 31
+   "count": 35
+  },
+  {
+   "a": "agentic",
+   "b": "robotics",
+   "count": 35
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
+   "count": 34
   },
   {
    "a": "RAG",
    "b": "agentic",
-   "count": 30
+   "count": 32
   },
   {
    "a": "agentic",
    "b": "automation",
-   "count": 28
+   "count": 29
   },
   {
    "a": "agentic",
@@ -61,19 +61,19 @@
    "count": 28
   },
   {
-   "a": "humanoid",
-   "b": "reasoning",
-   "count": 25
-  },
-  {
    "a": "multimodal",
    "b": "robotics",
-   "count": 25
+   "count": 27
   },
   {
    "a": "automation",
    "b": "reasoning",
-   "count": 22
+   "count": 25
+  },
+  {
+   "a": "humanoid",
+   "b": "reasoning",
+   "count": 25
   },
   {
    "a": "humanoid",
@@ -86,13 +86,18 @@
    "count": 18
   },
   {
+   "a": "RAG",
+   "b": "multimodal",
+   "count": 16
+  },
+  {
    "a": "AI agent",
    "b": "agentic",
    "count": 15
   },
   {
-   "a": "RAG",
-   "b": "multimodal",
+   "a": "fine-tuning",
+   "b": "humanoid",
    "count": 15
   },
   {
@@ -104,11 +109,6 @@
    "a": "automation",
    "b": "robotics",
    "count": 13
-  },
-  {
-   "a": "fine-tuning",
-   "b": "humanoid",
-   "count": 12
   },
   {
    "a": "automation",
@@ -133,12 +133,12 @@
    "count": 6
   },
   {
-   "a": "digital twin",
+   "a": "logistics",
    "b": "warehouse",
-   "count": 3
+   "count": 4
   },
   {
-   "a": "logistics",
+   "a": "digital twin",
    "b": "warehouse",
    "count": 3
   },
@@ -192,6 +192,11 @@
   {
    "a": "heart rate",
    "b": "running shoe",
+   "count": 1
+  },
+  {
+   "a": "recovery",
+   "b": "wearable",
    "count": 1
   },
   {

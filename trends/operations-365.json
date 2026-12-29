@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 182,
+ "items_scanned": 186,
  "items": [
   {
    "topic": "supply chain",
@@ -13,6 +13,12 @@
      "link": "https://github.com/vestigonhq/vestigonhq",
      "source": "github",
      "published": 1798094894
+    },
+    {
+     "title": "wangskill/1688 (7 stelle GitHub)",
+     "link": "https://github.com/wangskill/1688",
+     "source": "github",
+     "published": 1798084690
     },
     {
      "title": "DHL Supply Chain ramps up robot use during peak season",
@@ -37,20 +43,13 @@
      "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
      "source": "supplychaindive",
      "published": 1797611725
-    },
-    {
-     "title": "2026’s top supply chain executive hires",
-     "link": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
-     "source": "supplychaindive",
-     "published": 1797511680
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 292,
-   "previous_count": 483,
-   "momentum": -25,
+   "recent_count": 294,
+   "previous_count": 481,
+   "momentum": -24,
    "history30": [
-    1,
     1,
     2,
     0,
@@ -66,28 +65,29 @@
     0,
     4,
     0,
-    3,
+    2,
+    2,
+    1,
     2,
     0,
+    0,
+    0,
+    2,
     2,
     0,
-    0,
-    1,
-    1,
-    1,
     0,
     0,
     0,
     0,
     0
    ],
-   "delta7": -6,
+   "delta7": -5,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 199,
+   "evidence_count": 202,
    "sources": [
     {
      "title": "The Underrated Luxury of Having Time to Think.",
@@ -102,38 +102,37 @@
      "published": 1798206260
     },
     {
+     "title": "AI Dev: Specs Don't Work",
+     "link": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+     "source": "dev.to",
+     "published": 1798128742
+    },
+    {
      "title": "My account got suspended, because of my own tool 😢",
      "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
      "source": "dev.to",
      "published": 1798126737
     },
     {
+     "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
+     "link": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
+     "source": "dev.to",
+     "published": 1798113049
+    },
+    {
      "title": "nlatsabidze-hw/battery-monitoring-system-public (1 stelle GitHub)",
      "link": "https://github.com/nlatsabidze-hw/battery-monitoring-system-public",
      "source": "github",
      "published": 1798063749
-    },
-    {
-     "title": "5 ways to practice a tech talk (or your next standup) before it counts",
-     "link": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
-     "source": "dev.to",
-     "published": 1797943875
-    },
-    {
-     "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
-     "link": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
-     "source": "dev.to",
-     "published": 1797940888
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 121,
+   "recent_count": 124,
    "previous_count": 78,
-   "momentum": 22,
+   "momentum": 23,
    "history30": [
     0,
     0,
-    0,
     1,
     1,
     1,
@@ -153,23 +152,30 @@
     0,
     2,
     1,
-    4,
-    0,
+    3,
     1,
-    1,
+    3,
     2,
+    2,
+    0,
     0,
     0,
     0
    ],
-   "delta7": -6,
+   "delta7": -2,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
-   "evidence_count": 167,
+   "evidence_count": 168,
    "sources": [
+    {
+     "title": "WarehouseTogether/warehouse-together (4 stelle GitHub)",
+     "link": "https://github.com/WarehouseTogether/warehouse-together",
+     "source": "github",
+     "published": 1798039985
+    },
     {
      "title": "DHL Supply Chain ramps up robot use during peak season",
      "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
@@ -199,20 +205,13 @@
      "link": "https://github.com/FabianoSeara/yard-control-system-agent-QA",
      "source": "github",
      "published": 1797278257
-    },
-    {
-     "title": "irwanfaiz-source/Dashboard-Palangka-Raya (7 stelle GitHub)",
-     "link": "https://github.com/irwanfaiz-source/Dashboard-Palangka-Raya",
-     "source": "github",
-     "published": 1797139181
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 76,
+   "recent_count": 77,
    "previous_count": 91,
-   "momentum": -9,
+   "momentum": -8,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -229,12 +228,13 @@
     0,
     1,
     1,
-    1,
     0,
     1,
+    1,
     0,
     0,
     0,
+    1,
     1,
     0,
     0,
@@ -357,7 +357,6 @@
    "momentum": 91,
    "history30": [
     0,
-    0,
     1,
     1,
     0,
@@ -385,9 +384,10 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "delta7": -6,
+   "delta7": -5,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -439,7 +439,6 @@
    "history30": [
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -462,13 +461,14 @@
     1,
     0,
     1,
+    0,
     0,
     0,
     0,
     0,
     0
    ],
-   "delta7": -1,
+   "delta7": 0,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
@@ -521,7 +521,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -543,13 +542,14 @@
     0,
     1,
     1,
+    0,
     0,
     0,
     0,
     0,
     0
    ],
-   "delta7": 2,
+   "delta7": 0,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
@@ -573,8 +573,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

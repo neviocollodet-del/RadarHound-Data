@@ -1,23 +1,23 @@
 {
- "updated": 1798463543,
- "checked": 52,
- "confirmed": 38,
+ "updated": 1798547813,
+ "checked": 56,
+ "confirmed": 41,
  "reliability_pct": 73,
  "per_sector": {
   "ai-tech": {
-   "checked": 26,
-   "confirmed": 26,
+   "checked": 28,
+   "confirmed": 28,
    "reliability_pct": 100
   },
   "operations": {
-   "checked": 13,
-   "confirmed": 10,
-   "reliability_pct": 77
+   "checked": 14,
+   "confirmed": 11,
+   "reliability_pct": 79
   },
   "sport": {
-   "checked": 13,
+   "checked": 14,
    "confirmed": 2,
-   "reliability_pct": 15
+   "reliability_pct": 14
   }
  },
  "items": [
@@ -592,6 +592,50 @@
    "hit": false,
    "base_30": 13,
    "now_30": 13
+  },
+  {
+   "date": "2026-11-29",
+   "sector_id": "ai-tech",
+   "topic": "reasoning",
+   "horizon_days": 30,
+   "predicted": "up",
+   "outcome": "up",
+   "hit": true,
+   "base_30": 643,
+   "now_30": 1520
+  },
+  {
+   "date": "2026-11-29",
+   "sector_id": "ai-tech",
+   "topic": "automation",
+   "horizon_days": 30,
+   "predicted": "up",
+   "outcome": "up",
+   "hit": true,
+   "base_30": 47,
+   "now_30": 128
+  },
+  {
+   "date": "2026-11-29",
+   "sector_id": "operations",
+   "topic": "supply chain",
+   "horizon_days": 30,
+   "predicted": "up",
+   "outcome": "up",
+   "hit": true,
+   "base_30": 45,
+   "now_30": 61
+  },
+  {
+   "date": "2026-11-29",
+   "sector_id": "sport",
+   "topic": "wearable",
+   "horizon_days": 30,
+   "predicted": "up",
+   "outcome": "flat",
+   "hit": false,
+   "base_30": 14,
+   "now_30": 15
   }
  ]
 }
