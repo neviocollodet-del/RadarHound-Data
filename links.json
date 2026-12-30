@@ -3,27 +3,27 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 314
+   "count": 324
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 273
+   "count": 277
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 144
+   "count": 148
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 102
+   "count": 106
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 58
+   "count": 60
   },
   {
    "a": "agentic",
@@ -43,12 +43,12 @@
   {
    "a": "reasoning",
    "b": "robotics",
-   "count": 34
+   "count": 35
   },
   {
    "a": "RAG",
    "b": "agentic",
-   "count": 32
+   "count": 33
   },
   {
    "a": "agentic",
@@ -78,7 +78,7 @@
   {
    "a": "humanoid",
    "b": "robotics",
-   "count": 19
+   "count": 20
   },
   {
    "a": "humanoid",

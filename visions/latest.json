@@ -1,24 +1,24 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "reasoning: accelerazione netta (2138 ora, 0 prima)",
+   "headline": "reasoning: accelerazione netta (2186 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 2138 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 2138 recenti, 0 precedenti, 2138 in 90 giorni, 5 fonti distinte.",
+    "In parole semplici: 'reasoning' ha 2186 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 2186 recenti, 0 precedenti, 2186 in 90 giorni, 5 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'A Tractable Circuit Zoo' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 2138 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1497 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 2186 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1530 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1497 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1530 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 2138 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 2186 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 2138 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: A Tractable Circuit Zoo; SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair.",
+    "why_now": "Momentum +100 su 2186 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants; CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "A Tractable Circuit Zoo",
-     "link": "https://arxiv.org/abs/2612.41599",
+     "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
+     "link": "https://arxiv.org/abs/2612.45853",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
-     "link": "https://arxiv.org/abs/2612.41797",
+     "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+     "link": "https://arxiv.org/abs/2612.45905",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Scaling Physical Intelligence through Verifiable Experience",
-     "link": "https://arxiv.org/abs/2612.41881",
+     "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+     "link": "https://arxiv.org/abs/2612.45923",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
-     "link": "https://arxiv.org/abs/2612.41943",
+     "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+     "link": "https://arxiv.org/abs/2612.46057",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
-     "link": "https://arxiv.org/abs/2612.42206",
+     "title": "LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments",
+     "link": "https://arxiv.org/abs/2612.46075",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
-     "link": "https://arxiv.org/abs/2612.42406",
+     "title": "Neural-to-Symbolic Web Content Extraction at Billion Scale",
+     "link": "https://arxiv.org/abs/2612.46084",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 2138,
+    "recent": 2186,
     "previous": 0,
-    "evidence_30": 1520
+    "evidence_30": 1472
    }
   },
   {
-   "headline": "automation: accelerazione netta (180 ora, 0 prima)",
+   "headline": "automation: accelerazione netta (182 ora, 0 prima)",
    "facts": [
-    "In parole semplici: 'automation' ha 180 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 180 recenti, 0 precedenti, 180 in 90 giorni, 4 fonti distinte.",
+    "In parole semplici: 'automation' ha 182 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti, da 4 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 182 recenti, 0 precedenti, 182 in 90 giorni, 4 fonti distinte.",
     "Momentum +100 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design' (arxiv-cs-ai)."
+    "Un segnale concreto tra le fonti: 'Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'automation' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 0 a 180 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~126 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 0 a 182 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~127 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~126 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~127 nuove evidenze su 'automation' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 180 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 182 evidenze e 4 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'automation': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +100 su 180 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design; Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents.",
+    "why_now": "Momentum +100 su 182 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel; Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'automation' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,8 +129,13 @@
    "topic": "automation",
    "sources": [
     {
-     "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
-     "link": "https://arxiv.org/abs/2612.44003",
+     "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+     "link": "https://arxiv.org/abs/2612.46393",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+     "link": "https://arxiv.org/abs/2612.45694",
      "source": "arxiv-cs-ai"
     },
     {
@@ -139,31 +144,26 @@
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You",
-     "link": "https://arxiv.org/abs/2612.44159",
+     "title": "W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation",
+     "link": "https://arxiv.org/abs/2612.43337",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+     "link": "https://arxiv.org/abs/2612.44003",
      "source": "arxiv-cs-ai"
     },
     {
      "title": "Can Human Adaptation Keep Pace with AI? A Dynamic Theory of Human--AI Substitution",
      "link": "https://arxiv.org/abs/2612.44253",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
-     "link": "https://arxiv.org/abs/2612.45002",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "QiMeng-CodeV-T1: Training EDA-Interactive Models for Multi-Task RTL Design",
-     "link": "https://arxiv.org/abs/2610.41225",
-     "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 180,
+    "recent": 182,
     "previous": 0,
-    "evidence_30": 128
+    "evidence_30": 125
    }
   },
   {
@@ -409,7 +409,7 @@
     "momentum": 93,
     "recent": 28,
     "previous": 1,
-    "evidence_30": 20
+    "evidence_30": 19
    }
   },
   {

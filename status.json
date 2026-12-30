@@ -1,15 +1,15 @@
 {
- "updated": 1798547813,
+ "updated": 1798631702,
  "sources": {
   "arxiv-cs-ai": {
-   "nuovi": 242,
-   "letti": 904,
-   "con_keyword": 289
+   "nuovi": 79,
+   "letti": 358,
+   "con_keyword": 104
   },
   "arxiv-cs-ro": {
-   "nuovi": 82,
-   "letti": 307,
-   "con_keyword": 98
+   "nuovi": 34,
+   "letti": 125,
+   "con_keyword": 44
   },
   "huggingface-blog": {
    "nuovi": 0,
@@ -37,7 +37,7 @@
    "con_keyword": 5
   },
   "github:ai-agent": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:llm": {
@@ -45,7 +45,7 @@
    "letti": 20
   },
   "github:robotics": {
-   "nuovi": 0,
+   "nuovi": 1,
    "letti": 20
   },
   "github:supply-chain": {
@@ -53,7 +53,7 @@
    "letti": 20
   },
   "github:logistics": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 20
   },
   "github:warehouse": {
@@ -61,25 +61,31 @@
    "letti": 20
   },
   "github:wearable": {
-   "nuovi": 2,
+   "nuovi": 0,
    "letti": 20
   },
   "github:smartwatch": {
+   "nuovi": 2,
+   "letti": 20
+  },
+  "github:running": {
    "nuovi": 1,
    "letti": 20
   },
-  "github:running": "errore: HTTP Error 403: rate limit exceeded",
   "arxiv-api:cs.AI": {
-   "nuovi": 21,
+   "nuovi": 19,
    "letti": 50
   },
-  "arxiv-api:cs.RO": "errore: The read operation timed out",
+  "arxiv-api:cs.RO": {
+   "nuovi": 13,
+   "letti": 50
+  },
   "arxiv-api:cs.SY": {
    "nuovi": 0,
    "letti": 0
   },
   "arxiv-api:q-bio.NC": {
-   "nuovi": 1,
+   "nuovi": 0,
    "letti": 50
   },
   "devto:ai": {
@@ -95,11 +101,11 @@
    "letti": 20
   },
   "devto:devops": {
-   "nuovi": 0,
+   "nuovi": 3,
    "letti": 20
   },
   "devto:productivity": {
-   "nuovi": 2,
+   "nuovi": 0,
    "letti": 20
   },
   "devto:fitness": {
