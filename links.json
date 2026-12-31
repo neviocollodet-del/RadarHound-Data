@@ -3,42 +3,42 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 324
+   "count": 338
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 277
+   "count": 282
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 148
+   "count": 150
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 106
+   "count": 110
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 60
+   "count": 62
   },
   {
    "a": "agentic",
    "b": "fine-tuning",
-   "count": 42
+   "count": 43
   },
   {
    "a": "RAG",
    "b": "reasoning",
-   "count": 35
+   "count": 37
   },
   {
    "a": "agentic",
    "b": "robotics",
-   "count": 35
+   "count": 36
   },
   {
    "a": "reasoning",
@@ -48,7 +48,12 @@
   {
    "a": "RAG",
    "b": "agentic",
-   "count": 33
+   "count": 34
+  },
+  {
+   "a": "multimodal",
+   "b": "robotics",
+   "count": 30
   },
   {
    "a": "agentic",
@@ -59,11 +64,6 @@
    "a": "agentic",
    "b": "humanoid",
    "count": 28
-  },
-  {
-   "a": "multimodal",
-   "b": "robotics",
-   "count": 27
   },
   {
    "a": "automation",
@@ -78,7 +78,7 @@
   {
    "a": "humanoid",
    "b": "robotics",
-   "count": 20
+   "count": 22
   },
   {
    "a": "humanoid",

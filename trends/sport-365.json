@@ -2,7 +2,7 @@
  "sector_id": "sport",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 147,
+ "items_scanned": 151,
  "items": [
   {
    "topic": "wearable",
@@ -50,7 +50,6 @@
    "previous_count": 67,
    "momentum": 18,
    "history30": [
-    2,
     0,
     0,
     0,
@@ -77,11 +76,12 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
    ],
-   "delta7": 1,
+   "delta7": -3,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -135,7 +135,6 @@
     0,
     0,
     0,
-    0,
     2,
     0,
     1,
@@ -160,16 +159,23 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": -1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "running shoe",
-   "evidence_count": 46,
+   "evidence_count": 47,
    "sources": [
+    {
+     "title": "shengshengwo/EasyRun-yunyundong (5 stelle GitHub)",
+     "link": "https://github.com/shengshengwo/EasyRun-yunyundong",
+     "source": "github",
+     "published": 1798553963
+    },
     {
      "title": "Your first two weeks of running in the heat",
      "link": "https://dev.to/heatbot/your-first-two-weeks-of-running-in-the-heat-4ej2",
@@ -199,20 +205,13 @@
      "link": "https://dev.to/heatbot/strava-weather-apps-compared-2026-klimat-strautomator-activityfix-and-solaro-heatbot-e9b",
      "source": "dev.to",
      "published": 1798067438
-    },
-    {
-     "title": "Planning Race Pace: Turning a Finish-Time Goal into Splits",
-     "link": "https://dev.to/jack_mick_307b3785a678bd6/planning-race-pace-turning-a-finish-time-goal-into-splits-45dh",
-     "source": "dev.to",
-     "published": 1797917648
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 44,
+   "recent_count": 45,
    "previous_count": 2,
    "momentum": 91,
    "history30": [
-    0,
     0,
     0,
     2,
@@ -240,10 +239,11 @@
     0,
     0,
     0,
+    1,
     0,
     0
    ],
-   "delta7": -6,
+   "delta7": -5,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -300,8 +300,26 @@
   },
   {
    "topic": "training load",
-   "evidence_count": 34,
+   "evidence_count": 37,
    "sources": [
+    {
+     "title": "Garmin Focus Modes: Achieving Zen on Your Wrist",
+     "link": "https://dev.to/ritvik-nag/garmin-focus-modes-achieving-zen-on-your-wrist-nfn",
+     "source": "dev.to",
+     "published": 1798691111
+    },
+    {
+     "title": "How to Build a Lean Body Mass Calculator in JavaScript",
+     "link": "https://dev.to/nadiapatel_fitsums/how-to-build-a-lean-body-mass-calculator-in-javascript-20fn",
+     "source": "dev.to",
+     "published": 1798635637
+    },
+    {
+     "title": "How to Build a Barbell Plate Calculator in Vanilla JavaScript (kg and lb)",
+     "link": "https://dev.to/overloadlab/how-to-build-a-barbell-plate-calculator-in-vanilla-javascript-kg-and-lb-32p2",
+     "source": "dev.to",
+     "published": 1798599330
+    },
     {
      "title": "How the DOTS powerlifting score actually works (with the maths)",
      "link": "https://dev.to/sagheer_muhammad/how-the-dots-powerlifting-score-actually-works-with-the-maths-hb2",
@@ -319,32 +337,13 @@
      "link": "https://dev.to/sergheipogor/your-biggest-muscle-is-asleep-in-your-office-chair-2dkn",
      "source": "dev.to",
      "published": 1798098477
-    },
-    {
-     "title": "Building Halley Fit: an AI strength coach that only changes what you allow",
-     "link": "https://dev.to/sabloger/building-halley-fit-an-ai-strength-coach-that-only-changes-what-you-allow-1e67",
-     "source": "dev.to",
-     "published": 1797807881
-    },
-    {
-     "title": "A round timer that does not drift: end times, not setInterval counting",
-     "link": "https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e",
-     "source": "dev.to",
-     "published": 1797757200
-    },
-    {
-     "title": "Deload Signal: A Training Agent That Shows Its Evidence Before Touching Your Routine",
-     "link": "https://dev.to/17291856/deload-signal-a-training-agent-that-shows-its-evidence-before-touching-your-routine-e5f",
-     "source": "dev.to",
-     "published": 1797681638
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 29,
+   "recent_count": 32,
    "previous_count": 5,
-   "momentum": 71,
+   "momentum": 73,
    "history30": [
-    2,
     0,
     0,
     0,
@@ -354,28 +353,29 @@
     0,
     0,
     1,
-    0,
-    4,
-    0,
-    0,
+    3,
     1,
-    2,
+    0,
+    0,
     1,
     2,
+    1,
+    3,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
     2,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
     0
    ],
-   "delta7": -5,
+   "delta7": -1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -425,7 +425,6 @@
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -448,6 +447,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -544,7 +544,7 @@
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    1,
+    0,
     0,
     0,
     0,
