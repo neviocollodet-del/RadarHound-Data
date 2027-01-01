@@ -1,19 +1,6 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "combos": [
-    {
-      "title": "Agent Orchestrator + Firecrawl",
-      "hypothesis": "Usa 'Agent Orchestrator' (windows) per la fase di raccolta/preparazione e 'Firecrawl' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 100,
-      "skills": [
-        "orchestratorinc__agent-orchestrator",
-        "firecrawl__firecrawl"
-      ],
-      "categories": [
-        "windows",
-        "automation"
-      ]
-    },
     {
       "title": "Pdfcraft + Orca",
       "hypothesis": "Usa 'Pdfcraft' (pdf) per la fase di raccolta/preparazione e 'Orca' (agents) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
@@ -28,12 +15,12 @@
       ]
     },
     {
-      "title": "Orca + Local Deep Research",
-      "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Local Deep Research' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 93.9,
+      "title": "Orca + Openknowledge",
+      "hypothesis": "Usa 'Orca' (agents) per la fase di raccolta/preparazione e 'Openknowledge' (research) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 94.4,
       "skills": [
         "stablyai__orca",
-        "learningcircuit__local-deep-research"
+        "inkeep__openknowledge"
       ],
       "categories": [
         "agents",
@@ -41,11 +28,11 @@
       ]
     },
     {
-      "title": "Once Home + Pdfcraft",
-      "hypothesis": "Usa 'Once Home' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
-      "score": 74.0,
+      "title": "Artefact + Pdfcraft",
+      "hypothesis": "Usa 'Artefact' (android) per la fase di raccolta/preparazione e 'Pdfcraft' (pdf) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 88.3,
       "skills": [
-        "fk0u__once-home",
+        "artefactapp__artefact",
         "storytold__pdfcraft"
       ],
       "categories": [
@@ -54,29 +41,42 @@
       ]
     },
     {
-      "title": "Claude Mem + Firecrawl",
-      "hypothesis": "Usa 'Claude Mem' (skills) per la fase di raccolta/preparazione e 'Firecrawl' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Agent Orchestrator + Awesome Free Ai Apis",
+      "hypothesis": "Usa 'Agent Orchestrator' (windows) per la fase di raccolta/preparazione e 'Awesome Free Ai Apis' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 67.5,
       "skills": [
-        "thedotmack__claude-mem",
-        "firecrawl__firecrawl"
+        "orchestratorinc__agent-orchestrator",
+        "7shdcd77cb-ship-it__awesome-free-ai-apis"
       ],
       "categories": [
-        "skills",
+        "windows",
         "automation"
       ]
     },
     {
-      "title": "Claude Mem + Agent Orchestrator",
-      "hypothesis": "Usa 'Claude Mem' (skills) per la fase di raccolta/preparazione e 'Agent Orchestrator' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "title": "Archify + Agent Orchestrator",
+      "hypothesis": "Usa 'Archify' (skills) per la fase di raccolta/preparazione e 'Agent Orchestrator' (windows) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
       "score": 67.5,
       "skills": [
-        "thedotmack__claude-mem",
+        "tt-a1i__archify",
         "orchestratorinc__agent-orchestrator"
       ],
       "categories": [
         "skills",
         "windows"
+      ]
+    },
+    {
+      "title": "Archify + Awesome Free Ai Apis",
+      "hypothesis": "Usa 'Archify' (skills) per la fase di raccolta/preparazione e 'Awesome Free Ai Apis' (automation) per trasformare il risultato in output concreto: il collegamento rende il flusso unico invece di due strumenti separati.",
+      "score": 35.0,
+      "skills": [
+        "tt-a1i__archify",
+        "7shdcd77cb-ship-it__awesome-free-ai-apis"
+      ],
+      "categories": [
+        "skills",
+        "automation"
       ]
     }
   ]

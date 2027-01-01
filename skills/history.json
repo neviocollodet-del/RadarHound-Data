@@ -5,8 +5,8 @@
    "s": 185882
   },
   {
-   "d": "2026-12-31",
-   "s": 227640
+   "d": "2027-01-01",
+   "s": 229202
   }
  ],
  "NousResearch/hermes-agent": [
@@ -33,8 +33,8 @@
    "s": 870
   },
   {
-   "d": "2026-12-31",
-   "s": 8356
+   "d": "2027-01-01",
+   "s": 8534
   }
  ],
  "agentes-chat/agentes-chat": [
@@ -55,8 +55,8 @@
    "s": 1421
   },
   {
-   "d": "2026-12-31",
-   "s": 2185
+   "d": "2027-01-01",
+   "s": 2224
   }
  ],
  "felipemarifelipemari-sudo/xtream-codes-deployment-tool": [
@@ -113,8 +113,8 @@
    "s": 23399
   },
   {
-   "d": "2026-12-31",
-   "s": 25084
+   "d": "2027-01-01",
+   "s": 25159
   }
  ],
  "alam00000/bentopdf": [
@@ -145,6 +145,10 @@
   {
    "d": "2026-12-15",
    "s": 1074
+  },
+  {
+   "d": "2027-01-01",
+   "s": 1226
   }
  ],
  "angelbot-ai/TeamSync-PDF-Viewer": [
@@ -273,7 +277,7 @@
    "s": 213
   },
   {
-   "d": "2026-12-31",
+   "d": "2027-01-01",
    "s": 242
   }
  ],
@@ -337,8 +341,8 @@
    "s": 15882
   },
   {
-   "d": "2026-12-31",
-   "s": 16355
+   "d": "2027-01-01",
+   "s": 16386
   }
  ],
  "DeciTerrapinHex/minibin-recycle-bin-cleaner": [
@@ -363,6 +367,10 @@
   {
    "d": "2026-12-15",
    "s": 9003
+  },
+  {
+   "d": "2027-01-01",
+   "s": 10125
   }
  ],
  "simstudioai/sim": [
@@ -375,10 +383,6 @@
   {
    "d": "2026-12-15",
    "s": 220732
-  },
-  {
-   "d": "2026-12-31",
-   "s": 226949
   }
  ],
  "readest/readest": [
@@ -387,8 +391,8 @@
    "s": 27373
   },
   {
-   "d": "2026-12-31",
-   "s": 27986
+   "d": "2027-01-01",
+   "s": 28048
   }
  ],
  "run-llama/liteparse": [
@@ -403,14 +407,18 @@
    "s": 85242
   },
   {
-   "d": "2026-12-31",
-   "s": 90249
+   "d": "2027-01-01",
+   "s": 90890
   }
  ],
  "inkeep/openknowledge": [
   {
    "d": "2026-12-15",
    "s": 5008
+  },
+  {
+   "d": "2027-01-01",
+   "s": 5077
   }
  ],
  "eugeniughelbur/obsidian-second-brain": [
@@ -423,6 +431,10 @@
   {
    "d": "2026-12-15",
    "s": 382
+  },
+  {
+   "d": "2027-01-01",
+   "s": 393
   }
  ],
  "lode-notes/lode": [
@@ -443,8 +455,8 @@
    "s": 9799
   },
   {
-   "d": "2026-12-31",
-   "s": 9927
+   "d": "2027-01-01",
+   "s": 9931
   }
  ],
  "PapilotAI/papilot": [
@@ -453,8 +465,8 @@
    "s": 535
   },
   {
-   "d": "2026-12-31",
-   "s": 613
+   "d": "2027-01-01",
+   "s": 614
   }
  ],
  "dw-dengwei/daily-arXiv-ai-enhanced": [
@@ -463,274 +475,256 @@
    "s": 3057
   }
  ],
- "thedotmack/claude-mem": [
-  {
-   "d": "2026-12-31",
-   "s": 124745
-  }
- ],
  "tt-a1i/archify": [
   {
-   "d": "2026-12-31",
-   "s": 116161
+   "d": "2027-01-01",
+   "s": 116551
   }
  ],
- "farrashaykar/not-just-x": [
+ "pbakaus/impeccable": [
   {
-   "d": "2026-12-31",
-   "s": 667
+   "d": "2027-01-01",
+   "s": 134913
   }
  ],
- "EL4CTEO/fast-anything": [
+ "LeoBernazzoli/co-op": [
   {
-   "d": "2026-12-31",
-   "s": 8738
+   "d": "2027-01-01",
+   "s": 1014
   }
  ],
- "nexu-io/opentv": [
+ "mutonby/openshorts": [
   {
-   "d": "2026-12-31",
-   "s": 2964
+   "d": "2027-01-01",
+   "s": 11037
+  }
+ ],
+ "NVIDIA/SkillEvaluator": [
+  {
+   "d": "2027-01-01",
+   "s": 5483
   }
  ],
  "tradermonty/claude-trading-skills": [
   {
-   "d": "2026-12-31",
-   "s": 11499
-  }
- ],
- "PerryLink/dsh-skill-graft": [
-  {
-   "d": "2026-12-31",
-   "s": 14
-  }
- ],
- "nazeeh111/blood-anything": [
-  {
-   "d": "2026-12-31",
-   "s": 35
-  }
- ],
- "ccch1mneyyy/dsh-Go": [
-  {
-   "d": "2026-12-31",
-   "s": 86864
-  }
- ],
- "komi-store/komi-store": [
-  {
-   "d": "2026-12-31",
-   "s": 28695
-  }
- ],
- "tuancookiez-hub/bone-native": [
-  {
-   "d": "2026-12-31",
-   "s": 105
-  }
- ],
- "maxrave-dev/SimpMusic": [
-  {
-   "d": "2026-12-31",
-   "s": 15392
-  }
- ],
- "sameerasw/essentials": [
-  {
-   "d": "2026-12-31",
-   "s": 4413
-  }
- ],
- "chongyangzhang92-hub/codex-go": [
-  {
-   "d": "2026-12-31",
-   "s": 174
-  }
- ],
- "jemcik/JemRec": [
-  {
-   "d": "2026-12-31",
-   "s": 211
-  }
- ],
- "madriztra/Madify": [
-  {
-   "d": "2026-12-31",
-   "s": 916
-  }
- ],
- "PurpleDoubleD/locally-uncensored": [
-  {
-   "d": "2026-12-31",
-   "s": 10778
-  }
- ],
- "xevrion/hatchzip": [
-  {
-   "d": "2026-12-31",
-   "s": 4398
-  }
- ],
- "Buggo404/RID-Uninstaller": [
-  {
-   "d": "2026-12-31",
-   "s": 1149
-  }
- ],
- "mengdehong/GiliGili": [
-  {
-   "d": "2026-12-31",
-   "s": 483
-  }
- ],
- "dreamshiftdev/dreamshift": [
-  {
-   "d": "2026-12-31",
-   "s": 596
-  }
- ],
- "CheatoOfficial/PascalVice": [
-  {
-   "d": "2026-12-31",
-   "s": 11
-  }
- ],
- "cheaper-inference/OmniRoute": [
-  {
-   "d": "2026-12-31",
-   "s": 98259
-  }
- ],
- "corsairdev/corsair": [
-  {
-   "d": "2026-12-31",
-   "s": 15525
-  }
- ],
- "Fei-Craft/DS-Bot": [
-  {
-   "d": "2026-12-31",
-   "s": 11227
-  }
- ],
- "microsoft/FreeHand": [
-  {
-   "d": "2026-12-31",
-   "s": 15502
-  }
- ],
- "Zen-Labs-Corp/hatamoto": [
-  {
-   "d": "2026-12-31",
-   "s": 2635
-  }
- ],
- "Jonnyhlkw/muse-xkit": [
-  {
-   "d": "2026-12-31",
-   "s": 893
-  }
- ],
- "context-dot-dev/blood-browser": [
-  {
-   "d": "2026-12-31",
-   "s": 5734
-  }
- ],
- "apify/apify-mcp-server": [
-  {
-   "d": "2026-12-31",
-   "s": 23341
+   "d": "2027-01-01",
+   "s": 11540
   }
  ],
  "The-Web-Scraping-Insider/awesome-web-scraping-skills": [
   {
-   "d": "2026-12-31",
-   "s": 342
+   "d": "2027-01-01",
+   "s": 346
   }
  ],
- "Lilydalemotors/yimstuff-lua-automation": [
+ "ClickHouse/loom": [
   {
-   "d": "2026-12-31",
-   "s": 165
+   "d": "2027-01-01",
+   "s": 415
   }
  ],
- "alexanderwagner-star/bricscad-v24-platinum": [
+ "ccch1mneyyy/dsh-Go": [
   {
-   "d": "2026-12-31",
-   "s": 118
+   "d": "2027-01-01",
+   "s": 88250
   }
  ],
- "leeguooooo/shikigami": [
+ "komi-store/komi-store": [
   {
-   "d": "2026-12-31",
-   "s": 35
+   "d": "2027-01-01",
+   "s": 28987
   }
  ],
- "pcescritorio407-crypto/abbyy-ocr-pro": [
+ "biolend83/tubehaus": [
   {
-   "d": "2026-12-31",
+   "d": "2027-01-01",
+   "s": 3815
+  }
+ ],
+ "Boostryx/getter": [
+  {
+   "d": "2027-01-01",
+   "s": 142
+  }
+ ],
+ "kilolonion/agent-vscreen": [
+  {
+   "d": "2027-01-01",
+   "s": 430
+  }
+ ],
+ "maxrave-dev/SimpMusic": [
+  {
+   "d": "2027-01-01",
+   "s": 15420
+  }
+ ],
+ "Wraithborn/lingjie-agent-hub": [
+  {
+   "d": "2027-01-01",
+   "s": 183
+  }
+ ],
+ "cheditx/apple-music-rust": [
+  {
+   "d": "2027-01-01",
+   "s": 525
+  }
+ ],
+ "dreamshiftdev/dreamshift": [
+  {
+   "d": "2027-01-01",
+   "s": 615
+  }
+ ],
+ "mengdehong/GiliGili": [
+  {
+   "d": "2027-01-01",
+   "s": 533
+  }
+ ],
+ "adamzaziz/aoe2de-optimizer-cebelen": [
+  {
+   "d": "2027-01-01",
    "s": 133
   }
  ],
- "XxGosRaderxX/ilovepdf-prem-balerin": [
+ "Gentleman-Programming/gentle-shell-gpui": [
   {
-   "d": "2026-12-31",
-   "s": 132
+   "d": "2027-01-01",
+   "s": 905
   }
  ],
- "liuguowei4/LocalDoc": [
+ "CheatoOfficial/PascalVice": [
   {
-   "d": "2026-12-31",
-   "s": 470
+   "d": "2027-01-01",
+   "s": 17
+  }
+ ],
+ "milind-soni/OpenMausBot": [
+  {
+   "d": "2027-01-01",
+   "s": 33835
+  }
+ ],
+ "expo/exact": [
+  {
+   "d": "2027-01-01",
+   "s": 6609
+  }
+ ],
+ "LibreChat-AI/LibreChat": [
+  {
+   "d": "2027-01-01",
+   "s": 48810
+  }
+ ],
+ "mirabase/mirabase": [
+  {
+   "d": "2027-01-01",
+   "s": 2262
+  }
+ ],
+ "7shdcd77cb-ship-it/awesome-free-ai-apis": [
+  {
+   "d": "2027-01-01",
+   "s": 355
+  }
+ ],
+ "context-dot-dev/blood-browser": [
+  {
+   "d": "2027-01-01",
+   "s": 6116
+  }
+ ],
+ "lexmount/moli": [
+  {
+   "d": "2027-01-01",
+   "s": 25776
+  }
+ ],
+ "Peakveimagine/stealth-x-auto-farm": [
+  {
+   "d": "2027-01-01",
+   "s": 92
+  }
+ ],
+ "DiameterGiraffe/anime-vanguard-auto-farm": [
+  {
+   "d": "2027-01-01",
+   "s": 92
+  }
+ ],
+ "babalae/better-genshin-impact": [
+  {
+   "d": "2027-01-01",
+   "s": 19402
+  }
+ ],
+ "datajuicer/data-juicer": [
+  {
+   "d": "2027-01-01",
+   "s": 7377
+  }
+ ],
+ "ArteVisualenVivo/fabric-pipeline-express-7": [
+  {
+   "d": "2027-01-01",
+   "s": 111
+  }
+ ],
+ "ruizdani24/pdfsam-visual-pro": [
+  {
+   "d": "2027-01-01",
+   "s": 215
   }
  ],
  "badgujarkunal93-blip/rustpdf": [
   {
-   "d": "2026-12-31",
-   "s": 216
+   "d": "2027-01-01",
+   "s": 249
+  }
+ ],
+ "iagoesteevezz/toysRust": [
+  {
+   "d": "2027-01-01",
+   "s": 573
+  }
+ ],
+ "Valen-Team/Valen-Skydive": [
+  {
+   "d": "2027-01-01",
+   "s": 933
   }
  ],
  "TargetZero1/paperbat": [
   {
-   "d": "2026-12-31",
-   "s": 1531
+   "d": "2027-01-01",
+   "s": 1625
   }
  ],
- "siyuan-note/siyuan": [
+ "Ciao1019/ArcMD": [
   {
-   "d": "2026-12-31",
-   "s": 47922
+   "d": "2027-01-01",
+   "s": 2323
+  }
+ ],
+ "tianma-if/edgeever": [
+  {
+   "d": "2027-01-01",
+   "s": 4799
   }
  ],
  "TriliumNext/Trilium": [
   {
-   "d": "2026-12-31",
-   "s": 39784
+   "d": "2027-01-01",
+   "s": 39791
   }
  ],
- "leafen-org/leafen": [
+ "whitegivecraig/NoteForge": [
   {
-   "d": "2026-12-31",
-   "s": 166
-  }
- ],
- "xuzhougeng/WispStudy": [
-  {
-   "d": "2026-12-31",
-   "s": 131
-  }
- ],
- "Parth-Kinkar/openink": [
-  {
-   "d": "2026-12-31",
-   "s": 62
-  }
- ],
- "Luciole-Studio/Misaka-Agent": [
-  {
-   "d": "2026-12-31",
-   "s": 259
+   "d": "2027-01-01",
+   "s": 6
   }
  ]
 }
