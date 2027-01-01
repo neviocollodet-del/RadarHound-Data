@@ -2,55 +2,54 @@
  "sector_id": "ai-tech",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 6187,
+ "items_scanned": 6355,
  "items": [
   {
    "topic": "agentic",
-   "evidence_count": 4913,
+   "evidence_count": 4929,
    "sources": [
     {
-     "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-     "link": "https://arxiv.org/abs/2612.47202",
+     "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+     "link": "https://arxiv.org/abs/2612.49532",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-     "link": "https://arxiv.org/abs/2612.47277",
+     "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+     "link": "https://arxiv.org/abs/2612.50420",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
-     "link": "https://arxiv.org/abs/2612.47560",
+     "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+     "link": "https://arxiv.org/abs/2612.49288",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Scaling by Stacking: From Repository History to ML System Design Tasks",
-     "link": "https://arxiv.org/abs/2612.47838",
+     "title": "Competitive Agentic Shopping May Hurt Consumers",
+     "link": "https://arxiv.org/abs/2612.49572",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
-     "link": "https://arxiv.org/abs/2612.47992",
+     "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+     "link": "https://arxiv.org/abs/2612.49614",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
-     "link": "https://arxiv.org/abs/2612.48111",
+     "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+     "link": "https://arxiv.org/abs/2612.49805",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     }
    ],
    "independent_source_labels": 7,
-   "recent_count": 2760,
-   "previous_count": 2153,
+   "recent_count": 2770,
+   "previous_count": 2159,
    "momentum": 12,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -69,26 +68,33 @@
     7,
     0,
     23,
-    68,
-    38,
+    69,
+    37,
     41,
     33,
     0,
     0,
     0,
     59,
-    25,
-    24,
+    27,
+    23,
+    16,
     0
    ],
-   "delta7": -102,
-   "duplicates_removed": 142,
+   "delta7": -78,
+   "duplicates_removed": 145,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 3769,
+   "evidence_count": 3772,
    "sources": [
+    {
+     "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+     "link": "https://arxiv.org/abs/2612.49975",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
+    },
     {
      "title": "Machine Studying",
      "link": "https://arxiv.org/abs/2612.47254",
@@ -118,20 +124,13 @@
      "link": "https://arxiv.org/abs/2612.46256v1",
      "source": "arxiv-api",
      "published": 1798535391
-    },
-    {
-     "title": "Design of a Sound Static Analyzer with an AI Agent",
-     "link": "https://arxiv.org/abs/2612.44039",
-     "source": "arxiv-cs-ai",
-     "published": 1798520400
     }
    ],
    "independent_source_labels": 7,
-   "recent_count": 1665,
-   "previous_count": 2104,
+   "recent_count": 1660,
+   "previous_count": 2112,
    "momentum": -12,
    "history30": [
-    1,
     2,
     3,
     0,
@@ -154,65 +153,65 @@
     1,
     7,
     1,
-    0,
+    1,
     0,
     1,
     7,
     1,
     3,
+    1,
     0
    ],
-   "delta7": -11,
+   "delta7": -8,
    "duplicates_removed": 10,
    "score_status": "ok"
   },
   {
    "topic": "reasoning",
-   "evidence_count": 2245,
+   "evidence_count": 2312,
    "sources": [
     {
-     "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-     "link": "https://arxiv.org/abs/2612.47207",
+     "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+     "link": "https://arxiv.org/abs/2612.49335",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
-     "link": "https://arxiv.org/abs/2612.47526",
+     "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+     "link": "https://arxiv.org/abs/2612.49431",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
-     "link": "https://arxiv.org/abs/2612.47735",
+     "title": "Progress-Aware Action Generation and Selection for Web Agents",
+     "link": "https://arxiv.org/abs/2612.49652",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
-     "link": "https://arxiv.org/abs/2612.47801",
+     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+     "link": "https://arxiv.org/abs/2612.49873",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
-     "link": "https://arxiv.org/abs/2612.47859",
+     "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+     "link": "https://arxiv.org/abs/2612.49909",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
-     "link": "https://arxiv.org/abs/2612.48039",
+     "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+     "link": "https://arxiv.org/abs/2612.50002",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 2243,
+   "recent_count": 2310,
    "previous_count": 2,
    "momentum": 100,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -231,69 +230,69 @@
     11,
     0,
     52,
-    143,
-    80,
+    144,
+    79,
     62,
     50,
     0,
     0,
     0,
     136,
-    44,
-    56,
+    46,
+    54,
+    67,
     0
    ],
-   "delta7": -162,
-   "duplicates_removed": 253,
+   "delta7": -84,
+   "duplicates_removed": 272,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 1451,
+   "evidence_count": 1476,
    "sources": [
     {
-     "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
-     "link": "https://arxiv.org/abs/2612.47735",
+     "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+     "link": "https://arxiv.org/abs/2612.49306",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
-     "link": "https://arxiv.org/abs/2612.48086",
+     "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+     "link": "https://arxiv.org/abs/2612.50494",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models",
-     "link": "https://arxiv.org/abs/2612.47836",
+     "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+     "link": "https://arxiv.org/abs/2612.50643",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
-     "link": "https://arxiv.org/abs/2612.48206",
+     "title": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+     "link": "https://arxiv.org/abs/2612.49550",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
-     "link": "https://arxiv.org/abs/2612.48247",
+     "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+     "link": "https://arxiv.org/abs/2612.49913",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
-     "link": "https://arxiv.org/abs/2612.48287",
+     "title": "Computer Vision for Education in the Era of Multimodal Foundation Models",
+     "link": "https://arxiv.org/abs/2612.49915",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 1263,
-   "previous_count": 188,
-   "momentum": 74,
+   "recent_count": 1290,
+   "previous_count": 186,
+   "momentum": 75,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -320,61 +319,61 @@
     0,
     0,
     72,
-    20,
-    18,
+    22,
+    16,
+    28,
     0
    ],
-   "delta7": -79,
-   "duplicates_removed": 148,
+   "delta7": -44,
+   "duplicates_removed": 157,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 1076,
+   "evidence_count": 1092,
    "sources": [
     {
-     "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
-     "link": "https://arxiv.org/abs/2612.47560",
+     "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+     "link": "https://arxiv.org/abs/2612.49353",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
-     "link": "https://arxiv.org/abs/2612.48558",
+     "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+     "link": "https://arxiv.org/abs/2612.49778",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-     "link": "https://arxiv.org/abs/2612.48956",
+     "title": "Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing",
+     "link": "https://arxiv.org/abs/2612.49949",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection",
-     "link": "https://arxiv.org/abs/2612.47773",
+     "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing",
+     "link": "https://arxiv.org/abs/2612.50109",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
-     "link": "https://arxiv.org/abs/2612.48287",
+     "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+     "link": "https://arxiv.org/abs/2612.50434",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks",
-     "link": "https://arxiv.org/abs/2612.48396",
+     "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavi",
+     "link": "https://arxiv.org/abs/2612.50728",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 916,
+   "recent_count": 932,
    "previous_count": 160,
-   "momentum": 70,
+   "momentum": 71,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -402,60 +401,60 @@
     0,
     47,
     14,
-    11,
+    12,
+    16,
     0
    ],
-   "delta7": -64,
-   "duplicates_removed": 85,
+   "delta7": -43,
+   "duplicates_removed": 87,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 874,
+   "evidence_count": 879,
    "sources": [
     {
-     "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
-     "link": "https://arxiv.org/abs/2612.48680",
+     "title": "Network World Models as Environments for Algorithm Design on Complex Systems",
+     "link": "https://arxiv.org/abs/2610.01048",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Zero-shot Puncture Detection for Soft Robots with a Single IMU",
-     "link": "https://arxiv.org/abs/2612.47452",
+     "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+     "link": "https://arxiv.org/abs/2612.49425",
      "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
-     "link": "https://arxiv.org/abs/2612.47654",
+     "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+     "link": "https://arxiv.org/abs/2612.49708",
      "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "published": 1798779600
+    },
+    {
+     "title": "docslab: human-robot interaction through documentation",
+     "link": "https://arxiv.org/abs/2612.50845",
+     "source": "arxiv-cs-ro",
+     "published": 1798779600
+    },
+    {
+     "title": "Is Control a Solved Problem in Aerial Robotics? A History of Design and Control, from the Quadrotor of 1907 to the Golden Decade of Multirot",
+     "link": "https://arxiv.org/abs/2612.47499",
+     "source": "arxiv-cs-ro",
+     "published": 1798779600
     },
     {
      "title": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
      "link": "https://arxiv.org/abs/2612.47917",
      "source": "arxiv-cs-ro",
      "published": 1798693200
-    },
-    {
-     "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
-     "link": "https://arxiv.org/abs/2612.48582",
-     "source": "arxiv-cs-ro",
-     "published": 1798693200
-    },
-    {
-     "title": "MarisSim: A Physics-Based Simulator for Coherent Forward-Looking Sonar Imaging",
-     "link": "https://arxiv.org/abs/2612.48631",
-     "source": "arxiv-cs-ro",
-     "published": 1798693200
     }
    ],
    "independent_source_labels": 6,
-   "recent_count": 621,
+   "recent_count": 626,
    "previous_count": 253,
    "momentum": 42,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -468,15 +467,15 @@
     0,
     12,
     17,
-    11,
+    12,
     10,
     9,
     0,
     0,
     6,
     15,
-    6,
-    4,
+    7,
+    3,
     7,
     0,
     0,
@@ -484,59 +483,59 @@
     12,
     4,
     10,
+    5,
     0
    ],
-   "delta7": -12,
-   "duplicates_removed": 88,
+   "delta7": -7,
+   "duplicates_removed": 89,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 644,
+   "evidence_count": 654,
    "sources": [
     {
-     "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-     "link": "https://arxiv.org/abs/2612.49157",
+     "title": "Coordinated Humanoid Manipulation with Choice Policies",
+     "link": "https://arxiv.org/abs/2512.25072",
      "source": "arxiv-cs-ai",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "One Trajectory, Whole-Body Control",
-     "link": "https://arxiv.org/abs/2612.47406",
-     "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "title": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
+     "link": "https://arxiv.org/abs/2603.26660",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
     },
     {
-     "title": "Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients",
-     "link": "https://arxiv.org/abs/2612.47591",
-     "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+     "link": "https://arxiv.org/abs/2612.05666",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
     },
     {
-     "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
-     "link": "https://arxiv.org/abs/2612.47654",
+     "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
+     "link": "https://arxiv.org/abs/2612.49972",
      "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "Test-Time Morphology Adaptation for Shared Model-Based Control",
-     "link": "https://arxiv.org/abs/2612.48252",
+     "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+     "link": "https://arxiv.org/abs/2612.50021",
      "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "published": 1798779600
     },
     {
-     "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
-     "link": "https://arxiv.org/abs/2612.49114",
+     "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+     "link": "https://arxiv.org/abs/2612.50194",
      "source": "arxiv-cs-ro",
-     "published": 1798693200
+     "published": 1798779600
     }
    ],
    "independent_source_labels": 5,
-   "recent_count": 488,
-   "previous_count": 156,
+   "recent_count": 497,
+   "previous_count": 157,
    "momentum": 52,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -551,8 +550,8 @@
     18,
     9,
     8,
-    6,
-    3,
+    7,
+    2,
     0,
     4,
     25,
@@ -563,18 +562,25 @@
     0,
     0,
     22,
-    6,
     7,
+    6,
+    10,
     0
    ],
-   "delta7": -24,
-   "duplicates_removed": 107,
+   "delta7": -11,
+   "duplicates_removed": 115,
    "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 184,
+   "evidence_count": 186,
    "sources": [
+    {
+     "title": "IndustryCode: A Benchmark for Industry Code Generation",
+     "link": "https://arxiv.org/abs/2604.02729",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
+    },
     {
      "title": "Toward Efficient LLM Agents for Emulator-Based Network Experiment Automation",
      "link": "https://arxiv.org/abs/2612.48025",
@@ -604,20 +610,13 @@
      "link": "https://arxiv.org/abs/2612.43337",
      "source": "arxiv-cs-ro",
      "published": 1798520400
-    },
-    {
-     "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
-     "link": "https://arxiv.org/abs/2612.44003",
-     "source": "arxiv-cs-ai",
-     "published": 1798520400
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 184,
+   "recent_count": 186,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    0,
     2,
     1,
     0,
@@ -626,7 +625,7 @@
     5,
     2,
     2,
-    0,
+    1,
     1,
     6,
     13,
@@ -646,6 +645,7 @@
     9,
     2,
     1,
+    1,
     0
    ],
    "delta7": -23,
@@ -654,17 +654,35 @@
   },
   {
    "topic": "RAG",
-   "evidence_count": 180,
+   "evidence_count": 184,
    "sources": [
+    {
+     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+     "link": "https://arxiv.org/abs/2612.49873",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
+    },
+    {
+     "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+     "link": "https://arxiv.org/abs/2612.49805",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
+    },
+    {
+     "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+     "link": "https://arxiv.org/abs/2612.50090",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
+    },
+    {
+     "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
+     "link": "https://arxiv.org/abs/2608.29622",
+     "source": "arxiv-cs-ai",
+     "published": 1798779600
+    },
     {
      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
      "link": "https://arxiv.org/abs/2612.47207",
-     "source": "arxiv-cs-ai",
-     "published": 1798693200
-    },
-    {
-     "title": "SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory",
-     "link": "https://arxiv.org/abs/2605.12061",
      "source": "arxiv-cs-ai",
      "published": 1798693200
     },
@@ -673,32 +691,13 @@
      "link": "https://arxiv.org/abs/2508.16438",
      "source": "arxiv-cs-ai",
      "published": 1798693200
-    },
-    {
-     "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
-     "link": "https://arxiv.org/abs/2612.48582",
-     "source": "arxiv-cs-ro",
-     "published": 1798693200
-    },
-    {
-     "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-     "link": "https://arxiv.org/abs/2612.45556",
-     "source": "arxiv-cs-ai",
-     "published": 1798606800
-    },
-    {
-     "title": "DeRAG: Black-box Adversarial Attacks on Multiple Retrieval-Augmented Generation Applications via Prompt Injection",
-     "link": "https://arxiv.org/abs/2507.15042",
-     "source": "arxiv-cs-ai",
-     "published": 1798520400
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 180,
+   "recent_count": 184,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    0,
     0,
     0,
     0,
@@ -727,15 +726,16 @@
     11,
     1,
     4,
+    4,
     0
    ],
-   "delta7": -9,
+   "delta7": -5,
    "duplicates_removed": 5,
    "score_status": "ok"
   },
   {
    "topic": "open-source model",
-   "evidence_count": 103,
+   "evidence_count": 105,
    "sources": [
     {
      "title": "I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too",
@@ -776,17 +776,16 @@
    ],
    "independent_source_labels": 6,
    "recent_count": 75,
-   "previous_count": 28,
-   "momentum": 46,
+   "previous_count": 30,
+   "momentum": 43,
    "history30": [
+    0,
+    2,
+    1,
+    0,
+    2,
     3,
     0,
-    2,
-    1,
-    0,
-    1,
-    3,
-    0,
     1,
     2,
     1,
@@ -807,10 +806,11 @@
     1,
     0,
     1,
+    0,
     0,
     0
    ],
-   "delta7": -3,
+   "delta7": -5,
    "duplicates_removed": 1,
    "score_status": "ok"
   }

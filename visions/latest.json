@@ -1,24 +1,24 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "RAG: accelerazione netta (179 ora, 1 prima)",
+   "headline": "RAG: accelerazione netta (176 ora, 8 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 179 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 179 recenti, 1 precedenti, 180 in 90 giorni, 3 fonti distinte.",
-    "Momentum +99 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Executable guideline graphs improve large language model decision making in acute myeloid leukaemia' (arxiv-cs-ai)."
+    "In parole semplici: 'RAG' ha 176 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 176 recenti, 8 precedenti, 184 in 90 giorni, 3 fonti distinte.",
+    "Momentum +91 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 1 a 179 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~125 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 8 a 176 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~123 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~125 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~123 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -30,13 +30,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 180 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 184 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +99 su 180 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Executable guideline graphs improve large language model decision making in acute myeloid leukaemia; Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning.",
+    "why_now": "Momentum +91 su 184 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning; Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,60 +47,60 @@
    "topic": "RAG",
    "sources": [
     {
+     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+     "link": "https://arxiv.org/abs/2612.49873",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+     "link": "https://arxiv.org/abs/2612.49805",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+     "link": "https://arxiv.org/abs/2612.50090",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
+     "link": "https://arxiv.org/abs/2608.29622",
+     "source": "arxiv-cs-ai"
+    },
+    {
      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
      "link": "https://arxiv.org/abs/2612.47207",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
-     "link": "https://arxiv.org/abs/2612.48111",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
-     "link": "https://arxiv.org/abs/2612.48596",
      "source": "arxiv-cs-ai"
     },
     {
      "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
      "link": "https://arxiv.org/abs/2612.48147",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory",
-     "link": "https://arxiv.org/abs/2605.12061",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "OPERA: A Reinforcement Learning--Enhanced Orchestrated Planner-Executor Architecture for Reasoning-Oriented Multi-Hop Retrieval",
-     "link": "https://arxiv.org/abs/2508.16438",
-     "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
-    "momentum": 99,
-    "recent": 179,
-    "previous": 1,
-    "evidence_30": 112
+    "momentum": 91,
+    "recent": 176,
+    "previous": 8,
+    "evidence_30": 106
    }
   },
   {
-   "headline": "reasoning: accelerazione netta (2205 ora, 38 prima)",
+   "headline": "reasoning: accelerazione netta (2161 ora, 149 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 2205 evidenze negli ultimi 45 giorni contro 38 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 2205 recenti, 38 precedenti, 2243 in 90 giorni, 5 fonti distinte.",
-    "Momentum +97 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Executable guideline graphs improve large language model decision making in acute myeloid leukaemia' (arxiv-cs-ai)."
+    "In parole semplici: 'reasoning' ha 2161 evidenze negli ultimi 45 giorni contro 149 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 2161 recenti, 149 precedenti, 2310 in 90 giorni, 5 fonti distinte.",
+    "Momentum +87 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 38 a 2205 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1544 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 149 a 2161 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1513 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1544 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1513 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -112,13 +112,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 2243 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 2310 evidenze e 5 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +97 su 2243 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Executable guideline graphs improve large language model decision making in acute myeloid leukaemia; TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression.",
+    "why_now": "Momentum +87 su 2310 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices; Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,41 +129,41 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-     "link": "https://arxiv.org/abs/2612.47207",
+     "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+     "link": "https://arxiv.org/abs/2612.49335",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
-     "link": "https://arxiv.org/abs/2612.47526",
+     "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+     "link": "https://arxiv.org/abs/2612.49431",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
-     "link": "https://arxiv.org/abs/2612.47735",
+     "title": "Progress-Aware Action Generation and Selection for Web Agents",
+     "link": "https://arxiv.org/abs/2612.49652",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
-     "link": "https://arxiv.org/abs/2612.47801",
+     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+     "link": "https://arxiv.org/abs/2612.49873",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
-     "link": "https://arxiv.org/abs/2612.47859",
+     "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+     "link": "https://arxiv.org/abs/2612.49909",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
-     "link": "https://arxiv.org/abs/2612.48039",
+     "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+     "link": "https://arxiv.org/abs/2612.50002",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
-    "momentum": 97,
-    "recent": 2205,
-    "previous": 38,
-    "evidence_30": 1402
+    "momentum": 87,
+    "recent": 2161,
+    "previous": 149,
+    "evidence_30": 1393
    }
   },
   {
@@ -249,16 +249,16 @@
    }
   },
   {
-   "headline": "tariff: accelerazione netta (5 ora, 1 prima)",
+   "headline": "tariff: accelerazione netta (6 ora, 1 prima)",
    "facts": [
-    "In parole semplici: 'tariff' ha 5 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 5 recenti, 1 precedenti, 6 in 90 giorni, 2 fonti distinte.",
-    "Momentum +67 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Tariffs, war and automation: A visual look at 2026 supply chains' (supplychaindive)."
+    "In parole semplici: 'tariff' ha 6 evidenze negli ultimi 45 giorni contro 1 nei 45 precedenti, da 2 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 6 recenti, 1 precedenti, 7 in 90 giorni, 2 fonti distinte.",
+    "Momentum +71 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'US to install 15% tariff on refined copper starting Jan. 1' (supplychaindive)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'tariff' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 1 a 5 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "CONTRO: il salto da 1 a 6 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
     "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~4 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
@@ -276,13 +276,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 6 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 7 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "Programma Windows per gestire 'tariff' senza fogli sparsi: inserisci ordine, giacenza o commessa e stampi report o etichette in un clic, con lo storico salvato sul PC.",
     "kind": "programma",
     "target": "PMI manifatturiere/logistiche con processi ancora manuali",
-    "why_now": "Momentum +67 su 6 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Tariffs, war and automation: A visual look at 2026 supply chains; Court paves path for $30B of additional tariff refunds.",
+    "why_now": "Momentum +71 su 7 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: US to install 15% tariff on refined copper starting Jan. 1; Tariffs, war and automation: A visual look at 2026 supply chains.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'tariff' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -292,6 +292,11 @@
    "sector_name": "Industria e Operations",
    "topic": "tariff",
    "sources": [
+    {
+     "title": "US to install 15% tariff on refined copper starting Jan. 1",
+     "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+     "source": "supplychaindive"
+    },
     {
      "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
      "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
@@ -316,18 +321,13 @@
      "title": "BMW to pay almost $24M for tariff evasion allegations",
      "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
      "source": "supplychaindive"
-    },
-    {
-     "title": "Paper, plastic groups respond to new tariff proposal",
-     "link": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
-     "source": "supplychaindive"
     }
    ],
    "baseline": {
-    "momentum": 67,
-    "recent": 5,
+    "momentum": 71,
+    "recent": 6,
     "previous": 1,
-    "evidence_30": 5
+    "evidence_30": 6
    }
   },
   {
@@ -409,26 +409,26 @@
     "momentum": 94,
     "recent": 31,
     "previous": 1,
-    "evidence_30": 22
+    "evidence_30": 20
    }
   },
   {
-   "headline": "recovery: crescita moderata (9 ora, 4 prima)",
+   "headline": "smartwatch: crescita moderata (21 ora, 11 prima)",
    "facts": [
-    "In parole semplici: 'recovery' ha 9 evidenze negli ultimi 45 giorni contro 4 nei 45 precedenti, da 3 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 9 recenti, 4 precedenti, 13 in 90 giorni, 3 fonti distinte.",
-    "Momentum +38 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'adityaaravind/meridian (6 stelle GitHub)' (github)."
+    "In parole semplici: 'smartwatch' ha 21 evidenze negli ultimi 45 giorni contro 11 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 21 recenti, 11 precedenti, 32 in 90 giorni, 2 fonti distinte.",
+    "Momentum +31 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'yadavnarun/orca-watch (7 stelle GitHub)' (github)."
    ],
    "hypotheses": [
-    "PRO: se il ritmo attuale regge, 'recovery' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 4 a 9 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~6 nuove evidenze da fonti diverse dalle attuali."
+    "PRO: se il ritmo attuale regge, 'smartwatch' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
+    "CONTRO: il salto da 11 a 21 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~15 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~6 nuove evidenze su 'recovery' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~15 nuove evidenze su 'smartwatch' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -436,62 +436,82 @@
     },
     {
      "label": "Si sgonfia",
-     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'recovery': era un picco, non una direzione."
+     "text": "Nei prossimi 14 giorni quasi nessuna evidenza nuova su 'smartwatch': era un picco, non una direzione."
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 13 evidenze e 3 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 32 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
-    "idea": "App per chi segue 'recovery' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
+    "idea": "App per chi segue 'smartwatch' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +38 su 13 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: adityaaravind/meridian (6 stelle GitHub); Aphasia-informed lesions and relearning in large language models.",
+    "why_now": "Momentum +31 su 32 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: yadavnarun/orca-watch (7 stelle GitHub); ArtBombs/GBW-Emulator (6 stelle GitHub).",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
-    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'recovery'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
+    "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'smartwatch'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
     "generated_by": "regole"
    },
    "sector_id": "sport",
    "sector_name": "Sport e innovazione",
-   "topic": "recovery",
+   "topic": "smartwatch",
    "sources": [
     {
-     "title": "adityaaravind/meridian (6 stelle GitHub)",
-     "link": "https://github.com/adityaaravind/meridian",
+     "title": "yadavnarun/orca-watch (7 stelle GitHub)",
+     "link": "https://github.com/yadavnarun/orca-watch",
      "source": "github"
     },
     {
-     "title": "Aphasia-informed lesions and relearning in large language models",
-     "link": "https://arxiv.org/abs/2612.21873v1",
-     "source": "arxiv-api"
-    },
-    {
-     "title": "apogex/corbase (5 stelle GitHub)",
-     "link": "https://github.com/apogex/corbase",
+     "title": "ArtBombs/GBW-Emulator (6 stelle GitHub)",
+     "link": "https://github.com/ArtBombs/GBW-Emulator",
      "source": "github"
     },
     {
-     "title": "tugberkbardak/whoobit (5 stelle GitHub)",
-     "link": "https://github.com/tugberkbardak/whoobit",
+     "title": "avilabss/bitty.cool (24 stelle GitHub)",
+     "link": "https://github.com/avilabss/bitty.cool",
      "source": "github"
     },
     {
-     "title": "Learning interpretable Schur forms of recurrent weight matrices",
-     "link": "https://arxiv.org/abs/2612.02840v1",
-     "source": "arxiv-api"
+     "title": "infinition/omni (6 stelle GitHub)",
+     "link": "https://github.com/infinition/omni",
+     "source": "github"
     },
     {
-     "title": "Why damaged nerves struggle to heal may come down to a single protein",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-     "source": "sciencedaily-sports"
+     "title": "geclon/Loxis (5 stelle GitHub)",
+     "link": "https://github.com/geclon/Loxis",
+     "source": "github"
+    },
+    {
+     "title": "kazikate/K-Share (6 stelle GitHub)",
+     "link": "https://github.com/kazikate/K-Share",
+     "source": "github"
+    },
+    {
+     "title": "Researchers track whole body movement with just a smartwatch",
+     "link": "https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch",
+     "source": "hackernews"
+    },
+    {
+     "title": "After wearing the Pebble Time 2 for two weeks, I'll never buy another smartwatch",
+     "link": "https://www.androidauthority.com/pebble-time-2-smartwatch-hands-on-3680077/",
+     "source": "hackernews"
+    },
+    {
+     "title": "Hackers Stalked Me by Hijacking a Smartwatch for Kids",
+     "link": "https://www.wired.com/story/hackers-stalked-me-by-hijacking-a-smartwatch-for-kids/",
+     "source": "hackernews"
+    },
+    {
+     "title": "Barbie smartwatch with calorie counter sparks eating disorder fears",
+     "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+     "source": "hackernews"
     }
    ],
    "baseline": {
-    "momentum": 38,
-    "recent": 9,
-    "previous": 4,
-    "evidence_30": 5
+    "momentum": 31,
+    "recent": 21,
+    "previous": 11,
+    "evidence_30": 12
    }
   }
  ]

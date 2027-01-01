@@ -6,7 +6,7 @@
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 62,
+   "evidence_count": 58,
    "sources": [
     {
      "title": "vestigonhq/vestigonhq (82 stelle GitHub)",
@@ -46,11 +46,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 30,
-   "previous_count": 32,
-   "momentum": -3,
+   "recent_count": 25,
+   "previous_count": 33,
+   "momentum": -14,
    "history30": [
-    0,
     2,
     1,
     0,
@@ -64,14 +63,15 @@
     4,
     0,
     2,
+    3,
+    0,
     2,
+    0,
+    0,
+    1,
     1,
     2,
     0,
-    0,
-    0,
-    2,
-    2,
     0,
     0,
     0,
@@ -81,14 +81,26 @@
     0,
     0
    ],
-   "delta7": -6,
+   "delta7": -4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 41,
+   "evidence_count": 43,
    "sources": [
+    {
+     "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
+     "link": "https://dev.to/necoz/stop-writing-new-years-dev-resolutions-run-a-30-minute-career-post-mortem-instead-2kbp",
+     "source": "dev.to",
+     "published": 1798738200
+    },
+    {
+     "title": "weide0619/importready (1 stelle GitHub)",
+     "link": "https://github.com/weide0619/importready",
+     "source": "github",
+     "published": 1798710809
+    },
     {
      "title": "The Underrated Luxury of Having Time to Think.",
      "link": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
@@ -112,29 +124,16 @@
      "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
      "source": "dev.to",
      "published": 1798126737
-    },
-    {
-     "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
-     "link": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
-     "source": "dev.to",
-     "published": 1798113049
-    },
-    {
-     "title": "nlatsabidze-hw/battery-monitoring-system-public (1 stelle GitHub)",
-     "link": "https://github.com/nlatsabidze-hw/battery-monitoring-system-public",
-     "source": "github",
-     "published": 1798063749
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 19,
-   "previous_count": 22,
+   "recent_count": 20,
+   "previous_count": 23,
    "momentum": -7,
    "history30": [
     1,
     1,
     1,
-    1,
     0,
     3,
     3,
@@ -150,25 +149,26 @@
     0,
     2,
     1,
+    4,
+    0,
     3,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
     1,
-    3,
-    2,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
     0
    ],
-   "delta7": -10,
+   "delta7": -12,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "predictive maintenance",
-   "evidence_count": 22,
+   "evidence_count": 21,
    "sources": [
     {
      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
@@ -208,11 +208,10 @@
     }
    ],
    "independent_source_labels": 1,
-   "recent_count": 10,
-   "previous_count": 12,
+   "recent_count": 7,
+   "previous_count": 14,
    "momentum": null,
    "history30": [
-    1,
     0,
     1,
     1,
@@ -241,9 +240,10 @@
     1,
     2,
     0,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
@@ -289,12 +289,11 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 7,
-   "previous_count": 7,
-   "momentum": 0,
+   "recent_count": 6,
+   "previous_count": 8,
+   "momentum": -14,
    "history30": [
     0,
-    0,
     1,
     1,
     0,
@@ -307,14 +306,15 @@
     0,
     1,
     1,
+    1,
+    0,
+    1,
+    0,
+    0,
     0,
     1,
     1,
     0,
-    0,
-    0,
-    1,
-    1,
     0,
     0,
     0,
@@ -324,7 +324,7 @@
     0,
     0
    ],
-   "delta7": -3,
+   "delta7": -2,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -374,7 +374,6 @@
    "previous_count": 5,
    "momentum": -43,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -396,6 +395,7 @@
     1,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -411,8 +411,14 @@
   },
   {
    "topic": "tariff",
-   "evidence_count": 5,
+   "evidence_count": 6,
    "sources": [
+    {
+     "title": "US to install 15% tariff on refined copper starting Jan. 1",
+     "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+     "source": "supplychaindive",
+     "published": 1798764180
+    },
     {
      "title": "Court paves path for $30B of additional tariff refunds",
      "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
@@ -445,11 +451,10 @@
     }
    ],
    "independent_source_labels": 1,
-   "recent_count": 2,
+   "recent_count": 3,
    "previous_count": 3,
    "momentum": null,
    "history30": [
-    0,
     1,
     0,
     0,
@@ -461,15 +466,6 @@
     1,
     0,
     0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
     1,
     0,
     0,
@@ -478,9 +474,19 @@
     0,
     0,
     0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
     0
    ],
-   "delta7": -2,
+   "delta7": -1,
    "duplicates_removed": 0,
    "score_status": "dati insufficienti"
   },
@@ -489,8 +495,8 @@
    "evidence_count": 2,
    "sources": [],
    "independent_source_labels": 1,
-   "recent_count": 1,
-   "previous_count": 1,
+   "recent_count": 0,
+   "previous_count": 2,
    "momentum": null,
    "history30": [
     0,
@@ -545,8 +551,8 @@
    "momentum": null,
    "history30": [
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,

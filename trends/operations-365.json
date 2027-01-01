@@ -2,7 +2,7 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 191,
+ "items_scanned": 195,
  "items": [
   {
    "topic": "supply chain",
@@ -46,11 +46,10 @@
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 296,
-   "previous_count": 483,
-   "momentum": -24,
+   "recent_count": 294,
+   "previous_count": 485,
+   "momentum": -25,
    "history30": [
-    0,
     2,
     1,
     0,
@@ -64,14 +63,15 @@
     4,
     0,
     2,
+    3,
+    0,
     2,
+    0,
+    0,
+    1,
     1,
     2,
     0,
-    0,
-    0,
-    2,
-    2,
     0,
     0,
     0,
@@ -81,14 +81,26 @@
     0,
     0
    ],
-   "delta7": -6,
+   "delta7": -4,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 201,
+   "evidence_count": 204,
    "sources": [
+    {
+     "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
+     "link": "https://dev.to/necoz/stop-writing-new-years-dev-resolutions-run-a-30-minute-career-post-mortem-instead-2kbp",
+     "source": "dev.to",
+     "published": 1798738200
+    },
+    {
+     "title": "weide0619/importready (1 stelle GitHub)",
+     "link": "https://github.com/weide0619/importready",
+     "source": "github",
+     "published": 1798710809
+    },
     {
      "title": "The Underrated Luxury of Having Time to Think.",
      "link": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
@@ -112,29 +124,16 @@
      "link": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
      "source": "dev.to",
      "published": 1798126737
-    },
-    {
-     "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
-     "link": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
-     "source": "dev.to",
-     "published": 1798113049
-    },
-    {
-     "title": "nlatsabidze-hw/battery-monitoring-system-public (1 stelle GitHub)",
-     "link": "https://github.com/nlatsabidze-hw/battery-monitoring-system-public",
-     "source": "github",
-     "published": 1798063749
     }
    ],
    "independent_source_labels": 4,
-   "recent_count": 125,
+   "recent_count": 128,
    "previous_count": 76,
-   "momentum": 24,
+   "momentum": 25,
    "history30": [
     1,
     1,
     1,
-    1,
     0,
     3,
     3,
@@ -150,19 +149,20 @@
     0,
     2,
     1,
+    4,
+    0,
     3,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
     1,
-    3,
-    2,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
     0
    ],
-   "delta7": -10,
+   "delta7": -12,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -208,12 +208,11 @@
     }
    ],
    "independent_source_labels": 3,
-   "recent_count": 77,
-   "previous_count": 88,
-   "momentum": -7,
+   "recent_count": 76,
+   "previous_count": 89,
+   "momentum": -8,
    "history30": [
     0,
-    0,
     1,
     1,
     0,
@@ -226,14 +225,15 @@
     0,
     1,
     1,
+    1,
+    0,
+    1,
+    0,
+    0,
     0,
     1,
     1,
     0,
-    0,
-    0,
-    1,
-    1,
     0,
     0,
     0,
@@ -243,7 +243,7 @@
     0,
     0
    ],
-   "delta7": -3,
+   "delta7": -2,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -271,9 +271,9 @@
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 12,
-   "previous_count": 28,
-   "momentum": -40,
+   "recent_count": 11,
+   "previous_count": 29,
+   "momentum": -45,
    "history30": [
     0,
     0,
@@ -356,7 +356,6 @@
    "previous_count": 1,
    "momentum": 92,
    "history30": [
-    1,
     0,
     1,
     1,
@@ -385,9 +384,10 @@
     1,
     2,
     0,
+    0,
     0
    ],
-   "delta7": 0,
+   "delta7": 1,
    "duplicates_removed": 0,
    "score_status": "ok"
   },
@@ -437,7 +437,6 @@
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    1,
     0,
     0,
     0,
@@ -459,6 +458,7 @@
     1,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -474,8 +474,14 @@
   },
   {
    "topic": "tariff",
-   "evidence_count": 6,
+   "evidence_count": 7,
    "sources": [
+    {
+     "title": "US to install 15% tariff on refined copper starting Jan. 1",
+     "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+     "source": "supplychaindive",
+     "published": 1798764180
+    },
     {
      "title": "Court paves path for $30B of additional tariff refunds",
      "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
@@ -505,20 +511,13 @@
      "link": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
      "source": "supplychaindive",
      "published": 1796309618
-    },
-    {
-     "title": "Bipartisan push possible to curb Trump tariffs",
-     "link": "https://www.supplychaindive.com/news/bipartisan-push-possible-to-curb-trump-tariffs/874347/",
-     "source": "supplychaindive",
-     "published": 1794486300
     }
    ],
    "independent_source_labels": 2,
-   "recent_count": 6,
+   "recent_count": 7,
    "previous_count": 0,
    "momentum": 100,
    "history30": [
-    0,
     1,
     0,
     0,
@@ -530,15 +529,6 @@
     1,
     0,
     0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
     1,
     0,
     0,
@@ -547,31 +537,47 @@
     0,
     0,
     0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
     0
    ],
-   "delta7": -2,
+   "delta7": -1,
    "duplicates_removed": 1,
    "score_status": "ok"
   },
   {
    "topic": "ERP",
-   "evidence_count": 1,
+   "evidence_count": 2,
    "sources": [
     {
      "title": "How B2B payments are evolving",
      "link": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
      "source": "supplychaindive",
      "published": 1796397840
+    },
+    {
+     "title": "sorierp/sorierp (1 stelle GitHub)",
+     "link": "https://github.com/sorierp/sorierp",
+     "source": "github",
+     "published": 1795981252
     }
    ],
-   "independent_source_labels": 1,
-   "recent_count": 1,
+   "independent_source_labels": 2,
+   "recent_count": 2,
    "previous_count": 0,
    "momentum": null,
    "history30": [
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
