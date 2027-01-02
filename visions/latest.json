@@ -1,24 +1,24 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "generated_by": "regole",
  "visions": [
   {
-   "headline": "RAG: accelerazione netta (176 ora, 8 prima)",
+   "headline": "RAG: accelerazione netta (170 ora, 14 prima)",
    "facts": [
-    "In parole semplici: 'RAG' ha 176 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 176 recenti, 8 precedenti, 184 in 90 giorni, 3 fonti distinte.",
-    "Momentum +91 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning' (arxiv-cs-ai)."
+    "In parole semplici: 'RAG' ha 170 evidenze negli ultimi 45 giorni contro 14 nei 45 precedenti, da 3 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 170 recenti, 14 precedenti, 184 in 90 giorni, 3 fonti distinte.",
+    "Momentum +85 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'RAG' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 8 a 176 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~123 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 14 a 170 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~119 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~123 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~119 nuove evidenze su 'RAG' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -36,7 +36,7 @@
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'RAG': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +91 su 184 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning; Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization.",
+    "why_now": "Momentum +85 su 184 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization; Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'RAG' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -47,11 +47,6 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
-     "link": "https://arxiv.org/abs/2612.49873",
-     "source": "arxiv-cs-ai"
-    },
-    {
      "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
      "link": "https://arxiv.org/abs/2612.49805",
      "source": "arxiv-cs-ai"
@@ -59,6 +54,11 @@
     {
      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
      "link": "https://arxiv.org/abs/2612.50090",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+     "link": "https://arxiv.org/abs/2612.49873",
      "source": "arxiv-cs-ai"
     },
     {
@@ -78,29 +78,29 @@
     }
    ],
    "baseline": {
-    "momentum": 91,
-    "recent": 176,
-    "previous": 8,
+    "momentum": 85,
+    "recent": 170,
+    "previous": 14,
     "evidence_30": 106
    }
   },
   {
-   "headline": "reasoning: accelerazione netta (2161 ora, 149 prima)",
+   "headline": "reasoning: accelerazione netta (2096 ora, 214 prima)",
    "facts": [
-    "In parole semplici: 'reasoning' ha 2161 evidenze negli ultimi 45 giorni contro 149 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
-    "Conteggi esatti: 2161 recenti, 149 precedenti, 2310 in 90 giorni, 5 fonti distinte.",
-    "Momentum +87 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
-    "Un segnale concreto tra le fonti: 'Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices' (arxiv-cs-ai)."
+    "In parole semplici: 'reasoning' ha 2096 evidenze negli ultimi 45 giorni contro 214 nei 45 precedenti, da 5 fonti distinte — accelerazione netta.",
+    "Conteggi esatti: 2096 recenti, 214 precedenti, 2310 in 90 giorni, 5 fonti distinte.",
+    "Momentum +81 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "Un segnale concreto tra le fonti: 'EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models' (arxiv-cs-ai)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'reasoning' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 149 a 2161 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
-    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1513 nuove evidenze da fonti diverse dalle attuali."
+    "CONTRO: il salto da 214 a 2096 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~1467 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
     {
      "label": "Si conferma",
-     "text": "Entro 14 giorni arrivano almeno ~1513 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
+     "text": "Entro 14 giorni arrivano almeno ~1467 nuove evidenze su 'reasoning' da fonti nuove o diverse: il segnale smette di essere solo conteggi e diventa usabile per costruire qualcosa."
     },
     {
      "label": "Cresce piano",
@@ -118,7 +118,7 @@
     "idea": "Programma Windows per automatizzare un compito ripetitivo legato a 'reasoning': importi un file o un export, il programma applica la regola e salva il risultato in un clic, senza toccare l'originale.",
     "kind": "programma",
     "target": "professionisti e piccole aziende che vogliono automatizzare un compito ripetitivo",
-    "why_now": "Momentum +87 su 2310 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices; Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection.",
+    "why_now": "Momentum +81 su 2310 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models; InterReason: Sharing and Shaping Situated Reasoning with AR Agents.",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: strumenti gratuiti (Python/.NET) e PC esistente; costi solo dopo la validazione.",
     "first_step_48h": "Oggi: crea repo e una sola finestra con il pulsante principale; aprici un file o dato di prova su 'reasoning' e fai partire l'azione end-to-end. Entro 48h mostralo a 1 potenziale utente dal target.",
@@ -129,40 +129,40 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-     "link": "https://arxiv.org/abs/2612.49335",
+     "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+     "link": "https://arxiv.org/abs/2612.50633",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
-     "link": "https://arxiv.org/abs/2612.49431",
+     "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+     "link": "https://arxiv.org/abs/2612.49956",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+     "link": "https://arxiv.org/abs/2612.50262",
+     "source": "arxiv-cs-ro"
+    },
+    {
+     "title": "StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs",
+     "link": "https://arxiv.org/abs/2503.20527",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+     "link": "https://arxiv.org/abs/2612.51130",
      "source": "arxiv-cs-ai"
     },
     {
      "title": "Progress-Aware Action Generation and Selection for Web Agents",
      "link": "https://arxiv.org/abs/2612.49652",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
-     "link": "https://arxiv.org/abs/2612.49873",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
-     "link": "https://arxiv.org/abs/2612.49909",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
-     "link": "https://arxiv.org/abs/2612.50002",
-     "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
-    "momentum": 87,
-    "recent": 2161,
-    "previous": 149,
+    "momentum": 81,
+    "recent": 2096,
+    "previous": 214,
     "evidence_30": 1393
    }
   },
@@ -245,7 +245,7 @@
     "momentum": 100,
     "recent": 11,
     "previous": 0,
-    "evidence_30": 7
+    "evidence_30": 6
    }
   },
   {
@@ -413,16 +413,16 @@
    }
   },
   {
-   "headline": "smartwatch: crescita moderata (21 ora, 11 prima)",
+   "headline": "smartwatch: crescita moderata (21 ora, 10 prima)",
    "facts": [
-    "In parole semplici: 'smartwatch' ha 21 evidenze negli ultimi 45 giorni contro 11 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
-    "Conteggi esatti: 21 recenti, 11 precedenti, 32 in 90 giorni, 2 fonti distinte.",
-    "Momentum +31 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
+    "In parole semplici: 'smartwatch' ha 21 evidenze negli ultimi 45 giorni contro 10 nei 45 precedenti, da 2 fonti distinte — crescita moderata.",
+    "Conteggi esatti: 21 recenti, 10 precedenti, 31 in 90 giorni, 2 fonti distinte.",
+    "Momentum +35 su scala -100/+100: sopra +8 e' una crescita, sotto -8 un calo.",
     "Un segnale concreto tra le fonti: 'yadavnarun/orca-watch (7 stelle GitHub)' (github)."
    ],
    "hypotheses": [
     "PRO: se il ritmo attuale regge, 'smartwatch' entra nelle liste di chi costruisce strumenti per questo tema nelle prossime settimane (ipotesi, non previsione).",
-    "CONTRO: il salto da 11 a 21 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
+    "CONTRO: il salto da 10 a 21 evidenze puo' venire da pochi eventi ripetuti dalle stesse testate, non da adozione reale.",
     "SEGNALE PER CAPIRE CHI HA RAGIONE: nelle prossime 2 settimane servono almeno ~15 nuove evidenze da fonti diverse dalle attuali."
    ],
    "scenarios": [
@@ -440,13 +440,13 @@
     }
    ],
    "confidence": "media",
-   "limits": "Limiti: conteggi su 32 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
+   "limits": "Limiti: conteggi su 31 evidenze e 2 fonti in 90 giorni, dalle stesse fonti pubbliche del radar. Non misura utenti, vendite ne' qualita' tecnica: dice solo 'se ne parla di piu'/di meno'.",
    "generated_by": "regole",
    "opportunity": {
     "idea": "App per chi segue 'smartwatch' con i propri dati (orologio o file di attività): importi un'attività, vedi l'andamento in una schermata sola e confronti le ultime settimane.",
     "kind": "app",
     "target": "runner e sportivi amatoriali attenti ai dati",
-    "why_now": "Momentum +31 su 32 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: yadavnarun/orca-watch (7 stelle GitHub); ArtBombs/GBW-Emulator (6 stelle GitHub).",
+    "why_now": "Momentum +35 su 31 evidenze: l'attenzione sta salendo ora. Prime fonti collegate: yadavnarun/orca-watch (7 stelle GitHub); ArtBombs/GBW-Emulator (6 stelle GitHub).",
     "difficulty": 3,
     "cost_estimate": "0 EUR per il prototipo: emulatori/strumenti gratuiti; costi solo dopo la validazione (store/hosting).",
     "first_step_48h": "Oggi: una sola schermata (importazione + risultato/grafico) su dati di prova di 'smartwatch'. Entro 48h installa il prototipo sul telefono di 1 potenziale utente e osserva dove si blocca.",
@@ -508,9 +508,9 @@
     }
    ],
    "baseline": {
-    "momentum": 31,
+    "momentum": 35,
     "recent": 21,
-    "previous": 11,
+    "previous": 10,
     "evidence_30": 12
    }
   }

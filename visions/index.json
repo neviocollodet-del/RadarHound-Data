@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-02",
+  "headlines": [
+   "RAG: accelerazione netta (170 ora, 14 prima)",
+   "reasoning: accelerazione netta (2096 ora, 214 prima)",
+   "automation: accelerazione netta (11 ora, 0 prima)",
+   "tariff: accelerazione netta (6 ora, 1 prima)",
+   "training load: accelerazione netta (31 ora, 1 prima)",
+   "smartwatch: crescita moderata (21 ora, 10 prima)"
+  ]
+ },
+ {
   "date": "2027-01-01",
   "headlines": [
    "RAG: accelerazione netta (176 ora, 8 prima)",
